@@ -1,6 +1,6 @@
 # Thiết kế project Tin Sinh: chọn đặc trưng cho SVM dự đoán dị nguyên thực vật
 
-Ngày: 03/11/2026. Trạng thái: bản đề xuất, chờ người dùng duyệt.
+Ngày: 03/11/2026. Trạng thái: người dùng đã duyệt trong chat bằng câu trả lời “ok”, sau khi làm rõ dữ liệu huấn luyện dạng bảng và FASTA riêng cho demo.
 
 ## 1. Ý định và các quyết định đã thống nhất
 
@@ -8,7 +8,9 @@ Project nhận chuỗi axit amin một chiều của protein thực vật, biể
 
 Người dùng yêu cầu tài liệu phục vụ cả triển khai code, mô tả project và báo cáo môn học. Người dùng chọn hướng tập trung vào SVM và mở rộng so sánh chọn đặc trưng, không yêu cầu tái lập toàn bộ nghiên cứu gốc.
 
-Những lựa chọn ghi là **đề xuất** trong tài liệu này do người soạn đưa ra, chưa phải yêu cầu đã được người dùng xác nhận. Duyệt tài liệu sẽ chốt các lựa chọn đó; chưa có code sản phẩm hay thí nghiệm nào được triển khai.
+Người dùng xác nhận dữ liệu huấn luyện đã được xử lý thành bảng đặc trưng; lúc demo sẽ có dữ liệu chuỗi FASTA. Không yêu cầu tính lại bảng huấn luyện từ FASTA. FASTA demo chưa được cung cấp và chưa xác nhận có ghép cặp với các dòng trong bảng huấn luyện hay không.
+
+Những lựa chọn ghi là **đề xuất** trong tài liệu này do người soạn đưa ra và được chấp thuận trong lần duyệt thiết kế, không phải yêu cầu nguyên thủy do người dùng tự nêu. Chúng là cấu hình thiết kế ban đầu; chưa có code sản phẩm hay thí nghiệm nào được triển khai.
 
 ## 2. Các hướng đã cân nhắc
 
@@ -207,10 +209,12 @@ Giai đoạn tài liệu có thể hoàn thành các mô tả và đặc tả tr
 
 Người triển khai được tự quyết: tên package/module cụ thể; định dạng config; thư viện vẽ; chi tiết CLI; cache và checkpoint; version tương thích; cách tổ chức kiểm thử phù hợp các hợp đồng nêu trên. Không được tự thay đổi split, metric chính, danh sách phương pháp chính hoặc cách khai thác test sau khi thực nghiệm được khóa.
 
-Phụ thuộc quan trọng cần người dùng xác nhận: hiện đã có nguồn chuỗi gốc/FASTA/accession hay chỉ có bảng đặc trưng. Nếu chưa có, kế hoạch phải có bước tìm và xác minh nguồn công khai, đồng thời tách rõ tiến độ nghiên cứu trên bảng với tiến độ dự đoán từ chuỗi.
+Luồng dữ liệu đã được người dùng xác nhận: huấn luyện/so sánh trên bảng 79 đặc trưng có sẵn; demo nhận chuỗi FASTA riêng. Không chờ FASTA của toàn bộ tập huấn luyện để viết tài liệu hoặc thực hiện phần so sánh trên bảng.
+
+Phụ thuộc còn lại là xác minh extractor demo tương thích với bảng huấn luyện. Kế hoạch cần công việc tra cứu công thức/bảng hằng số từ nguồn và tìm các cặp chuỗi–vector tham chiếu nếu có. FASTA demo riêng chưa có vector đối chiếu không tự chứng minh được tính tương thích. Nếu chưa xác minh được, ghi rõ giới hạn trong tài liệu và chưa nghiệm thu dự đoán từ chuỗi; không coi đó là bằng chứng người dùng thiếu dữ liệu huấn luyện.
 
 Phạm vi bước tiếp theo sau khi duyệt: viết kế hoạch hoàn thiện bộ tài liệu ở mục 12, bao gồm công việc xác minh nguồn. Triển khai code, cài dependencies và chạy thực nghiệm là giai đoạn tiếp theo; việc chọn hướng nghiên cứu không tự động biến thành yêu cầu chạy ngay toàn bộ thí nghiệm.
 
 ## 15. Rà soát khả năng triển khai
 
-Một agent độc lập đã đọc bản thiết kế ngày 03/11/2026 để kiểm tra khả năng lập kế hoạch. Vấn đề còn cần người dùng trả lời là nguồn chuỗi gốc/FASTA/accession ở mục 14; không có câu hỏi quan trọng khác cho giai đoạn hoàn thiện bộ tài liệu. Chưa coi bản thiết kế là được người dùng duyệt.
+Một agent độc lập đã đọc bản thiết kế ngày 03/11/2026 để kiểm tra khả năng lập kế hoạch. Agent chỉ hỏi thêm về nguồn chuỗi. Sau rà soát, người dùng đã làm rõ bảng đặc trưng dùng cho huấn luyện và FASTA riêng dùng cho demo; nội dung này đã được cập nhật vào mục 1 và 14. Việc xác minh extractor còn là công việc kỹ thuật được giao trong kế hoạch. Sau đó người dùng đã duyệt bản cập nhật bằng câu trả lời “ok”; bước tiếp theo là lập kế hoạch hoàn thiện bộ tài liệu.
