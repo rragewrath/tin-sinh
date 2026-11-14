@@ -3,6 +3,7 @@
 from .data import DatasetBundle, load_dataset
 from .errors import AuditError, TinSinhError
 from .schema import FEATURE_GROUPS, FEATURE_NAMES, SCHEMA_VERSION, schema_checksum
+from .split import SplitError, SplitPlan, build_split_plan, grouped_folds
 
 __all__ = [
     "AuditError",
@@ -10,7 +11,11 @@ __all__ = [
     "FEATURE_GROUPS",
     "FEATURE_NAMES",
     "SCHEMA_VERSION",
+    "SplitError",
+    "SplitPlan",
     "TinSinhError",
+    "build_split_plan",
+    "grouped_folds",
     "load_dataset",
     "schema_checksum",
 ]

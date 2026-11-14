@@ -16,16 +16,24 @@ SHA-256 đã đối chiếu: `4353f06e37cc595904c8feb9258a68d65a24f1475f0b02ef4a
 
 ## Hiện trạng code
 
-Đã có **module dữ liệu**: `tin_sinh/schema.py` (79 tên theo thứ tự workbook, checksum), `tin_sinh/data.py` (`load_dataset` + audit gộp trong loader), `tin_sinh/errors.py`, CLI `python -m tin_sinh data`. Test: `tests/` (22 test, chạy trên `dataset.xlsx` cục bộ).
+Đã có **module dữ liệu và chia fold**:
+
+- `tin_sinh/schema.py` — 79 tên theo thứ tự workbook, checksum JSON canonical.
+- `tin_sinh/data.py` — `load_dataset` + audit gộp trong loader (`AuditError`).
+- `tin_sinh/split.py` — `build_split_plan`: holdout → 5 outer → 3 inner → 3 wrapper, giữ nhóm vector trùng, xuất manifest JSON.
+- `tin_sinh/__main__.py` — CLI `data`, `split`.
+
+Test: `tests/` — 37 test chạy trên `dataset.xlsx` cục bộ.
 
 ```powershell
 python -m venv .venv
 .venv\Scripts\pip install -r requirements.txt -r requirements-dev.txt
 .venv\Scripts\python -m tin_sinh data --dataset dataset.xlsx --lock
+.venv\Scripts\python -m tin_sinh split --dataset dataset.xlsx --seed 42 --out runs/smoke-42/manifest.json
 .venv\Scripts\python -m pytest tests -q
 ```
 
-Lệnh `data` in JSON summary (checksum dữ liệu/schema, số mẫu, số nhóm trùng); lỗi audit ra stderr với exit code 2. Chưa có module chọn đặc trưng, huấn luyện, đánh giá hay dự đoán.
+Kết quả thật với seed 42: test **191 mẫu** (95 không dị nguyên / 96 dị nguyên), development **763** (382/381), 5 outer fold có 153/153/153/152/152 mẫu validation, 73 nhóm trùng không nhóm nào bị tách giữa test và development. Lỗi audit/chia fold ra stderr với exit code 2. Chưa có module chọn đặc trưng, huấn luyện, đánh giá hay dự đoán.
 
 ## Đọc tài liệu
 
@@ -41,6 +49,6 @@ Hướng dẫn kỹ thuật sở hữu schema và hợp đồng module; protocol
 
 ## Điều kiện bắt đầu triển khai
 
-Nhánh huấn luyện từ bảng đã qua bước audit dữ liệu (`tin_sinh.data`): đúng đủ 79 cột theo thứ tự, giá trị hữu hạn, nhãn/ID hợp lệ, nhóm vector trùng đã gán và không có xung đột nhãn. Việc còn lại trước fit là khóa config, môi trường, checksum và sinh manifest có nhóm ở mọi tầng. Protocol quy định development/test khoảng 80/20, seed 42, nested CV 5 outer/3 inner và 3 wrapper folds riêng cho SFS/SFFS; MCC là chỉ số chính. Chỉ mở test cho baseline và phương pháp thắng sau khi khóa lựa chọn; timeout hoặc thiếu fold không là kết quả hoàn chỉnh.
+Nhánh huấn luyện từ bảng đã qua audit dữ liệu và có manifest chia 4 tầng (`tin_sinh.data`, `tin_sinh.split`): đúng đủ 79 cột theo thứ tự, giá trị hữu hạn, nhãn/ID hợp lệ, nhóm vector trùng đã gán, không có xung đột nhãn, test/development không giao mẫu lẫn nhóm. Việc còn lại trước fit là khóa config, môi trường, checksum của run rồi viết module chọn đặc trưng/huấn luyện dùng chính manifest này. Protocol quy định development/test khoảng 80/20, seed 42, nested CV 5 outer/3 inner và 3 wrapper folds riêng cho SFS/SFFS; MCC là chỉ số chính. Chỉ mở test cho baseline và phương pháp thắng sau khi khóa lựa chọn; timeout hoặc thiếu fold không là kết quả hoàn chỉnh.
 
 Nhánh FASTA/chuỗi thô còn phụ thuộc công thức và constants: thứ tự/thang đo AAC, ánh xạ RGR/TGR, thứ tự cặp/mẫu số, accession và bảng AAindex cùng các chi tiết chưa xác minh. Cần truy nguyên nguồn và kiểm chứng đủ 79 cột bằng cặp chuỗi–vector tham chiếu trước nghiệm thu extractor. Không tự thay công thức gần giống; artifact phải giữ `sequence_prediction_enabled=false` khi chưa đạt điều kiện. FASTA riêng không có vector tham chiếu không chứng minh tương thích; decision score không phải xác suất.

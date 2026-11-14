@@ -1,6 +1,6 @@
 # Hướng dẫn kỹ thuật Tin Sinh
 
-Ngày 03/11/2026, cập nhật 14/11/2026. Đây là hợp đồng triển khai; **module `tin_sinh.data` (loader + audit) đã được cài đặt và có 20 test**, các module còn lại chưa có code, chưa huấn luyện hay có kết quả. Từ điển có đủ tên 79 cột nhưng **chưa hoàn chỉnh về công thức**. Huấn luyện từ bảng có thể triển khai sau audit; dự đoán từ chuỗi phải chờ xác minh extractor. Xem [tổng quan](project-overview.md) và [thiết kế](superpowers/specs/2026-11-03-tin-sinh-design.md).
+Ngày 03/11/2026, cập nhật 15/11/2026. Đây là hợp đồng triển khai; **module `tin_sinh.data` (loader + audit) và `tin_sinh.split` (manifest 4 tầng) đã được cài đặt và có 37 test**, các module còn lại chưa có code, chưa huấn luyện hay có kết quả. Từ điển có đủ tên 79 cột nhưng **chưa hoàn chỉnh về công thức**. Huấn luyện từ bảng có thể triển khai sau audit; dự đoán từ chuỗi phải chờ xác minh extractor. Xem [tổng quan](project-overview.md) và [thiết kế](superpowers/specs/2026-11-03-tin-sinh-design.md).
 
 ## Hợp đồng dữ liệu
 
@@ -140,10 +140,11 @@ Baseline/ANOVA/MI/SFS/SFFS/RFE đều kết thúc SVM RBF. Grid cuối C={0.1,1,
 
 ## Giao diện dự kiến
 
-Ví dụ CLI sau **chưa triển khai** (trừ dòng `data` đã có), dùng để chốt tên lệnh khi coding.
+Ví dụ CLI sau: `data` và `split` **đã có**; các lệnh còn lại chưa triển khai.
 
 ```text
-python -m tin_sinh data --dataset dataset.xlsx          # đã có: in audit summary JSON
+python -m tin_sinh data  --dataset dataset.xlsx --lock            # audit summary JSON
+python -m tin_sinh split --dataset dataset.xlsx --seed 42 --out runs/<run-id>/manifest.json
 python -m tin_sinh experiment --config configs/experiment.yaml
 python -m tin_sinh summarize --run runs/<run-id>
 python -m tin_sinh predict --fasta demo.fasta --model artifacts/<model-id>
@@ -163,9 +164,11 @@ Mã lỗi ổn định dự kiến: `DATA_IO`, `SCHEMA_MISMATCH`, `INVALID_LABEL
 
 ## Kiểm chứng và tái lập
 
-Đã cài đặt (`tests/test_data.py`, `tests/test_cli.py`, 22 test): parser header có nháy, bỏ cột index, hoán vị/thiếu cột, nhãn `na` trước `a`, tên lặp, ô thiếu, ô không phải số, vector trùng cùng/khác nhãn, checksum khóa, lỗi file không tồn tại, và CLI exit code. Trên workbook thật test chốt 954 dòng, 477/477 nhãn, 73 nhóm trùng phủ 148 dòng, thứ tự 79 cột.
+Đã cài đặt (`tests/test_data.py`, `tests/test_split.py`, `tests/test_cli.py`, 37 test): parser header có nháy, bỏ cột index, hoán vị/thiếu cột, nhãn `na` trước `a`, tên lặp, ô thiếu, ô không phải số, vector trùng cùng/khác nhãn, checksum khóa, lỗi file không tồn tại, CLI exit code. Trên workbook thật test chốt 954 dòng, 477/477 nhãn, 73 nhóm trùng phủ 148 dòng, thứ tự 79 cột.
 
-Còn phải làm: kiểm tra manifest không giao nhóm ở mọi tầng (khi có `split`). Kiểm chứng chuỗi raw/FASTA tương đương, invalid AA, nhiều record và L=0/1/2 (khi có extractor). Trước nghiệm thu extractor cần provenance công thức/hằng số, tính tay và các cặp chuỗi–vector nguồn bao phủ đủ 79 cột, cả nhóm AA, cặp TGR lặp/đảo, độ dài khác; đối chiếu tên/thứ tự và từng giá trị. Chốt tolerance theo độ chính xác nguồn trước so sánh, báo sai lệch từng cột; không nới để che sai công thức. Thiếu chuỗi tham chiếu hiện là phụ thuộc chưa giải quyết, không thể đảo ngược duy nhất vector để tạo chuỗi.
+Với split, test chốt: test/development không giao mẫu và không giao nhóm; 5 outer fold phủ development đúng một lần mỗi mẫu; 3 inner fold phủ đúng outer train; 3 wrapper fold phủ đúng inner train; mọi fold có đủ hai lớp; scope con khớp train của parent fold; cùng seed cho manifest checksum trùng, seed khác đổi phép chia; manifest tự chứa và ghi lại được; ca thiếu nhóm/một lớp/không đủ fold raise `SPLIT_INFEASIBLE`.
+
+Còn phải làm: kiểm chứng chuỗi raw/FASTA tương đương, invalid AA, nhiều record và L=0/1/2 (khi có extractor). Trước nghiệm thu extractor cần provenance công thức/hằng số, tính tay và các cặp chuỗi–vector nguồn bao phủ đủ 79 cột, cả nhóm AA, cặp TGR lặp/đảo, độ dài khác; đối chiếu tên/thứ tự và từng giá trị. Chốt tolerance theo độ chính xác nguồn trước so sánh, báo sai lệch từng cột; không nới để che sai công thức. Thiếu chuỗi tham chiếu hiện là phụ thuộc chưa giải quyết, không thể đảo ngược duy nhất vector để tạo chuỗi.
 
 Lưu audit, manifest, config resolved, log/version/CPU/RAM/workers, metrics và predictions từng fold, selected names/path, timing không cộng trùng, timeout/checkpoint. Run ID riêng, không ghi đè. Kiểm tra save/load cho cùng score/label trong tolerance ghi rõ; kiểm tra model–extractor sai version/order bị từ chối. Các phép thử này là tiêu chí tương lai, chưa chạy trong nhiệm vụ tài liệu.
 
