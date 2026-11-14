@@ -5,6 +5,7 @@ dataset*.xlsx
 .venv/
 __pycache__/
 *.py[cod]
+.pytest_cache/
 
 # Đầu ra thí nghiệm (run ID riêng, sinh khi chạy)
 runs/

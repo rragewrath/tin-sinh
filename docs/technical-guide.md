@@ -1,10 +1,10 @@
 # Hướng dẫn kỹ thuật Tin Sinh
 
-Ngày 03/11/2026. Đây là hợp đồng triển khai dự kiến; chưa có code mô hình, huấn luyện hay kết quả. Từ điển có đủ tên 79 cột nhưng **chưa hoàn chỉnh về công thức**. Huấn luyện từ bảng có thể triển khai sau audit; dự đoán từ chuỗi phải chờ xác minh extractor. Xem [tổng quan](project-overview.md) và [thiết kế](superpowers/specs/2026-11-03-tin-sinh-design.md).
+Ngày 03/11/2026, cập nhật 14/11/2026. Đây là hợp đồng triển khai; **module `tin_sinh.data` (loader + audit) đã được cài đặt và có 20 test**, các module còn lại chưa có code, chưa huấn luyện hay có kết quả. Từ điển có đủ tên 79 cột nhưng **chưa hoàn chỉnh về công thức**. Huấn luyện từ bảng có thể triển khai sau audit; dự đoán từ chuỗi phải chờ xác minh extractor. Xem [tổng quan](project-overview.md) và [thiết kế](superpowers/specs/2026-11-03-tin-sinh-design.md).
 
 ## Hợp đồng dữ liệu
 
-`dataset.xlsx`, sheet `S1-TableS1`: header dòng 3, mẫu dòng 4–957, tên B, feature C–CC. Khảo sát XML chỉ đọc ngày trên xác nhận 954 tên, 477 tiền tố `a`, 477 `na`, 79 tên cột duy nhất và không thấy ô thiếu giá trị trong vùng feature của các dòng này. Đây là khảo sát header/ô trống, chưa phải audit kiểu số, hữu hạn, trùng vector, xung đột nhãn hoặc xác thực sinh học. SHA-256: `4353f06e37cc595904c8feb9258a68d65a24f1475f0b02ef4a83f77863d8d20f`.
+`dataset.xlsx` tại gốc repo, sheet `S1-TableS1`: header dòng 3, mẫu dòng 4–957, tên B, feature C–CC. Khảo sát XML chỉ đọc xác nhận 954 tên, 477 tiền tố `a`, 477 `na`, 79 tên cột duy nhất. **Audit đọc-chỉ ngày 14/11/2026** (`tin_sinh.data.load_dataset`) đã kiểm tra kiểu số, hữu hạn, vector trùng và xung đột nhãn: 0 ô thiếu/không phải số, toàn bộ hữu hạn `float64`, 0 cột hằng, **73 nhóm vector trùng phủ 148 dòng, 0 nhóm xung đột nhãn**; chưa xác thực sinh học nhãn và chưa xác thực nguồn gốc workbook. SHA-256: `4353f06e37cc595904c8feb9258a68d65a24f1475f0b02ef4a83f77863d8d20f`.
 
 Header nguồn thực có dấu nháy đơn bao quanh, ví dụ `'AAC1'`. Loader chỉ loại đúng một cặp nháy đơn bao ngoài để có tên chuẩn `AAC1`; giữ raw header trong audit. Không đổi tên, sort hoặc tự sửa cột. So sánh toàn bộ thứ tự với bảng dưới; thiếu/thừa/trùng/sai vị trí là lỗi. HYS là feature thứ 29, cột AE. Tên và số thứ tự không là feature. Kiểm tra `na` trước `a`, map `na -> 0`, `a -> 1`; tiền tố khác là lỗi. Không suy nguồn gốc workbook từ số lượng mẫu giống bài báo.
 
@@ -110,12 +110,12 @@ Ví dụ tính tay chỉ cho phép đếm đã xác minh: `ACDE` có L=4, E1 đ�
 
 ## Hợp đồng module
 
-Các kiểu bên dưới là đặc tả ngôn ngữ trung lập, biểu diễn dự kiến bằng dataclass/typed object; chưa tạo file Python. Trường bắt buộc không được trả None trừ nơi ghi rõ. Tuple/list feature đều có thứ tự; mọi số output phải hữu hạn.
+Các kiểu bên dưới là đặc tả ngôn ngữ trung lập, biểu diễn dự kiến bằng dataclass/typed object. `DatasetBundle` và lỗi audit đã được cài đặt trong `tin_sinh.data`/`tin_sinh.errors`; các kiểu còn lại chưa có file Python. Trường bắt buộc không được trả None trừ nơi ghi rõ. Tuple/list feature đều có thứ tự; mọi số output phải hữu hạn.
 
 | Kiểu | Trường và bất biến |
 | --- | --- |
-| DatasetBundle | `X: float64[n,79]`, `y: int64[n]`; `sample_ids: tuple[str,n]` (tên B duy nhất), `source_rows: tuple[int,n]`, `feature_names: tuple[str,79]` đúng bảng; `duplicate_group_ids: tuple[str,n]`; `schema_version: str`, `schema_checksum: str`, `dataset_sha256: str`; `audit: AuditReport`. Tất cả mảng cùng thứ tự hàng nguồn. |
-| AuditReport | `status: valid hoặc invalid`, `issues: list[Issue]`, `counts: map[str,int]`, `raw_headers: tuple[str,79]`; Issue gồm `code: str`, `message: str`, `row: int hoặc null`, `column: str hoặc null`, `sample_id: str hoặc null`. Không khẳng định sạch nếu mới khảo sát ô trống. |
+| DatasetBundle | `X: float64[n,79]`, `y: int64[n]`; `sample_ids: tuple[str,n]` (tên B duy nhất), `source_rows: tuple[int,n]`, `feature_names: tuple[str,79]` đúng bảng; `duplicate_group_ids: tuple[str,n]`; `schema_version: str`, `schema_checksum: str`, `dataset_sha256: str`; `audit_counts: map[str,int]` (số mẫu, số nhãn từng lớp, số nhóm, số nhóm/dòng trùng, số cột hằng). Dataclass frozen; tất cả mảng cùng thứ tự hàng nguồn. |
+| Audit (không có kiểu riêng) | Audit được gộp vào `load_dataset`: vi phạm bất kỳ kiểm tra nào thì raise `AuditError` với `code`, `message`, `context` (dòng Excel/cột/sample_id, không chứa toàn bộ ô). Không có trạng thái `invalid` được trả về, nên không thể fit trên bundle chưa audit. |
 | FeatureVector | `names: tuple[str,79]`, `values: tuple[float64,79]`; `schema_version`, `schema_checksum`, `extractor_version`, `constants_checksum`, `sequence_sha256: str`. values[i] thuộc names[i]; cấm vector rút gọn/partial. |
 | ExperimentConfig | `run_id: str`, `dataset_path: str`, `output_path: str`, `schema_checksum: str`, `dataset_sha256: str`, `seed: int`, `methods: list[Method]` có thứ tự và không trùng; `splitter: str`, `group_rule: str`, `folds: map[str,int]`, `grid: map[str,list[float64 hoặc str hoặc int]]`, `metric: str`, `tie_break: list[str]`, `budgets: map[str,float64]`, `workers: int`. Budget có khóa scope `outer_fold` và `final_tuning_refit`, đơn vị giây, hữu hạn dương (khởi điểm 7200 mỗi scope); không nullable. Lưu cấu hình resolved bất biến; giá trị và quy tắc chuẩn ở [protocol](experiment-protocol.md). |
 | RunSummary | `run_id: str`, `status: complete hoặc partial hoặc failed`, `config_checksum: str`, `dataset_sha256: str`, `manifest_path: str hoặc null`, `artifact_paths: list[str]`, `fold_results: list[FoldResult]`, `issues: list[Issue]`. Partial không có winner chính thức. |
@@ -124,7 +124,7 @@ Các kiểu bên dưới là đặc tả ngôn ngữ trung lập, biểu diễn 
 
 | Hàm dự kiến | Hành vi và lỗi |
 | --- | --- |
-| `load_dataset(path) -> DatasetBundle` | Đọc sheet/range cố định, normalize header có kiểm soát, audit và encode. Trả bundle chỉ khi valid; lỗi I/O, schema, nhãn, dữ liệu mang AuditReport; không trả bảng một phần để fit. |
+| `load_dataset(path) -> DatasetBundle` | Đọc sheet/range cố định, bóc một cặp nháy đơn ở header, audit rồi encode. Trả bundle thành công hoặc raise `AuditError` (`DATA_IO`, `SCHEMA_MISMATCH`, `INVALID_LABEL`, `DUPLICATE_ID`, `NON_NUMERIC`, `NON_FINITE`, `CONFLICTING_LABELS`); không trả bảng một phần để fit. Nhận thêm `expected_sha256`/`expected_schema_checksum` để khóa dữ liệu trước run. |
 | `validate_sequence(text) -> str` | text là str; raw hoặc FASTA đúng một record có header và nội dung. Bỏ khoảng trắng, viết hoa; chỉ `ACDEFGHIKLMNPQRSTVWY`; không bỏ ký tự khác. Rỗng, nhiều record, FASTA thiếu sequence, ký tự B/J/O/U/X/Z/*/-/digit hoặc L<2 đều lỗi có vị trí. Không có giới hạn dài tùy tiện. |
 | `extract_features(sequence, schema_version) -> FeatureVector` | Chỉ chuỗi chuẩn đã validate; từ chối schema không biết/chưa xác minh, constants thiếu, giá trị không hữu hạn. Hiện schema chỉ đọc bảng; extractor tương thích chưa được phép phát vector. |
 | `run_experiment(config) -> RunSummary` | Validate config/audit/manifest trước fit; lỗi tiền điều kiện dừng. Timeout ghi partial/checkpoint; lỗi runtime ghi failed/log rồi trả summary, không xếp hạng thiếu fold. Không mở test để chữa lỗi lựa chọn. |
@@ -140,16 +140,16 @@ Baseline/ANOVA/MI/SFS/SFFS/RFE đều kết thúc SVM RBF. Grid cuối C={0.1,1,
 
 ## Giao diện dự kiến
 
-Ví dụ sau **dự kiến, chưa triển khai, chưa kiểm chứng chạy**; tên package và flags có thể chốt khi coding. Không phải hướng dẫn cài đặt hiện có.
+Ví dụ CLI sau **chưa triển khai** (trừ dòng `data` đã có), dùng để chốt tên lệnh khi coding.
 
 ```text
-python -m tin_sinh audit --dataset dataset.xlsx
+python -m tin_sinh data --dataset dataset.xlsx          # đã có: in audit summary JSON
 python -m tin_sinh experiment --config configs/experiment.yaml
 python -m tin_sinh summarize --run runs/<run-id>
 python -m tin_sinh predict --fasta demo.fasta --model artifacts/<model-id>
 ```
 
-CLI dự kiến xuất JSON cùng schema kết quả, lỗi ra stderr; exit 0 hoàn tất, 2 sai input/config/schema, 3 runtime/timeout/partial. `predict` phải từ chối chạy khi extractor chưa xác minh; không dùng giá trị tạm để demo.
+CLI xuất JSON cùng schema kết quả, lỗi ra stderr; exit 0 hoàn tất, 2 sai input/config/schema, 3 runtime/timeout/partial. `predict` phải từ chối chạy khi extractor chưa xác minh; không dùng giá trị tạm để demo.
 
 ## Artifact mô hình
 
@@ -163,7 +163,9 @@ Mã lỗi ổn định dự kiến: `DATA_IO`, `SCHEMA_MISMATCH`, `INVALID_LABEL
 
 ## Kiểm chứng và tái lập
 
-Khi coding: test parser header có nháy, hoán vị cột, nhãn `na`, NaN/Inf và lỗi ô; kiểm tra manifest không giao nhóm ở mọi tầng. Kiểm chứng chuỗi raw/FASTA tương đương, invalid AA, nhiều record và L=0/1/2. Trước nghiệm thu extractor cần provenance công thức/hằng số, tính tay và các cặp chuỗi–vector nguồn bao phủ đủ 79 cột, cả nhóm AA, cặp TGR lặp/đảo, độ dài khác; đối chiếu tên/thứ tự và từng giá trị. Chốt tolerance theo độ chính xác nguồn trước so sánh, báo sai lệch từng cột; không nới để che sai công thức. Thiếu chuỗi tham chiếu hiện là phụ thuộc chưa giải quyết, không thể đảo ngược duy nhất vector để tạo chuỗi.
+Đã cài đặt (`tests/test_data.py`, `tests/test_cli.py`, 22 test): parser header có nháy, bỏ cột index, hoán vị/thiếu cột, nhãn `na` trước `a`, tên lặp, ô thiếu, ô không phải số, vector trùng cùng/khác nhãn, checksum khóa, lỗi file không tồn tại, và CLI exit code. Trên workbook thật test chốt 954 dòng, 477/477 nhãn, 73 nhóm trùng phủ 148 dòng, thứ tự 79 cột.
+
+Còn phải làm: kiểm tra manifest không giao nhóm ở mọi tầng (khi có `split`). Kiểm chứng chuỗi raw/FASTA tương đương, invalid AA, nhiều record và L=0/1/2 (khi có extractor). Trước nghiệm thu extractor cần provenance công thức/hằng số, tính tay và các cặp chuỗi–vector nguồn bao phủ đủ 79 cột, cả nhóm AA, cặp TGR lặp/đảo, độ dài khác; đối chiếu tên/thứ tự và từng giá trị. Chốt tolerance theo độ chính xác nguồn trước so sánh, báo sai lệch từng cột; không nới để che sai công thức. Thiếu chuỗi tham chiếu hiện là phụ thuộc chưa giải quyết, không thể đảo ngược duy nhất vector để tạo chuỗi.
 
 Lưu audit, manifest, config resolved, log/version/CPU/RAM/workers, metrics và predictions từng fold, selected names/path, timing không cộng trùng, timeout/checkpoint. Run ID riêng, không ghi đè. Kiểm tra save/load cho cùng score/label trong tolerance ghi rõ; kiểm tra model–extractor sai version/order bị từ chối. Các phép thử này là tiêu chí tương lai, chưa chạy trong nhiệm vụ tài liệu.
 
