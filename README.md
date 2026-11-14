@@ -6,9 +6,13 @@ Tin Sinh nghiên cứu phân loại protein thực vật thành dị nguyên (`1
 
 ## Dữ liệu hiện có
 
-Workbook người dùng cung cấp `dataset.xlsx`, sheet `S1-TableS1`, có header dòng 3, 954 mẫu có tên ở dòng 4–957: tên ở B, 79 đặc trưng ở C–CC; 477 tiền tố `a`, 477 tiền tố `na`. Nhãn kiểm tra `na` trước `a`: `na -> 0`, `a -> 1`. Đặc trưng gồm 33 thành phần, 36 TGR và 10 lý–hóa; giữ nguyên thứ tự workbook, kể cả HYS xen giữa nhóm. Workbook là đầu vào được cung cấp riêng, không được thêm vào commit tài liệu.
+**Đường dẫn chuẩn:** `dataset.xlsx` tại gốc repo, sheet `S1-TableS1` — dùng đúng tên này trong code, config và lệnh CLI. Workbook được cung cấp riêng, được ignore qua `.gitignore` (`dataset*.xlsx`) và không được commit.
 
-SHA-256 đã đối chiếu: `4353f06e37cc595904c8feb9258a68d65a24f1475f0b02ef4a83f77863d8d20f`. Chưa xác thực workbook là phụ lục gốc của bài báo; chưa có chuỗi/accession và chưa hoàn tất audit số hữu hạn, vector trùng hoặc xác thực sinh học nhãn. Xem nguồn và giới hạn trong tổng quan.
+Workbook có header dòng 3, 954 mẫu có tên ở dòng 4–957: tên ở B, 79 đặc trưng ở C–CC; 477 tiền tố `a`, 477 tiền tố `na`. Nhãn kiểm tra `na` trước `a`: `na -> 0`, `a -> 1`. Đặc trưng gồm 33 thành phần, 36 TGR và 10 lý–hóa; giữ nguyên thứ tự workbook, kể cả HYS xen giữa nhóm. Tên cột nguồn có nháy đơn bao ngoài (`'AAC1'`) và cột A là số thứ tự rỗng; loader phải bóc nháy và bỏ cột A.
+
+SHA-256 đã đối chiếu: `4353f06e37cc595904c8feb9258a68d65a24f1475f0b02ef4a83f77863d8d20f`.
+
+**Audit đọc-chỉ ngày 14/11/2026** (`pandas`/`openpyxl`, script tạm không commit): đúng 954 dòng có tên và 79 cột theo thứ tự; 0 ô thiếu, 0 ô không phải số, toàn bộ hữu hạn `float64`; 477 nhãn `a` / 477 `na`, không có tiền tố lạ; 0 cột hằng; **73 nhóm vector trùng phủ 148 dòng, 0 nhóm xung đột nhãn**. 148 dòng này bắt buộc phải giữ cùng phía ở mọi phép chia. Chưa xác thực workbook là phụ lục gốc của bài báo, chưa có chuỗi/accession và chưa xác thực sinh học nhãn; xem nguồn và giới hạn trong tổng quan.
 
 ## Đọc tài liệu
 

@@ -1,0 +1,11 @@
+# Dữ liệu nguồn: workbook được cung cấp riêng, không commit (xem README)
+dataset*.xlsx
+
+# Môi trường và cache Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Đầu ra thí nghiệm (run ID riêng, sinh khi chạy)
+runs/
+artifacts/
