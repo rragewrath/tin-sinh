@@ -102,18 +102,18 @@ Budget khởi điểm 2 giờ/phương pháp/outer fold gồm inner tuning và o
 
 ## Kết quả
 
-**Toàn bộ thực nghiệm project chưa chạy.** Bảng sau dành cho tổng hợp outer development, không phải điểm test. Mọi ô “chưa chạy” biểu thị chưa có số đo, không là 0. Số chiều thực chọn chưa có; baseline được cấu hình giữ 79 cột nhưng chưa fit. Không chép số liệu bài báo vào bảng này.
+**Chưa có kết quả test.** Baseline đã chạy 5 outer fold trên development (seed 42, chỉ dùng manifest development); bảng sau là kết quả development, không phải điểm test và không phải kết quả cuối. Mọi ô “chưa chạy” biểu thị chưa có số đo, không là 0. Số chiều thực chọn của các phương pháp chọn đặc trưng chưa có; baseline giữ 79 cột. Không chép số liệu bài báo vào bảng này.
 
 | Phương pháp | MCC mean ± SD; n_valid/5 | Chỉ số phụ: BA/Acc/Prec/Rec/Spec/F1/AUC | Số chiều thực chọn mean [min,max] | Tổng fit / wall; selection/tuning/refit | Trạng thái |
 | --- | --- | --- | --- | --- | --- |
-| Baseline | chưa chạy | chưa chạy | chưa chạy | chưa chạy | chưa chạy |
+| Baseline | 0,805 ± 0,044; 5/5 | 0,900 / 0,900 / 0,895 / 0,911 / 0,890 / 0,901 / 0,968 | 79 [79,79] | 2,59 s / 2,59 s; 0 / 2,43 s / 0,14 s | complete — development |
 | ANOVA | chưa chạy | chưa chạy | chưa chạy | chưa chạy | chưa chạy |
 | MI | chưa chạy | chưa chạy | chưa chạy | chưa chạy | chưa chạy |
 | SFS | chưa chạy | chưa chạy | chưa chạy | chưa chạy | chưa chạy |
 | SFFS | chưa chạy | chưa chạy | chưa chạy | chưa chạy | chưa chạy |
 | RFE | chưa chạy | chưa chạy | chưa chạy | chưa chạy | chưa chạy |
 
-Kết quả test, confusion matrix, paired delta, độ ổn định, thời gian dự đoán và tập con cuối đều **chưa chạy**. Chưa có model thắng hay artifact huấn luyện. Khi có dữ liệu sẽ bổ sung bảng test riêng, ghi cấu hình khóa và các metric/null reasons; nếu baseline thắng tránh tạo hai dòng kết quả trùng. Báo đầy đủ timeout/failed/partial, không chỉ trình bày lần chạy thuận lợi.
+Kết quả test, confusion matrix, paired delta giữa phương pháp, độ ổn định tập con, thời gian dự đoán và tập con cuối đều **chưa chạy** vì test còn niêm phong. Chưa có model thắng hay artifact huấn luyện. Khi có dữ liệu sẽ bổ sung bảng test riêng, ghi cấu hình khóa và các metric/null reasons; nếu baseline thắng tránh tạo hai dòng kết quả trùng. Báo đầy đủ timeout/failed/partial, không chỉ trình bày lần chạy thuận lợi.
 
 ## Thảo luận
 

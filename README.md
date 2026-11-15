@@ -2,7 +2,7 @@
 
 Tin Sinh nghiên cứu phân loại protein thực vật thành dị nguyên (`1`) và không dị nguyên (`0`), so sánh baseline đủ 79 đặc trưng với ANOVA, MI, SFS, SFFS và RFE; mọi bộ phân loại cuối dự kiến dùng SVM RBF.
 
-**Trạng thái 14/11/2026:** có bộ tài liệu thiết kế, bản thảo báo cáo và module dữ liệu (`tin_sinh.data`) đã kiểm thử. Chưa có code chọn đặc trưng/huấn luyện, chưa chạy thí nghiệm, chưa có phương pháp thắng hay demo chuỗi được nghiệm thu. Các giao diện CLI còn lại trong tài liệu là dự kiến, chưa phải lệnh chạy đã kiểm chứng.
+**Trạng thái 15/11/2026:** có bộ tài liệu thiết kế, bản thảo báo cáo, module dữ liệu/chia fold và baseline đã kiểm thử; baseline đã chạy 5 outer fold trên development. Chưa chạy test, chưa có phương pháp chọn đặc trưng nào được huấn luyện, chưa có phương pháp thắng hay demo chuỗi được nghiệm thu. Các giao diện CLI còn lại trong tài liệu là dự kiến, chưa phải lệnh chạy đã kiểm chứng.
 
 ## Dữ liệu hiện có
 
@@ -16,24 +16,40 @@ SHA-256 đã đối chiếu: `4353f06e37cc595904c8feb9258a68d65a24f1475f0b02ef4a
 
 ## Hiện trạng code
 
-Đã có **module dữ liệu và chia fold**:
+Đã có **module dữ liệu, chia fold và baseline**:
 
 - `tin_sinh/schema.py` — 79 tên theo thứ tự workbook, checksum JSON canonical.
 - `tin_sinh/data.py` — `load_dataset` + audit gộp trong loader (`AuditError`).
 - `tin_sinh/split.py` — `build_split_plan`: holdout → 5 outer → 3 inner → 3 wrapper, giữ nhóm vector trùng, xuất manifest JSON.
-- `tin_sinh/__main__.py` — CLI `data`, `split`.
+- `tin_sinh/metrics.py` — metric nhị phân, mọi mẫu số 0 trả `null` kèm lý do; MCC là chỉ số chính.
+- `tin_sinh/training.py` — baseline `StandardScaler + SVC(rbf)`, tune 6 cặp C/gamma bằng 3 inner fold, refit và chấm outer val **một lần**.
+- `tin_sinh/__main__.py` — CLI `data`, `split`, `experiment --method baseline`.
 
-Test: `tests/` — 37 test chạy trên `dataset.xlsx` cục bộ.
+Test: `tests/` — 59 test chạy trên `dataset.xlsx` cục bộ.
 
 ```powershell
 python -m venv .venv
 .venv\Scripts\pip install -r requirements.txt -r requirements-dev.txt
 .venv\Scripts\python -m tin_sinh data --dataset dataset.xlsx --lock
 .venv\Scripts\python -m tin_sinh split --dataset dataset.xlsx --seed 42 --out runs/smoke-42/manifest.json
+.venv\Scripts\python -m tin_sinh experiment --method baseline --seed 42 --out runs/baseline-dev
 .venv\Scripts\python -m pytest tests -q
 ```
 
-Kết quả thật với seed 42: test **191 mẫu** (95 không dị nguyên / 96 dị nguyên), development **763** (382/381), 5 outer fold có 153/153/153/152/152 mẫu validation, 73 nhóm trùng không nhóm nào bị tách giữa test và development. Lỗi audit/chia fold ra stderr với exit code 2. Chưa có module chọn đặc trưng, huấn luyện, đánh giá hay dự đoán.
+### Kết quả sơ bộ baseline — 5 outer fold development, seed 42
+
+Run `baseline-dev-20261115-155851`, manifest checksum `9b6d0397…ccd2dc`. **Tập test chưa mở.**
+
+| Chỉ số | Mean ± SD (n=5) |
+| --- | --- |
+| **MCC** | **0,805 ± 0,044** |
+| ROC-AUC | 0,968 ± 0,015 |
+| Accuracy | 0,900 ± 0,023 |
+| Balanced accuracy | 0,900 ± 0,023 |
+| Precision / Recall / Specificity | 0,895 / 0,911 / 0,890 |
+| F1 | 0,901 ± 0,024 |
+
+MCC từng fold: 0,769 / 0,778 / 0,869 / 0,831 / 0,776. Cấu hình được chọn trong inner tuning: `C=1, gamma=scale` (2 fold), `C=10, gamma=scale` (2 fold), `C=10, gamma=0.01` (1 fold). Tổng wall-clock 2,59 s (tuning 2,43 s, refit 0,14 s). Đây là mốc so sánh cho các phương pháp chọn đặc trưng, chưa phải kết quả cuối. Chưa có module chọn đặc trưng, đánh giá test hay dự đoán.
 
 ## Đọc tài liệu
 

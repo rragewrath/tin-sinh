@@ -114,7 +114,7 @@ Mọi phép chia mẫu số 0 ghi `null`/“không xác định” kèm lý do, 
 
 Với từng metric lưu `n_valid/n_expected`, mean trên các fold hợp lệ và SD mẫu (ddof=1); n_valid=0 thì mean/SD null, n_valid=1 thì SD null. Chỉ MCC đủ 5/5 và mọi fold complete mới được xếp hạng; mean từ ít fold chỉ là mô tả có nhãn thiếu. Không gộp dự đoán rồi gọi metric gộp là mean folds. Báo paired delta MCC so baseline trên cùng fold, tỷ lệ giảm chiều `1−k/79`, speedup baseline_time/method_time khi mẫu số dương, và chỉ số độ ổn định: tần suất chọn từng cột, tỷ lệ thuộc ba nhóm, Jaccard |A∩B|/|A∪B| từng cặp outer subsets. Không coi năm folds là năm thí nghiệm độc lập để suy ý nghĩa thống kê hoặc nhân quả sinh học.
 
-Các bảng sau **trống, chưa chạy**; “—” là chưa có số đo, không là 0.
+Các bảng sau ghi kết quả thật khi đã chạy; “—” là chưa có số đo, không là 0. Dòng baseline dưới đây là run `baseline-dev-20261115-155851`, seed 42, manifest checksum `9b6d0397…ccd2dc`, **chỉ 5 outer fold của development**; tập test chưa mở.
 
 | Method | Outer fold | Status | k / selected_names | C / gamma | TP TN FP FN | MCC | BA / Acc / Prec / Rec / Spec / F1 / AUC | Timing / log |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -122,7 +122,7 @@ Các bảng sau **trống, chưa chạy**; “—” là chưa có số đo, kh�
 
 | Method | Complete folds | MCC mean ± SD (n_valid) | Các metric phụ mean ± SD (n_valid riêng) | k mean [min,max] / giảm chiều | Fit tổng / wall tổng | Selection / tuning / refit | Status / đủ điều kiện |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Baseline | — | — | — | — | — | — | chưa chạy |
+| Baseline | 5/5 | 0.805 ± 0.044 (5) | BA 0.900, Acc 0.900, Prec 0.895, Rec 0.911, Spec 0.890, F1 0.901, AUC 0.968 (đều 5/5) | 79 [79,79] / 0% | 2,59 s / 2,59 s | 0 / 2,43 s / 0,14 s | complete — chỉ development; test niêm phong |
 | ANOVA | — | — | — | — | — | — | chưa chạy |
 | MI | — | — | — | — | — | — | chưa chạy |
 | SFS | — | — | — | — | — | — | chưa chạy |
