@@ -1,6 +1,6 @@
 # Tổng quan project Tin Sinh
 
-Trạng thái ngày 03/11/2026: tài liệu mô tả nghiên cứu dự kiến; chưa triển khai mô hình, huấn luyện hoặc có kết quả thực nghiệm.
+Trạng thái 15/11/2026: đã có module dữ liệu/chia fold, metric, baseline và hai filter ANOVA/MI; ba phương pháp đã chạy 5 outer fold trên development. Chưa chạy test, chưa có SFS/SFFS/RFE, phương pháp thắng hay demo chuỗi đã nghiệm thu.
 
 ## Bài toán
 
@@ -14,7 +14,7 @@ Giả thuyết cần kiểm chứng là một số tập con có thể giữ ch�
 
 Dữ liệu người dùng cung cấp là `dataset.xlsx`, sheet `S1-TableS1`: header dòng 3, 954 mẫu có tên ở dòng 4–957; cột B chứa tên, cột C–CC chứa 79 đặc trưng. Có 477 tên tiền tố `a` và 477 tên tiền tố `na`. Quy ước nhập là kiểm tra `na` trước `a`, mã hóa `na -> 0`, `a -> 1`; tên mẫu và số thứ tự chỉ là metadata, không đưa vào mô hình.
 
-Theo khảo sát ghi trong thiết kế, chưa thấy tên lặp hoặc ô trống trong 79 cột ở các mẫu có tên. Kiểm tra kiểu số, giá trị hữu hạn, vector trùng, xung đột nhãn và bất thường vẫn phải thực hiện trước thí nghiệm. Chưa có chuỗi gốc hoặc accession để đối chiếu từng mẫu; nhãn chưa được xác thực lại với cơ sở dữ liệu gốc.
+Audit ngày 14/11/2026 xác nhận 954 dòng, 79 cột đúng thứ tự, 0 ô thiếu/không phải số/không hữu hạn, 477/477 nhãn, 0 cột hằng; có 73 nhóm vector trùng phủ 148 dòng và 0 xung đột nhãn. Chưa có chuỗi gốc hoặc accession để đối chiếu từng mẫu; nhãn chưa được xác thực lại với cơ sở dữ liệu gốc.
 
 | Nhóm theo thiết kế project | Cột | Số lượng |
 | --- | --- | --- |
@@ -28,15 +28,15 @@ Bài báo nền mô tả dữ liệu 954 protein và bộ 79 descriptor, nhưng 
 
 ## Phạm vi
 
-Các phương pháp chính dự kiến là baseline đủ 79 cột, ANOVA, mutual information (MI), SFS, SFFS và RFE; mọi bộ phân loại cuối đều là SVM RBF. RFE dùng SVM tuyến tính để chọn cột. SBS, SBFS và chọn theo Random Forest chỉ là mở rộng nếu đủ ngân sách.
+Các phương pháp chính là baseline đủ 79 cột, ANOVA, mutual information (MI), SFS, SFFS và RFE; mọi bộ phân loại cuối đều là SVM RBF. Baseline, ANOVA và MI đã có code và kết quả development; SFS/SFFS/RFE chưa triển khai. RFE dùng SVM tuyến tính để chọn cột. SBS, SBFS và chọn theo Random Forest chỉ là mở rộng nếu đủ ngân sách.
 
-Thiết kế đánh giá dự kiến giữ khoảng 80% development và 20% test, seed 42; dùng nested CV 5 outer/3 inner trên development, có CV riêng bên trong SFS/SFFS. Nhóm vector trùng được giữ cùng phía ở mọi phép chia. Scaler và selector chỉ fit trên phần train tương ứng. Chọn phương pháp bằng development, khóa lựa chọn rồi chỉ đánh giá baseline và phương pháp thắng trên test. MCC là chỉ số chính; đồng thời báo cáo số cột, độ ổn định và thời gian. Cấu hình chi tiết được đặc tả riêng trong protocol thực nghiệm.
+Thiết kế đánh giá giữ khoảng 80% development và 20% test, seed 42; dùng nested CV 5 outer/3 inner trên development, có CV riêng bên trong SFS/SFFS. Nhóm vector trùng được giữ cùng phía ở mọi phép chia. Scaler và selector chỉ fit trên phần train tương ứng. Chọn phương pháp bằng development, khóa lựa chọn rồi chỉ đánh giá baseline và phương pháp thắng trên test. MCC là chỉ số chính; đồng thời báo cáo số cột, độ ổn định và thời gian. Cấu hình chi tiết được đặc tả riêng trong protocol thực nghiệm.
 
 Không triển khai website, cloud, deep learning, mô hình cấu trúc 3D hoặc so sánh toàn diện mọi bộ phân loại ở phiên bản đầu. Project không tái lập toàn bộ bài báo và không dùng điểm số bài báo làm kết quả của mình.
 
 ## Đầu vào và đầu ra
 
-- **Huấn luyện/so sánh:** nhận bảng 79 đặc trưng có sẵn; không bắt buộc FASTA của toàn bộ tập train. Đầu ra dự kiến gồm audit, manifest chia dữ liệu, cấu hình/log, metrics từng fold, tập cột được chọn, thời gian và artifact baseline/phương pháp thắng.
+- **Huấn luyện/so sánh:** nhận bảng 79 đặc trưng có sẵn; không bắt buộc FASTA của toàn bộ tập train. Đầu ra hiện có gồm audit, manifest chia dữ liệu, cấu hình/log, metrics từng fold, tập cột được chọn và thời gian; artifact baseline/phương pháp thắng chưa có.
 - **Demo:** nhận một bản ghi FASTA hoặc chuỗi AA thô qua hàm Python/CLI dự kiến. Chuẩn hóa chữ hoa và khoảng trắng; chỉ nhận 20 AA chuẩn, từ chối ký tự sai và chuỗi dưới 2 AA. Đầu ra dự kiến gồm nhãn, decision score và phiên bản mô hình/extractor; decision score không phải xác suất.
 
 Đường demo từ chuỗi chỉ được nghiệm thu sau khi extractor tương thích với schema huấn luyện được xác minh bằng công thức, hằng số và các cặp chuỗi–vector tham chiếu. Ánh xạ AAC, RGR/TGR, thứ tự cặp TGR, mẫu số và bảng AAindex còn cần đối chiếu; không tự thay bằng công thức gần giống. FASTA demo riêng chưa có vector tham chiếu không tự chứng minh tính tương thích. Thiếu chuỗi cũng hạn chế kiểm soát tương đồng protein; chia theo vector trùng không chứng minh các họ protein độc lập.
@@ -45,7 +45,7 @@ Không triển khai website, cloud, deep learning, mô hình cấu trúc 3D ho�
 
 Project dự kiến cung cấp so sánh nhất quán các phương pháp chọn đặc trưng cho SVM, quy trình đánh giá có thể chạy lại và phân tích đánh đổi chất lượng–số chiều–chi phí. Bài báo nền dùng SFS với KNN để đánh giá tập con; project chủ động tập trung vào SVM và mở rộng danh sách selector. Không chuyển diễn giải đặc trưng được chọn thành kết luận nhân quả sinh học.
 
-Hiện chưa có phương pháp thắng, tập con cuối hay số đo chất lượng/thời gian của project. Các đóng góp trên là mục tiêu, sẽ được kết luận theo thực nghiệm sau này, kể cả khi không cải thiện baseline.
+Các đóng góp trên là mục tiêu, sẽ được kết luận theo thực nghiệm sau này, kể cả khi không cải thiện baseline. Hiện đã có kết quả development cho baseline/ANOVA/MI nhưng chưa có phương pháp thắng, tập con cuối hay điểm test.
 
 ## Nguồn tham khảo
 

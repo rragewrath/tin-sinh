@@ -1,6 +1,6 @@
 # Hướng dẫn kỹ thuật Tin Sinh
 
-Ngày 03/11/2026, cập nhật 15/11/2026. Đây là hợp đồng triển khai; **`tin_sinh.data` (loader + audit), `tin_sinh.split` (manifest 4 tầng), `tin_sinh.metrics` và `tin_sinh.training` (baseline SVM) đã được cài đặt, 59 test**; các phương pháp chọn đặc trưng, đánh giá test và dự đoán từ chuỗi chưa có code. Từ điển có đủ tên 79 cột nhưng **chưa hoàn chỉnh về công thức**. Huấn luyện từ bảng có thể triển khai sau audit; dự đoán từ chuỗi phải chờ xác minh extractor. Xem [tổng quan](project-overview.md) và [thiết kế](superpowers/specs/2026-11-03-tin-sinh-design.md).
+Ngày 03/11/2026, cập nhật 15/11/2026. Đây là hợp đồng triển khai; **`tin_sinh.data` (loader + audit), `tin_sinh.split` (manifest 4 tầng), `tin_sinh.metrics`, `tin_sinh.selection` (ANOVA/MI) và `tin_sinh.training` (baseline + hai filter) đã được cài đặt, 86 test**; SFS/SFFS/RFE, đánh giá test và dự đoán từ chuỗi chưa có code. Từ điển có đủ tên 79 cột nhưng **chưa hoàn chỉnh về công thức**. Huấn luyện từ bảng có thể triển khai sau audit; dự đoán từ chuỗi phải chờ xác minh extractor. Xem [tổng quan](project-overview.md) và [thiết kế](superpowers/specs/2026-11-03-tin-sinh-design.md).
 
 ## Hợp đồng dữ liệu
 
@@ -132,7 +132,7 @@ Các kiểu bên dưới là đặc tả ngôn ngữ trung lập, biểu diễn 
 
 `Method` là một trong `baseline`, `ANOVA`, `MI`, `SFS`, `SFFS`, `RFE`; tên phương pháp và thứ tự phải nhất quán trong config và kết quả. Fold complete phải có tập con/params/predictions hoàn tất; mỗi metric không xác định vẫn giữ null và lý do, MCC null không đủ điều kiện xếp hạng.
 
-`data` + `split` sở hữu parse/audit/nhãn/group/manifest; `features` sở hữu schema/constants/extractor; `selection` cung cấp selector/đường đi/budget; `training` sở hữu pipeline/tuning/refit/serialization (đã có phần baseline); `evaluation` tính metric, timing, tổng hợp và predictions; `cli` chỉ parse input và gọi các hợp đồng, không chứa logic fit riêng.
+`data` + `split` sở hữu parse/audit/nhãn/group/manifest; `features` sở hữu schema/constants/extractor; `selection` cung cấp selector/đường đi/budget (đã có filter ANOVA/MI); `training` sở hữu pipeline/tuning/refit/serialization (đã có baseline + ANOVA/MI); `evaluation` tính metric, timing, tổng hợp và predictions; `cli` chỉ parse input và gọi các hợp đồng, không chứa logic fit riêng.
 
 Trình tự dự kiến: đóng băng audit và manifest development/test khoảng 80/20, seed 42; nested CV 5 outer/3 inner trên development. Mọi tầng giữ nhóm vector trùng. Scaler/selector chỉ fit phần train tương ứng. SFS/SFFS có 3-fold nội bộ riêng với scaler+SVM RBF cố định C=1, gamma=scale; RFE dùng LinearSVC C=1, bước 1 với scaling được fit đúng phạm vi. Refit pipeline trên outer train rồi chấm outer validation một lần. Không chuyển selector đã fit toàn development vào outer folds.
 
@@ -140,12 +140,14 @@ Baseline/ANOVA/MI/SFS/SFFS/RFE đều kết thúc SVM RBF. Grid cuối C={0.1,1,
 
 ## Giao diện dự kiến
 
-Ví dụ CLI sau: `data`, `split`, `experiment --method baseline` **đã có**; các lệnh/phương pháp còn lại chưa triển khai.
+Ví dụ CLI sau: `data`, `split`, `experiment --method baseline|anova|mi` **đã có**; các lệnh/phương pháp còn lại chưa triển khai.
 
 ```text
 python -m tin_sinh data  --dataset dataset.xlsx --lock            # audit summary JSON
 python -m tin_sinh split --dataset dataset.xlsx --seed 42 --out runs/<run-id>/manifest.json
 python -m tin_sinh experiment --method baseline --seed 42 --out runs/<run-id>
+python -m tin_sinh experiment --method anova --seed 42 --out runs/<run-id>
+python -m tin_sinh experiment --method mi --seed 42 --out runs/<run-id>
 python -m tin_sinh experiment --config configs/experiment.yaml    # dự kiến, chưa có config loader
 python -m tin_sinh summarize --run runs/<run-id>                  # dự kiến
 python -m tin_sinh predict --fasta demo.fasta --model artifacts/<model-id>  # dự kiến
@@ -165,11 +167,13 @@ Mã lỗi ổn định dự kiến: `DATA_IO`, `SCHEMA_MISMATCH`, `INVALID_LABEL
 
 ## Kiểm chứng và tái lập
 
-Đã cài đặt (`tests/test_data.py`, `tests/test_split.py`, `tests/test_metrics.py`, `tests/test_training.py`, `tests/test_cli.py`, 59 test): parser header có nháy, bỏ cột index, hoán vị/thiếu cột, nhãn `na` trước `a`, tên lặp, ô thiếu, ô không phải số, vector trùng cùng/khác nhãn, checksum khóa, lỗi file không tồn tại, CLI exit code. Trên workbook thật test chốt 954 dòng, 477/477 nhãn, 73 nhóm trùng phủ 148 dòng, thứ tự 79 cột.
+Đã cài đặt (`tests/test_data.py`, `tests/test_split.py`, `tests/test_metrics.py`, `tests/test_selection.py`, `tests/test_training.py`, `tests/test_cli.py`, 86 test): parser header có nháy, bỏ cột index, hoán vị/thiếu cột, nhãn `na` trước `a`, tên lặp, ô thiếu, ô không phải số, vector trùng cùng/khác nhãn, checksum khóa, lỗi file không tồn tại, CLI exit code. Trên workbook thật test chốt 954 dòng, 477/477 nhãn, 73 nhóm trùng phủ 148 dòng, thứ tự 79 cột.
 
 Với split, test chốt: test/development không giao mẫu và không giao nhóm; 5 outer fold phủ development đúng một lần mỗi mẫu; 3 inner fold phủ đúng outer train; 3 wrapper fold phủ đúng inner train; mọi fold có đủ hai lớp; scope con khớp train của parent fold; cùng seed cho manifest checksum trùng, seed khác đổi phép chia; manifest tự chứa và ghi lại được; ca thiếu nhóm/một lớp/không đủ fold raise `SPLIT_INFEASIBLE`.
 
 Với metric và baseline: metric có mẫu số 0 trả `null` kèm lý do (không thành 0), MCC khớp công thức thủ công, SD dùng ddof=1; baseline chốt 5/5 fold complete, thứ tự lưới C-major, mỗi mẫu development làm validation đúng một lần, predictions không chứa sample ID của test, chạy lại cho cùng MCC/params, budget cực nhỏ cho `partial` + timeout chứ không xếp hạng, ghi `summary.json`/`predictions.csv`. Kết quả development: MCC 0,805 ± 0,044 (5 fold, seed 42); test chưa mở.
+
+Với ANOVA/MI: cột tín hiệu được xếp đầu, cột hằng nhận `-inf` và không bao giờ được chọn, top-k sắp theo thứ tự schema, hòa điểm giữ thứ tự schema, MI tái lập với seed 42, `k` ngoài khoảng bị từ chối, lưới 36 ứng viên theo thứ tự k→C→gamma. Chạy thật: mỗi mẫu development vẫn làm validation đúng một lần, `selected_names` đúng `k`, selection không vượt tuning/refit, chạy lại cho cùng tập con và MCC. Kết quả development: ANOVA 0,797 ± 0,061 với k trung bình 42; MI 0,786 ± 0,034 với k trung bình 40; test chưa mở.
 
 Còn phải làm: kiểm chứng chuỗi raw/FASTA tương đương, invalid AA, nhiều record và L=0/1/2 (khi có extractor). Trước nghiệm thu extractor cần provenance công thức/hằng số, tính tay và các cặp chuỗi–vector nguồn bao phủ đủ 79 cột, cả nhóm AA, cặp TGR lặp/đảo, độ dài khác; đối chiếu tên/thứ tự và từng giá trị. Chốt tolerance theo độ chính xác nguồn trước so sánh, báo sai lệch từng cột; không nới để che sai công thức. Thiếu chuỗi tham chiếu hiện là phụ thuộc chưa giải quyết, không thể đảo ngược duy nhất vector để tạo chuỗi.
 

@@ -13,7 +13,7 @@ import sys
 from .data import DEFAULT_DATASET_PATH, EXPECTED_DATASET_SHA256, load_dataset
 from .errors import TinSinhError
 from .split import DEFAULT_FOLDS, DEFAULT_SEED, build_split_plan
-from .training import DEFAULT_BUDGET_SECONDS, run_baseline_development, write_run
+from .training import DEFAULT_BUDGET_SECONDS, run_development, write_run
 
 
 def _build_parser() -> argparse.ArgumentParser:
@@ -34,7 +34,7 @@ def _build_parser() -> argparse.ArgumentParser:
 
     experiment = subparsers.add_parser("experiment", help="chạy thí nghiệm trên development")
     experiment.add_argument("--dataset", default=str(DEFAULT_DATASET_PATH))
-    experiment.add_argument("--method", default="baseline", choices=["baseline"])
+    experiment.add_argument("--method", default="baseline", choices=["baseline", "anova", "mi"])
     experiment.add_argument("--seed", type=int, default=DEFAULT_SEED)
     experiment.add_argument("--out", required=True, help="thư mục run (run ID riêng, không ghi đè)")
     experiment.add_argument("--budget-seconds", type=float, default=DEFAULT_BUDGET_SECONDS)
@@ -79,14 +79,19 @@ def main(argv: list[str] | None = None) -> int:
                 payload["manifest_path"] = args.out
         else:
             plan = build_split_plan(bundle, seed=args.seed)
-            summary = run_baseline_development(
-                bundle, plan, budget_seconds=args.budget_seconds
+            summary = run_development(
+                bundle,
+                plan,
+                method=args.method,
+                budget_seconds=args.budget_seconds,
+                seed=args.seed,
             )
             out_dir = write_run(summary, args.out)
-            aggregated = summary.to_dict()["aggregate"]
+            report = summary.to_dict()
             payload = {
                 "ok": True,
                 "run_id": summary.run_id,
+                "method": summary.method,
                 "status": summary.status,
                 "out": str(out_dir),
                 "manifest_checksum": plan.manifest_checksum(),
@@ -95,13 +100,16 @@ def main(argv: list[str] | None = None) -> int:
                         "outer_fold": fold.outer_fold,
                         "status": fold.status,
                         "params": fold.params,
+                        "k": len(fold.selected_names),
                         "mcc": fold.metrics.get("mcc"),
                         "roc_auc": fold.metrics.get("roc_auc"),
                         "timing_seconds": fold.timing_seconds,
                     }
                     for fold in summary.folds
                 ],
-                "aggregate": aggregated,
+                "aggregate": report["aggregate"],
+                "k_summary": report["k_summary"],
+                "timing_totals_seconds": report["timing_totals_seconds"],
                 "test_evaluated": False,
             }
     except TinSinhError as exc:

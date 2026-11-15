@@ -114,20 +114,36 @@ Mọi phép chia mẫu số 0 ghi `null`/“không xác định” kèm lý do, 
 
 Với từng metric lưu `n_valid/n_expected`, mean trên các fold hợp lệ và SD mẫu (ddof=1); n_valid=0 thì mean/SD null, n_valid=1 thì SD null. Chỉ MCC đủ 5/5 và mọi fold complete mới được xếp hạng; mean từ ít fold chỉ là mô tả có nhãn thiếu. Không gộp dự đoán rồi gọi metric gộp là mean folds. Báo paired delta MCC so baseline trên cùng fold, tỷ lệ giảm chiều `1−k/79`, speedup baseline_time/method_time khi mẫu số dương, và chỉ số độ ổn định: tần suất chọn từng cột, tỷ lệ thuộc ba nhóm, Jaccard |A∩B|/|A∪B| từng cặp outer subsets. Không coi năm folds là năm thí nghiệm độc lập để suy ý nghĩa thống kê hoặc nhân quả sinh học.
 
-Các bảng sau ghi kết quả thật khi đã chạy; “—” là chưa có số đo, không là 0. Dòng baseline dưới đây là run `baseline-dev-20261115-155851`, seed 42, manifest checksum `9b6d0397…ccd2dc`, **chỉ 5 outer fold của development**; tập test chưa mở.
+Các bảng sau ghi kết quả thật khi đã chạy; “—” là chưa có số đo, không là 0. Ba run dưới đây (`baseline-dev-20261115-163318`, `anova-dev-20261115-162401`, `mi-dev-20261115-162642`) dùng seed 42 và cùng manifest checksum `9b6d0397…ccd2dc`, **chỉ 5 outer fold của development**; tập test chưa mở. Danh sách cột đầy đủ của từng fold nằm trong `summary.json` của run tương ứng (thư mục `runs/` bị git ignore, không commit).
 
 | Method | Outer fold | Status | k / selected_names | C / gamma | TP TN FP FN | MCC | BA / Acc / Prec / Rec / Spec / F1 / AUC | Timing / log |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| — | — | chưa chạy | — | — | — | — | — | — |
+| Baseline | 0 | complete | 79 / đủ 79 cột | C=1, gamma=scale | 63 72 5 13 | 0.7688 | 0.882 / 0.882 / 0.926 / 0.829 / 0.935 / 0.875 / 0.960 | sel 0 / total 0.64 s |
+| Baseline | 1 | complete | 79 / đủ 79 cột | C=1, gamma=scale | 67 69 7 10 | 0.7784 | 0.889 / 0.889 / 0.905 / 0.870 / 0.908 / 0.887 / 0.947 | sel 0 / total 0.59 s |
+| Baseline | 2 | complete | 79 / đủ 79 cột | C=10, gamma=0.01 | 71 72 5 5 | 0.8693 | 0.935 / 0.935 / 0.934 / 0.934 / 0.935 / 0.934 / 0.978 | sel 0 / total 0.47 s |
+| Baseline | 3 | complete | 79 / đủ 79 cột | C=10, gamma=scale | 72 67 9 4 | 0.8307 | 0.914 / 0.914 / 0.889 / 0.947 / 0.882 / 0.917 / 0.977 | sel 0 / total 0.51 s |
+| Baseline | 4 | complete | 79 / đủ 79 cột | C=10, gamma=scale | 74 60 16 2 | 0.7764 | 0.882 / 0.882 / 0.822 / 0.974 / 0.789 / 0.892 / 0.979 | sel 0 / total 0.57 s |
+| ANOVA | 0 | complete | 20 / chi tiết trong summary.json | C=10, gamma=scale | 66 66 11 10 | 0.7256 | 0.863 / 0.863 / 0.857 / 0.868 / 0.857 / 0.863 / 0.943 | sel 0.158 s / total 2.17 s |
+| ANOVA | 1 | complete | 30 / chi tiết trong summary.json | C=10, gamma=scale | 69 68 8 8 | 0.7908 | 0.895 / 0.895 / 0.896 / 0.896 / 0.895 / 0.896 / 0.954 | sel 0.119 s / total 1.87 s |
+| ANOVA | 2 | complete | 40 / chi tiết trong summary.json | C=10, gamma=scale | 68 75 2 8 | 0.8719 | 0.934 / 0.935 / 0.971 / 0.895 / 0.974 / 0.932 / 0.978 | sel 0.139 s / total 1.89 s |
+| ANOVA | 3 | complete | 60 / chi tiết trong summary.json | C=10, gamma=scale | 72 68 8 4 | 0.8433 | 0.921 / 0.921 / 0.900 / 0.947 / 0.895 / 0.923 / 0.984 | sel 0.167 s / total 2.19 s |
+| ANOVA | 4 | complete | 60 / chi tiết trong summary.json | C=10, gamma=0.01 | 71 62 14 5 | 0.7553 | 0.875 / 0.875 / 0.835 / 0.934 / 0.816 / 0.882 / 0.977 | sel 0.148 s / total 2.14 s |
+| MI | 0 | complete | 30 / chi tiết trong summary.json | C=10, gamma=scale | 66 66 11 10 | 0.7256 | 0.863 / 0.863 / 0.857 / 0.868 / 0.857 / 0.863 / 0.960 | sel 28.103 s / total 30.04 s |
+| MI | 1 | complete | 30 / chi tiết trong summary.json | C=10, gamma=scale | 72 65 11 5 | 0.7932 | 0.895 / 0.895 / 0.867 / 0.935 / 0.855 / 0.900 / 0.943 | sel 24.820 s / total 26.69 s |
+| MI | 2 | complete | 40 / chi tiết trong summary.json | C=10, gamma=scale | 70 68 9 6 | 0.8046 | 0.902 / 0.902 / 0.886 / 0.921 / 0.883 / 0.903 / 0.969 | sel 26.654 s / total 28.55 s |
+| MI | 3 | complete | 40 / chi tiết trong summary.json | C=10, gamma=scale | 73 64 12 3 | 0.8083 | 0.901 / 0.901 / 0.859 / 0.961 / 0.842 / 0.907 / 0.975 | sel 29.551 s / total 31.69 s |
+| MI | 4 | complete | 60 / chi tiết trong summary.json | C=10, gamma=scale | 74 62 14 2 | 0.7995 | 0.895 / 0.895 / 0.841 / 0.974 / 0.816 / 0.902 / 0.978 | sel 32.205 s / total 34.47 s |
 
 | Method | Complete folds | MCC mean ± SD (n_valid) | Các metric phụ mean ± SD (n_valid riêng) | k mean [min,max] / giảm chiều | Fit tổng / wall tổng | Selection / tuning / refit | Status / đủ điều kiện |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Baseline | 5/5 | 0.805 ± 0.044 (5) | BA 0.900, Acc 0.900, Prec 0.895, Rec 0.911, Spec 0.890, F1 0.901, AUC 0.968 (đều 5/5) | 79 [79,79] / 0% | 2,59 s / 2,59 s | 0 / 2,43 s / 0,14 s | complete — chỉ development; test niêm phong |
-| ANOVA | — | — | — | — | — | — | chưa chạy |
-| MI | — | — | — | — | — | — | chưa chạy |
+| Baseline | 5/5 | 0.805 ± 0.044 (5) | BA 0.900, Acc 0.900, Prec 0.895, Rec 0.911, Spec 0.890, F1 0.901, AUC 0.968 (đều 5/5) | 79 [79,79] / 0% | 2,77 s / 2,77 s | 0 / 2,60 s / 0,16 s | complete — chỉ development; test niêm phong |
+| ANOVA | 5/5 | 0.797 ± 0.061 (5) | BA 0.898, Acc 0.898, Prec 0.892, Rec 0.908, Spec 0.887, F1 0.899, AUC 0.967 (đều 5/5) | 42 [20,60] / 47% | 10,26 s / 10,26 s | 0,73 / 10,15 s / 0,10 s | complete — chỉ development; test niêm phong |
+| MI | 5/5 | 0.786 ± 0.034 (5) | BA 0.891, Acc 0.891, Prec 0.862, Rec 0.932, Spec 0.851, F1 0.895, AUC 0.965 (đều 5/5) | 40 [30,60] / 49% | 151,43 s / 151,43 s | 141,33 / 149,74 s / 1,67 s | complete — chỉ development; test niêm phong |
 | SFS | — | — | — | — | — | — | chưa chạy |
 | SFFS | — | — | — | — | — | — | chưa chạy |
 | RFE | — | — | — | — | — | — | chưa chạy |
+
+Paired delta MCC so baseline trên cùng 5 fold: ANOVA −0,0074 ± 0,0243 (3/5 fold cao hơn), MI −0,0185 ± 0,0374 (2/5 fold cao hơn). Theo quy tắc gần tương đương 0,01, ANOVA nằm trong ngưỡng còn MI thấp hơn; đây là mô tả development, chưa phải kết luận thắng. Selection của MI tốn 141,33 s so 0,73 s của ANOVA mà MCC trung bình không cao hơn. Chưa tính Jaccard/tần suất cột vì chưa có bảng stability trong run.
 
 | Test model khóa | Config/artifact checksum | k | Metric / confusion counts | Vector cold/warm latency | Chuỗi end-to-end / extractor | Status |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -149,7 +165,7 @@ Mỗi run có ID riêng, không ghi đè: audit đầy đủ, workbook SHA-256/s
 
 Lần theo outer fold 1: Otrain không chứa Oval hoặc test; inner fold 1 chia riêng trong Otrain. Filter/RFE và scaler cuối chỉ fit Itrain. Với wrapper fold 1 bên trong Itrain, Wtrain/Wval không giao nhóm; scaler phụ chỉ fit Wtrain, score Wval chỉ dùng cho chọn tập con. Sau chọn tập con, fit scaler/SVM cuối trên Itrain, chấm Ival; không mang fitted object sang inner khác. Sau tuning, refit selector trên Otrain với wrapper splits mới trong Otrain rồi chấm Oval; không fit hoặc chọn cấu hình từ Oval. Bước cuối chỉ dùng development để chọn phương pháp/config/refit trước mở test.
 
-Kiểm tra khi coding phải chứng minh ID/nhóm đi qua đủ bốn phạm vi holdout/outer/inner/wrapper và final tuning/refit, scaler không học validation; fail ngay khi sai index local hoặc mất groups. Đối chiếu technical-guide và thiết kế: seed 42, tỷ lệ xấp xỉ 80/20, 5/3/3 folds, đủ sáu phương pháp, grid và estimator phụ cố định, MCC/0.01, budget 2 giờ, baseline có thể thắng. Đây là tiêu chí kiểm chứng tương lai, chưa chạy kiểm thử Python hoặc thí nghiệm trong nhiệm vụ tài liệu.
+Kiểm tra khi coding phải chứng minh ID/nhóm đi qua đủ bốn phạm vi holdout/outer/inner/wrapper và final tuning/refit, scaler không học validation; fail ngay khi sai index local hoặc mất groups. Đối chiếu technical-guide và thiết kế: seed 42, tỷ lệ xấp xỉ 80/20, 5/3/3 folds, đủ sáu phương pháp, grid và estimator phụ cố định, MCC/0.01, budget 2 giờ, baseline có thể thắng. Phần dữ liệu, chia fold, metric, baseline và ANOVA/MI đã có test cùng run development; SFS/SFFS/RFE, final tuning/refit trên toàn development và đánh giá test vẫn là tiêu chí chưa chạy.
 
 ## Nguồn kỹ thuật
 

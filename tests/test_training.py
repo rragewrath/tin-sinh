@@ -10,10 +10,13 @@ import pytest
 
 from tin_sinh import build_split_plan, load_dataset
 from tin_sinh.data import DatasetBundle
+from tin_sinh.schema import FEATURE_NAMES
 from tin_sinh.training import (
     build_model,
     candidate_grid,
     run_baseline_development,
+    run_development,
+    selector_params,
     write_run,
 )
 
@@ -46,12 +49,21 @@ def test_candidate_grid_order_is_locked():
     assert grid[0] == {"C": 0.1, "gamma": "scale"}
     assert grid[1] == {"C": 0.1, "gamma": 0.01}
     assert grid[-1] == {"C": 10.0, "gamma": 0.01}
-    assert candidate_grid({"C": [1.0], "gamma": ["scale"]}) == [{"C": 1.0, "gamma": "scale"}]
+    assert candidate_grid("baseline", {"C": [1.0], "gamma": ["scale"]}) == [
+        {"C": 1.0, "gamma": "scale"}
+    ]
 
 
 def test_invalid_grid_is_rejected():
     with pytest.raises(ValueError):
-        candidate_grid({"C": [1.0]})
+        candidate_grid("baseline", {"degree": [3]})
+
+
+def test_partial_grid_falls_back_to_locked_defaults():
+    grid = candidate_grid("baseline", {"C": [1.0]})
+    assert len(grid) == 2
+    assert {candidate["gamma"] for candidate in grid} == {"scale", 0.01}
+    assert {candidate["C"] for candidate in grid} == {1.0}
 
 
 def test_build_model_is_scaler_plus_svc():
@@ -144,6 +156,10 @@ def test_tiny_budget_marks_timeout_without_ranking(bundle, plan):
     assert timed_out.status == "partial"
     assert all(fold.status == "timeout" for fold in timed_out.folds)
     assert all(fold.metrics == {} for fold in timed_out.folds)
+    aggregated = timed_out.to_dict()["aggregate"]
+    assert aggregated["mcc"]["n_valid"] == 0
+    assert aggregated["mcc"]["n_expected"] == 5
+    assert aggregated["mcc"]["mean"] is None
 
 
 @needs_dataset
@@ -172,3 +188,93 @@ def test_bundle_plan_mismatch_is_rejected(bundle, plan):
     )
     with pytest.raises(ValueError):
         run_baseline_development(mismatched, plan)
+
+
+# --- ANOVA / MI -----------------------------------------------------------
+
+
+def test_selector_grid_order_is_k_major():
+    grid = candidate_grid("anova")
+    assert len(grid) == 36
+    assert grid[0] == {"k": 5, "C": 0.1, "gamma": "scale"}
+    assert grid[1] == {"k": 5, "C": 0.1, "gamma": 0.01}
+    assert grid[6] == {"k": 10, "C": 0.1, "gamma": "scale"}
+    assert grid[-1] == {"k": 60, "C": 10.0, "gamma": 0.01}
+
+
+def test_baseline_grid_rejects_k_key():
+    with pytest.raises(ValueError):
+        candidate_grid("baseline", {"k": [5]})
+
+
+@pytest.mark.parametrize("method", ["anova", "mi"])
+def test_selector_run_is_complete_and_respects_k(bundle, plan, method):
+    summary = run_development(
+        bundle,
+        plan,
+        method=method,
+        grid={"k": [10], "C": [1.0], "gamma": ["scale"]},
+        run_id=f"test-{method}",
+    )
+    assert summary.status == "complete"
+    assert len(summary.folds) == 5
+    test_ids = {bundle.sample_ids[i] for i in plan.test_indices()}
+    for fold in summary.folds:
+        assert fold.status == "complete"
+        assert fold.params == {"k": 10, "C": 1.0, "gamma": "scale"}
+        assert len(fold.selected_names) == 10
+        assert set(fold.selected_names) <= set(FEATURE_NAMES)
+        assert fold.metrics["mcc"] is not None
+        assert not (set(fold.predictions["sample_ids"]) & test_ids)
+
+
+@pytest.mark.parametrize("method", ["anova", "mi"])
+def test_selector_run_keeps_timing_consistent(bundle, plan, method):
+    summary = run_development(
+        bundle,
+        plan,
+        method=method,
+        grid={"k": [5], "C": [1.0], "gamma": ["scale"]},
+        run_id=f"timing-{method}",
+    )
+    for fold in summary.folds:
+        timing = fold.timing_seconds
+        # selection nằm trong tuning/refit, không cộng thêm vào tổng
+        assert timing["selection_tuning_wall_seconds"] <= timing["tuning_wall_seconds"] + 1e-6
+        assert timing["selection_refit_wall_seconds"] <= timing["outer_refit_wall_seconds"] + 1e-6
+        assert timing["outer_refit_wall_seconds"] <= timing["outer_total_wall_seconds"] + 1e-6
+
+
+def test_selector_run_is_deterministic(bundle, plan):
+    first = run_development(
+        bundle, plan, method="anova", grid={"k": [20], "C": [0.1], "gamma": [0.01]}, run_id="a"
+    )
+    second = run_development(
+        bundle, plan, method="anova", grid={"k": [20], "C": [0.1], "gamma": [0.01]}, run_id="b"
+    )
+    assert [fold.selected_names for fold in first.folds] == [fold.selected_names for fold in second.folds]
+    assert [fold.metrics["mcc"] for fold in first.folds] == [fold.metrics["mcc"] for fold in second.folds]
+
+
+def test_k_summary_is_reported_for_selectors(bundle, plan):
+    summary = run_development(
+        bundle, plan, method="anova", grid={"k": [5], "C": [1.0], "gamma": ["scale"]}, run_id="k"
+    )
+    payload = summary.to_dict()
+    assert payload["k_summary"]["mean"] == 5
+    assert payload["k_summary"]["min"] == 5
+    assert payload["k_summary"]["max"] == 5
+    assert payload["config"]["n_candidates"] == 1
+    assert payload["config"]["selector"].startswith("anova")
+
+
+def test_selector_params_are_recorded():
+    assert selector_params("baseline", 42) is None
+    assert selector_params("anova", 42) == {"score": "f_classif"}
+    mi = selector_params("mi", 42)
+    assert mi == {
+        "score": "mutual_info_classif",
+        "n_neighbors": 3,
+        "discrete_features": False,
+        "random_state": 42,
+    }

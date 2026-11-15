@@ -2,11 +2,11 @@
 
 **Đề tài:** So sánh các phương pháp chọn đặc trưng cho SVM trong phân loại protein thực vật dị nguyên.
 
-Sinh viên, mã sinh viên, lớp, giảng viên và tên học phần chính thức: **chưa được cung cấp**. Bản thảo ngày 03/11/2026. Trạng thái: thiết kế nghiên cứu; chưa triển khai mô hình, chưa chạy huấn luyện, chưa có kết quả thực nghiệm hoặc demo đã nghiệm thu.
+Sinh viên, mã sinh viên, lớp, giảng viên và tên học phần chính thức: **chưa được cung cấp**. Bản thảo ngày 03/11/2026, cập nhật 15/11/2026. Trạng thái: đã có module dữ liệu/chia fold, metric, baseline và hai filter ANOVA/MI; cả ba phương pháp đã chạy 5 outer fold trên development. Chưa chạy test, chưa có SFS/SFFS/RFE, chưa có phương pháp thắng hoặc demo đã nghiệm thu.
 
 ## Tóm tắt
 
-Nghiên cứu dự kiến đánh giá việc chọn đặc trưng khi phân loại protein thực vật thành dị nguyên và không dị nguyên bằng SVM với kernel RBF. Đầu vào hiện có là bảng 954 mẫu và 79 đặc trưng; hai lớp theo tiền tố tên có cùng số lượng 477 mẫu. Sáu phương pháp gồm baseline đủ cột, ANOVA, mutual information (MI), SFS, SFFS và RFE. Thiết kế giữ một tập test riêng, dùng nested cross-validation có nhóm trên development và đặt MCC làm chỉ số chính. Chất lượng dự đoán sẽ được xem xét cùng số chiều, độ ổn định và tổng chi phí fit. Báo cáo hiện trình bày dữ liệu, cơ sở phương pháp và protocol; chưa có căn cứ để xác định phương pháp tốt nhất. Nhánh dự đoán từ chuỗi FASTA còn phụ thuộc xác minh extractor tương thích với bảng huấn luyện.
+Nghiên cứu dự kiến đánh giá việc chọn đặc trưng khi phân loại protein thực vật thành dị nguyên và không dị nguyên bằng SVM với kernel RBF. Đầu vào hiện có là bảng 954 mẫu và 79 đặc trưng; hai lớp theo tiền tố tên có cùng số lượng 477 mẫu. Sáu phương pháp gồm baseline đủ cột, ANOVA, mutual information (MI), SFS, SFFS và RFE. Thiết kế giữ một tập test riêng, dùng nested cross-validation có nhóm trên development và đặt MCC làm chỉ số chính. Chất lượng dự đoán sẽ được xem xét cùng số chiều, độ ổn định và tổng chi phí fit. Báo cáo hiện trình bày dữ liệu, cơ sở phương pháp và protocol, kèm kết quả development của ba phương pháp đầu; chưa có căn cứ để xác định phương pháp tốt nhất. Nhánh dự đoán từ chuỗi FASTA còn phụ thuộc xác minh extractor tương thích với bảng huấn luyện.
 
 ## Đặt vấn đề
 
@@ -102,18 +102,20 @@ Budget khởi điểm 2 giờ/phương pháp/outer fold gồm inner tuning và o
 
 ## Kết quả
 
-**Chưa có kết quả test.** Baseline đã chạy 5 outer fold trên development (seed 42, chỉ dùng manifest development); bảng sau là kết quả development, không phải điểm test và không phải kết quả cuối. Mọi ô “chưa chạy” biểu thị chưa có số đo, không là 0. Số chiều thực chọn của các phương pháp chọn đặc trưng chưa có; baseline giữ 79 cột. Không chép số liệu bài báo vào bảng này.
+**Chưa có kết quả test.** Ba phương pháp đầu đã chạy 5 outer fold trên development (seed 42, cùng manifest); bảng sau là kết quả development, không phải điểm test và không phải kết quả cuối. Mọi ô “chưa chạy” biểu thị chưa có số đo, không là 0. Không chép số liệu bài báo vào bảng này.
 
 | Phương pháp | MCC mean ± SD; n_valid/5 | Chỉ số phụ: BA/Acc/Prec/Rec/Spec/F1/AUC | Số chiều thực chọn mean [min,max] | Tổng fit / wall; selection/tuning/refit | Trạng thái |
 | --- | --- | --- | --- | --- | --- |
-| Baseline | 0,805 ± 0,044; 5/5 | 0,900 / 0,900 / 0,895 / 0,911 / 0,890 / 0,901 / 0,968 | 79 [79,79] | 2,59 s / 2,59 s; 0 / 2,43 s / 0,14 s | complete — development |
-| ANOVA | chưa chạy | chưa chạy | chưa chạy | chưa chạy | chưa chạy |
-| MI | chưa chạy | chưa chạy | chưa chạy | chưa chạy | chưa chạy |
+| Baseline | 0,805 ± 0,044; 5/5 | 0,900 / 0,900 / 0,895 / 0,911 / 0,890 / 0,901 / 0,968 | 79 [79,79] | 2,77 s / 2,77 s; 0 / 2,60 s / 0,16 s | complete — development |
+| ANOVA | 0,797 ± 0,061; 5/5 | 0,898 / 0,898 / 0,892 / 0,908 / 0,887 / 0,899 / 0,967 | 42 [20,60] | 10,26 s / 10,26 s; 0,73 / 10,15 s / 0,10 s | complete — development |
+| MI | 0,786 ± 0,034; 5/5 | 0,891 / 0,891 / 0,862 / 0,932 / 0,851 / 0,895 / 0,965 | 40 [30,60] | 151,43 s / 151,43 s; 141,33 / 149,74 s / 1,67 s | complete — development |
 | SFS | chưa chạy | chưa chạy | chưa chạy | chưa chạy | chưa chạy |
 | SFFS | chưa chạy | chưa chạy | chưa chạy | chưa chạy | chưa chạy |
 | RFE | chưa chạy | chưa chạy | chưa chạy | chưa chạy | chưa chạy |
 
-Kết quả test, confusion matrix, paired delta giữa phương pháp, độ ổn định tập con, thời gian dự đoán và tập con cuối đều **chưa chạy** vì test còn niêm phong. Chưa có model thắng hay artifact huấn luyện. Khi có dữ liệu sẽ bổ sung bảng test riêng, ghi cấu hình khóa và các metric/null reasons; nếu baseline thắng tránh tạo hai dòng kết quả trùng. Báo đầy đủ timeout/failed/partial, không chỉ trình bày lần chạy thuận lợi.
+Paired delta MCC so baseline trên cùng fold: ANOVA −0,007 ± 0,024 (3/5 fold cao hơn), MI −0,019 ± 0,037 (2/5 fold cao hơn). Theo ngưỡng gần tương đương 0,01, ANOVA nằm trong ngưỡng còn MI thấp hơn; đây là mô tả development, chưa phải kết luận thắng. MI tốn selection gấp khoảng 194 lần ANOVA mà MCC trung bình không cao hơn. MCC từng fold — baseline: 0,769 / 0,778 / 0,869 / 0,831 / 0,776; ANOVA: 0,726 / 0,791 / 0,872 / 0,843 / 0,755; MI: 0,726 / 0,793 / 0,805 / 0,808 / 0,800.
+
+Kết quả test, confusion matrix đầy đủ cho báo cáo, độ ổn định tập con, thời gian dự đoán và tập con cuối đều **chưa chạy** vì test còn niêm phong. Chưa có model thắng hay artifact huấn luyện. Khi có dữ liệu sẽ bổ sung bảng test riêng, ghi cấu hình khóa và các metric/null reasons; nếu baseline thắng tránh tạo hai dòng kết quả trùng. Báo đầy đủ timeout/failed/partial, không chỉ trình bày lần chạy thuận lợi.
 
 ## Thảo luận
 
@@ -133,9 +135,9 @@ Extractor chưa xác minh là giới hạn riêng của demo chuỗi; không th�
 
 ## Kết luận và hướng phát triển
 
-Bản thảo đã xác định bài toán, sáu phương pháp và một thiết kế đánh giá thống nhất có giữ nhóm, tách tuning khỏi đánh giá và giữ test cho bước cuối. Đây là đóng góp ở mức thiết kế tài liệu; chưa có bằng chứng thực nghiệm về phương pháp tốt nhất, mức giảm chiều, chất lượng hay tốc độ, và chưa có demo chuỗi được nghiệm thu.
+Bản thảo đã xác định bài toán, sáu phương pháp và một thiết kế đánh giá thống nhất có giữ nhóm, tách tuning khỏi đánh giá và giữ test cho bước cuối. Ba phương pháp đầu đã có kết quả development; chưa có điểm test, phương pháp thắng hay demo chuỗi được nghiệm thu.
 
-Các bước tiếp theo là audit đầy đủ, khóa config/manifest và môi trường, triển khai và kiểm tra ranh giới fit ở mọi tầng, ước lượng chi phí trên development rồi thực hiện protocol đã khóa. Song song, cần truy nguyên workbook và thu thập chuỗi–vector tham chiếu để xác minh extractor. Nếu thu thập được chuỗi/accession, nghiên cứu có thể bổ sung chia theo tương đồng với group rule mới trước chạy; SBS/SBFS/Random Forest selection là mở rộng sau khi kiểm soát ngân sách. Mọi kết luận sau này phải dựa trên kết quả đo, kể cả trường hợp không cải thiện baseline.
+Các bước tiếp theo là triển khai SFS/SFFS/RFE với wrapper 3 fold, hoàn tất so sánh trên development, khóa phương pháp/cấu hình rồi final tuning/refit trên toàn development trước khi mở test. Song song, cần truy nguyên workbook và thu thập chuỗi–vector tham chiếu để xác minh extractor. Nếu thu thập được chuỗi/accession, nghiên cứu có thể bổ sung chia theo tương đồng với group rule mới trước chạy; SBS/SBFS/Random Forest selection là mở rộng sau khi kiểm soát ngân sách. Mọi kết luận sau này phải dựa trên kết quả đo, kể cả trường hợp không cải thiện baseline.
 
 ## Tài liệu tham khảo
 
