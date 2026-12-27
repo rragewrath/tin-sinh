@@ -1,8 +1,33 @@
+# Python & virtual environment
 .venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
-data/processed/
 artifacts/
-results/
 .superpowers/
+catboost_info/
+
+# Large trained model artifacts
+*.joblib
+*.pkl
+
+# Presentation slides, decks, and slide-generation scripts
+slides/
+*.pptx
+*.png
+scripts/07_generate_slide_diagrams.py
+scripts/08_build_slides_pptx.js
+scripts/09_generate_slide_charts_v3.py
+scripts/10_build_presentation_v3.py
+scripts/15_build_presentation_v4.py
+scripts/16_build_v5_clean_3axes.py
+scripts/20_build_presentation_v6.py
+
+# Report LaTeX sources, compiled PDFs, figures, and report-export scripts
+report/
+results/figures/
+results/figures_v2/
+results/tables/
+results/tables_v2/
+scripts/06_export_visuals_tables.py
+scripts/14_export_compare2026_visuals.py

@@ -1,0 +1,2268 @@
+sample_id,stage,reason
+NEG_0982,cdhit95_redundant_neg,Redundant >=95% with NEG_0501 in cluster 0
+NEG_1168,cdhit95_redundant_neg,Redundant >=95% with NEG_1166 in cluster 26
+NEG_0977,cdhit95_redundant_neg,Redundant >=95% with NEG_0503 in cluster 30
+NEG_1185,cdhit95_redundant_neg,Redundant >=95% with NEG_1175 in cluster 60
+NEG_1265,cdhit95_redundant_neg,Redundant >=95% with NEG_1255 in cluster 80
+POS_0182,cdhit95_redundant_pos,Redundant >=95% with POS_0934 in cluster 83
+POS_0126,cdhit95_redundant_pos,Redundant >=95% with POS_0058 in cluster 86
+POS_0193,cdhit95_redundant_pos,Redundant >=95% with POS_0058 in cluster 86
+POS_1036,cdhit95_redundant_pos,Redundant >=95% with POS_0058 in cluster 86
+NEG_0983,cdhit95_redundant_neg,Redundant >=95% with NEG_0586 in cluster 113
+NEG_1013,cdhit95_redundant_neg,Redundant >=95% with NEG_0586 in cluster 113
+NEG_1518,cdhit95_redundant_neg,Redundant >=95% with NEG_0586 in cluster 113
+NEG_0798,cdhit95_redundant_neg,Redundant >=95% with NEG_0781 in cluster 122
+NEG_0971,cdhit95_redundant_neg,Redundant >=95% with NEG_0592 in cluster 126
+NEG_1004,cdhit95_redundant_neg,Redundant >=95% with NEG_0592 in cluster 126
+NEG_1133,cdhit95_redundant_neg,Redundant >=95% with NEG_0592 in cluster 126
+NEG_1528,cdhit95_redundant_neg,Redundant >=95% with NEG_0592 in cluster 126
+NEG_1048,cdhit95_redundant_neg,Redundant >=95% with NEG_0600 in cluster 155
+NEG_0506,cdhit95_redundant_neg,Redundant >=95% with NEG_0978 in cluster 156
+POS_0059,cdhit95_redundant_pos,Redundant >=95% with POS_0065 in cluster 168
+NEG_0475,cdhit95_redundant_neg,Redundant >=95% with NEG_0465 in cluster 171
+POS_0444,cdhit95_redundant_pos,Redundant >=95% with POS_0106 in cluster 178
+POS_0493,cdhit95_redundant_pos,Redundant >=95% with POS_0106 in cluster 178
+POS_0512,cdhit95_redundant_pos,Redundant >=95% with POS_0513 in cluster 183
+NEG_1228,cdhit95_redundant_neg,Redundant >=95% with NEG_1222 in cluster 190
+NEG_1232,cdhit95_redundant_neg,Redundant >=95% with NEG_1222 in cluster 190
+NEG_1224,cdhit95_redundant_neg,Redundant >=95% with NEG_1226 in cluster 192
+NEG_1236,cdhit95_redundant_neg,Redundant >=95% with NEG_1226 in cluster 192
+NEG_1251,cdhit95_redundant_neg,Redundant >=95% with NEG_1229 in cluster 193
+NEG_1239,cdhit95_redundant_neg,Redundant >=95% with NEG_1234 in cluster 197
+NEG_1242,cdhit95_redundant_neg,Redundant >=95% with NEG_1234 in cluster 197
+NEG_1243,cdhit95_redundant_neg,Redundant >=95% with NEG_1234 in cluster 197
+NEG_1331,cdhit95_redundant_neg,Redundant >=95% with NEG_1241 in cluster 198
+NEG_1223,cdhit95_redundant_neg,Redundant >=95% with NEG_1264 in cluster 199
+NEG_1279,cdhit95_redundant_neg,Redundant >=95% with NEG_1274 in cluster 201
+NEG_1287,cdhit95_redundant_neg,Redundant >=95% with NEG_1282 in cluster 203
+POS_0211,cdhit95_redundant_pos,Redundant >=95% with POS_0212 in cluster 204
+POS_0642,cdhit95_redundant_pos,Redundant >=95% with POS_0212 in cluster 204
+POS_0643,cdhit95_redundant_pos,Redundant >=95% with POS_0212 in cluster 204
+POS_0644,cdhit95_redundant_pos,Redundant >=95% with POS_0212 in cluster 204
+POS_0995,cdhit95_redundant_pos,Redundant >=95% with POS_0212 in cluster 204
+NEG_1146,cdhit95_redundant_neg,Redundant >=95% with NEG_1147 in cluster 205
+NEG_1252,cdhit95_redundant_neg,Redundant >=95% with NEG_1250 in cluster 207
+POS_1208,cdhit95_redundant_pos,Redundant >=95% with POS_1207 in cluster 209
+POS_1209,cdhit95_redundant_pos,Redundant >=95% with POS_1207 in cluster 209
+NEG_0919,cdhit95_redundant_neg,Redundant >=95% with NEG_0911 in cluster 210
+NEG_1277,cdhit95_redundant_neg,Redundant >=95% with NEG_1268 in cluster 211
+NEG_1280,cdhit95_redundant_neg,Redundant >=95% with NEG_1268 in cluster 211
+NEG_1289,cdhit95_redundant_neg,Redundant >=95% with NEG_1268 in cluster 211
+NEG_1307,cdhit95_redundant_neg,Redundant >=95% with NEG_0844 in cluster 213
+NEG_0912,cdhit95_redundant_neg,Redundant >=95% with NEG_0917 in cluster 223
+NEG_1288,cdhit95_redundant_neg,Redundant >=95% with NEG_1278 in cluster 229
+POS_0805,cdhit95_redundant_pos,Redundant >=95% with POS_0861 in cluster 230
+POS_1090,cdhit95_redundant_pos,Redundant >=95% with POS_0861 in cluster 230
+POS_0105,cdhit95_redundant_pos,Redundant >=95% with POS_0037 in cluster 237
+POS_0443,cdhit95_redundant_pos,Redundant >=95% with POS_0037 in cluster 237
+POS_0804,cdhit95_redundant_pos,Redundant >=95% with POS_1095 in cluster 238
+POS_1106,cdhit95_redundant_pos,Redundant >=95% with POS_1111 in cluster 251
+POS_1107,cdhit95_redundant_pos,Redundant >=95% with POS_1111 in cluster 251
+POS_1108,cdhit95_redundant_pos,Redundant >=95% with POS_1111 in cluster 251
+POS_1109,cdhit95_redundant_pos,Redundant >=95% with POS_1111 in cluster 251
+POS_1110,cdhit95_redundant_pos,Redundant >=95% with POS_1111 in cluster 251
+POS_1112,cdhit95_redundant_pos,Redundant >=95% with POS_1111 in cluster 251
+NEG_1492,cdhit95_redundant_neg,Redundant >=95% with NEG_1491 in cluster 253
+POS_0590,cdhit95_redundant_pos,Redundant >=95% with POS_0415 in cluster 255
+POS_1092,cdhit95_redundant_pos,Redundant >=95% with POS_1093 in cluster 259
+NEG_0339,cdhit95_redundant_neg,Redundant >=95% with NEG_0338 in cluster 270
+NEG_0656,cdhit95_redundant_neg,Redundant >=95% with NEG_0676 in cluster 280
+NEG_0699,cdhit95_redundant_neg,Redundant >=95% with NEG_0698 in cluster 290
+NEG_0091,cdhit95_cross_label_conflict,Cluster 293 shares >=95% identity with positive POS_1214
+POS_1215,cdhit95_redundant_pos,Redundant >=95% with POS_1214 in cluster 293
+NEG_0880,cdhit95_redundant_neg,Redundant >=95% with NEG_0819 in cluster 296
+NEG_0027,cdhit95_redundant_neg,Redundant >=95% with NEG_0016 in cluster 305
+POS_0041,cdhit95_redundant_pos,Redundant >=95% with POS_0185 in cluster 316
+POS_0181,cdhit95_redundant_pos,Redundant >=95% with POS_0185 in cluster 316
+POS_0375,cdhit95_redundant_pos,Redundant >=95% with POS_0185 in cluster 316
+NEG_0033,cdhit95_cross_label_conflict,Cluster 317 shares >=95% identity with positive POS_1174
+NEG_0035,cdhit95_cross_label_conflict,Cluster 317 shares >=95% identity with positive POS_1174
+POS_1175,cdhit95_redundant_pos,Redundant >=95% with POS_1174 in cluster 317
+POS_1176,cdhit95_redundant_pos,Redundant >=95% with POS_1174 in cluster 317
+NEG_0577,cdhit95_redundant_neg,Redundant >=95% with NEG_0572 in cluster 326
+NEG_1784,cdhit95_redundant_neg,Redundant >=95% with NEG_0390 in cluster 336
+NEG_1070,cdhit95_redundant_neg,Redundant >=95% with NEG_0952 in cluster 346
+NEG_1314,cdhit95_redundant_neg,Redundant >=95% with NEG_1308 in cluster 347
+POS_1154,cdhit95_redundant_pos,Redundant >=95% with POS_0968 in cluster 351
+NEG_1144,cdhit95_redundant_neg,Redundant >=95% with NEG_1143 in cluster 381
+POS_0544,cdhit95_redundant_pos,Redundant >=95% with POS_0522 in cluster 386
+POS_0525,cdhit95_redundant_pos,Redundant >=95% with POS_0542 in cluster 387
+POS_1137,cdhit95_redundant_pos,Redundant >=95% with POS_0585 in cluster 388
+POS_0352,cdhit95_redundant_pos,Redundant >=95% with POS_0891 in cluster 404
+POS_0910,cdhit95_redundant_pos,Redundant >=95% with POS_0891 in cluster 404
+NEG_1484,cdhit95_redundant_neg,Redundant >=95% with NEG_1485 in cluster 411
+NEG_1025,cdhit95_redundant_neg,Redundant >=95% with NEG_0110 in cluster 416
+POS_0107,cdhit95_redundant_pos,Redundant >=95% with POS_0446 in cluster 438
+POS_0108,cdhit95_redundant_pos,Redundant >=95% with POS_0446 in cluster 438
+POS_1045,cdhit95_redundant_pos,Redundant >=95% with POS_0511 in cluster 444
+NEG_1348,cdhit95_redundant_neg,Redundant >=95% with NEG_1346 in cluster 449
+POS_0215,cdhit95_redundant_pos,Redundant >=95% with POS_0164 in cluster 450
+POS_0551,cdhit95_redundant_pos,Redundant >=95% with POS_0164 in cluster 450
+POS_0552,cdhit95_redundant_pos,Redundant >=95% with POS_0164 in cluster 450
+POS_0553,cdhit95_redundant_pos,Redundant >=95% with POS_0164 in cluster 450
+POS_0769,cdhit95_redundant_pos,Redundant >=95% with POS_0164 in cluster 450
+POS_0770,cdhit95_redundant_pos,Redundant >=95% with POS_0164 in cluster 450
+POS_0771,cdhit95_redundant_pos,Redundant >=95% with POS_0164 in cluster 450
+POS_0772,cdhit95_redundant_pos,Redundant >=95% with POS_0164 in cluster 450
+POS_0773,cdhit95_redundant_pos,Redundant >=95% with POS_0164 in cluster 450
+POS_0774,cdhit95_redundant_pos,Redundant >=95% with POS_0164 in cluster 450
+POS_0775,cdhit95_redundant_pos,Redundant >=95% with POS_0164 in cluster 450
+POS_0776,cdhit95_redundant_pos,Redundant >=95% with POS_0164 in cluster 450
+POS_0777,cdhit95_redundant_pos,Redundant >=95% with POS_0164 in cluster 450
+POS_0785,cdhit95_redundant_pos,Redundant >=95% with POS_0164 in cluster 450
+POS_0778,cdhit95_redundant_pos,Redundant >=95% with POS_0645 in cluster 451
+POS_0971,cdhit95_redundant_pos,Redundant >=95% with POS_0764 in cluster 460
+NEG_1434,cdhit95_redundant_neg,Redundant >=95% with NEG_1433 in cluster 462
+NEG_1436,cdhit95_redundant_neg,Redundant >=95% with NEG_1433 in cluster 462
+NEG_1443,cdhit95_redundant_neg,Redundant >=95% with NEG_1433 in cluster 462
+NEG_0718,cdhit95_redundant_neg,Redundant >=95% with NEG_0117 in cluster 463
+NEG_0806,cdhit95_redundant_neg,Redundant >=95% with NEG_0117 in cluster 463
+NEG_0582,cdhit95_redundant_neg,Redundant >=95% with NEG_0497 in cluster 470
+NEG_0614,cdhit95_redundant_neg,Redundant >=95% with NEG_0497 in cluster 470
+NEG_0630,cdhit95_redundant_neg,Redundant >=95% with NEG_0497 in cluster 470
+NEG_0987,cdhit95_redundant_neg,Redundant >=95% with NEG_0497 in cluster 470
+NEG_1000,cdhit95_redundant_neg,Redundant >=95% with NEG_0497 in cluster 470
+NEG_1049,cdhit95_redundant_neg,Redundant >=95% with NEG_0497 in cluster 470
+NEG_1530,cdhit95_redundant_neg,Redundant >=95% with NEG_0497 in cluster 470
+NEG_1028,cdhit95_redundant_neg,Redundant >=95% with NEG_0618 in cluster 473
+NEG_0406,cdhit95_redundant_neg,Redundant >=95% with NEG_1453 in cluster 479
+POS_0637,cdhit95_redundant_pos,Redundant >=95% with POS_0658 in cluster 480
+POS_0638,cdhit95_redundant_pos,Redundant >=95% with POS_0658 in cluster 480
+POS_0868,cdhit95_redundant_pos,Redundant >=95% with POS_0658 in cluster 480
+POS_0869,cdhit95_redundant_pos,Redundant >=95% with POS_0659 in cluster 481
+POS_0870,cdhit95_redundant_pos,Redundant >=95% with POS_0659 in cluster 481
+POS_0871,cdhit95_redundant_pos,Redundant >=95% with POS_0659 in cluster 481
+POS_1012,cdhit95_redundant_pos,Redundant >=95% with POS_0659 in cluster 481
+NEG_1137,cdhit95_redundant_neg,Redundant >=95% with NEG_0623 in cluster 486
+NEG_1216,cdhit95_redundant_neg,Redundant >=95% with NEG_0623 in cluster 486
+NEG_0400,cdhit95_redundant_neg,Redundant >=95% with NEG_0392 in cluster 492
+NEG_0973,cdhit95_redundant_neg,Redundant >=95% with NEG_0507 in cluster 493
+NEG_1016,cdhit95_redundant_neg,Redundant >=95% with NEG_0593 in cluster 494
+NEG_1059,cdhit95_redundant_neg,Redundant >=95% with NEG_0593 in cluster 494
+NEG_1531,cdhit95_redundant_neg,Redundant >=95% with NEG_0593 in cluster 494
+NEG_0808,cdhit95_redundant_neg,Redundant >=95% with NEG_0805 in cluster 496
+NEG_0611,cdhit95_redundant_neg,Redundant >=95% with NEG_0553 in cluster 502
+NEG_1546,cdhit95_redundant_neg,Redundant >=95% with NEG_1545 in cluster 511
+POS_0818,cdhit95_redundant_pos,Redundant >=95% with POS_0817 in cluster 512
+NEG_1154,cdhit95_redundant_neg,Redundant >=95% with NEG_1148 in cluster 515
+POS_1038,cdhit95_redundant_pos,Redundant >=95% with POS_0969 in cluster 520
+NEG_0645,cdhit95_redundant_neg,Redundant >=95% with NEG_0643 in cluster 522
+NEG_0646,cdhit95_redundant_neg,Redundant >=95% with NEG_0643 in cluster 522
+NEG_0647,cdhit95_redundant_neg,Redundant >=95% with NEG_0643 in cluster 522
+NEG_0648,cdhit95_redundant_neg,Redundant >=95% with NEG_0643 in cluster 522
+NEG_0649,cdhit95_redundant_neg,Redundant >=95% with NEG_0643 in cluster 522
+NEG_0810,cdhit95_redundant_neg,Redundant >=95% with NEG_0643 in cluster 522
+NEG_1158,cdhit95_redundant_neg,Redundant >=95% with NEG_1157 in cluster 523
+NEG_1159,cdhit95_redundant_neg,Redundant >=95% with NEG_1157 in cluster 523
+NEG_0389,cdhit95_redundant_neg,Redundant >=95% with NEG_1208 in cluster 548
+NEG_0603,cdhit95_redundant_neg,Redundant >=95% with NEG_1208 in cluster 548
+NEG_0622,cdhit95_redundant_neg,Redundant >=95% with NEG_1208 in cluster 548
+NEG_0802,cdhit95_redundant_neg,Redundant >=95% with NEG_1208 in cluster 548
+NEG_1008,cdhit95_redundant_neg,Redundant >=95% with NEG_1208 in cluster 548
+NEG_1040,cdhit95_redundant_neg,Redundant >=95% with NEG_1208 in cluster 548
+NEG_1065,cdhit95_redundant_neg,Redundant >=95% with NEG_1208 in cluster 548
+NEG_1130,cdhit95_redundant_neg,Redundant >=95% with NEG_1208 in cluster 548
+NEG_1139,cdhit95_redundant_neg,Redundant >=95% with NEG_1208 in cluster 548
+NEG_1536,cdhit95_redundant_neg,Redundant >=95% with NEG_1208 in cluster 548
+NEG_0509,cdhit95_redundant_neg,Redundant >=95% with NEG_0109 in cluster 556
+NEG_0979,cdhit95_redundant_neg,Redundant >=95% with NEG_0109 in cluster 556
+POS_0109,cdhit95_redundant_pos,Redundant >=95% with POS_0039 in cluster 572
+NEG_0678,cdhit95_redundant_neg,Redundant >=95% with NEG_0677 in cluster 578
+NEG_0282,cdhit95_redundant_neg,Redundant >=95% with NEG_0278 in cluster 611
+POS_0129,cdhit95_redundant_pos,Redundant >=95% with POS_0038 in cluster 612
+NEG_0036,cdhit95_redundant_neg,Redundant >=95% with NEG_0575 in cluster 614
+NEG_0199,cdhit95_redundant_neg,Redundant >=95% with NEG_0575 in cluster 614
+NEG_0302,cdhit95_redundant_neg,Redundant >=95% with NEG_0575 in cluster 614
+NEG_0358,cdhit95_redundant_neg,Redundant >=95% with NEG_0575 in cluster 614
+NEG_0359,cdhit95_redundant_neg,Redundant >=95% with NEG_0575 in cluster 614
+NEG_0552,cdhit95_redundant_neg,Redundant >=95% with NEG_0575 in cluster 614
+NEG_0569,cdhit95_redundant_neg,Redundant >=95% with NEG_0575 in cluster 614
+NEG_0731,cdhit95_redundant_neg,Redundant >=95% with NEG_0575 in cluster 614
+NEG_0750,cdhit95_redundant_neg,Redundant >=95% with NEG_0575 in cluster 614
+NEG_0778,cdhit95_redundant_neg,Redundant >=95% with NEG_0575 in cluster 614
+NEG_0940,cdhit95_redundant_neg,Redundant >=95% with NEG_0575 in cluster 614
+NEG_0961,cdhit95_redundant_neg,Redundant >=95% with NEG_0575 in cluster 614
+NEG_1196,cdhit95_redundant_neg,Redundant >=95% with NEG_0575 in cluster 614
+NEG_1495,cdhit95_redundant_neg,Redundant >=95% with NEG_0575 in cluster 614
+NEG_0690,cdhit95_redundant_neg,Redundant >=95% with NEG_0065 in cluster 615
+NEG_1210,cdhit95_redundant_neg,Redundant >=95% with NEG_1203 in cluster 620
+NEG_0326,cdhit95_redundant_neg,Redundant >=95% with NEG_1113 in cluster 626
+NEG_0336,cdhit95_redundant_neg,Redundant >=95% with NEG_1113 in cluster 626
+NEG_0836,cdhit95_redundant_neg,Redundant >=95% with NEG_1113 in cluster 626
+NEG_1198,cdhit95_redundant_neg,Redundant >=95% with NEG_1113 in cluster 626
+NEG_1306,cdhit95_redundant_neg,Redundant >=95% with NEG_1113 in cluster 626
+NEG_0324,cdhit95_redundant_neg,Redundant >=95% with NEG_0322 in cluster 628
+NEG_0013,cdhit95_redundant_neg,Redundant >=95% with NEG_0558 in cluster 631
+NEG_0457,cdhit95_redundant_neg,Redundant >=95% with NEG_0558 in cluster 631
+NEG_0924,cdhit95_redundant_neg,Redundant >=95% with NEG_0558 in cluster 631
+NEG_1503,cdhit95_redundant_neg,Redundant >=95% with NEG_1249 in cluster 632
+NEG_0946,cdhit95_redundant_neg,Redundant >=95% with NEG_1372 in cluster 638
+NEG_1273,cdhit95_redundant_neg,Redundant >=95% with NEG_1372 in cluster 638
+NEG_1291,cdhit95_redundant_neg,Redundant >=95% with NEG_1372 in cluster 638
+POS_0864,cdhit95_redundant_pos,Redundant >=95% with POS_1014 in cluster 640
+POS_0865,cdhit95_redundant_pos,Redundant >=95% with POS_1014 in cluster 640
+POS_0866,cdhit95_redundant_pos,Redundant >=95% with POS_1014 in cluster 640
+POS_0867,cdhit95_redundant_pos,Redundant >=95% with POS_1014 in cluster 640
+NEG_0357,cdhit95_redundant_neg,Redundant >=95% with NEG_0294 in cluster 644
+NEG_1254,cdhit95_redundant_neg,Redundant >=95% with NEG_0294 in cluster 644
+NEG_1258,cdhit95_redundant_neg,Redundant >=95% with NEG_0294 in cluster 644
+NEG_1259,cdhit95_redundant_neg,Redundant >=95% with NEG_0294 in cluster 644
+NEG_1260,cdhit95_redundant_neg,Redundant >=95% with NEG_0294 in cluster 644
+NEG_1266,cdhit95_redundant_neg,Redundant >=95% with NEG_0294 in cluster 644
+NEG_1499,cdhit95_redundant_neg,Redundant >=95% with NEG_0348 in cluster 645
+NEG_1095,cdhit95_redundant_neg,Redundant >=95% with NEG_1092 in cluster 648
+NEG_0384,cdhit95_redundant_neg,Redundant >=95% with NEG_0366 in cluster 654
+NEG_0511,cdhit95_redundant_neg,Redundant >=95% with NEG_0366 in cluster 654
+NEG_0587,cdhit95_redundant_neg,Redundant >=95% with NEG_0366 in cluster 654
+NEG_0683,cdhit95_redundant_neg,Redundant >=95% with NEG_0366 in cluster 654
+NEG_0790,cdhit95_redundant_neg,Redundant >=95% with NEG_0366 in cluster 654
+NEG_0976,cdhit95_redundant_neg,Redundant >=95% with NEG_0366 in cluster 654
+NEG_1014,cdhit95_redundant_neg,Redundant >=95% with NEG_0366 in cluster 654
+NEG_1061,cdhit95_redundant_neg,Redundant >=95% with NEG_0366 in cluster 654
+NEG_1138,cdhit95_redundant_neg,Redundant >=95% with NEG_0366 in cluster 654
+NEG_1206,cdhit95_redundant_neg,Redundant >=95% with NEG_0366 in cluster 654
+NEG_1412,cdhit95_redundant_neg,Redundant >=95% with NEG_0366 in cluster 654
+NEG_1539,cdhit95_redundant_neg,Redundant >=95% with NEG_0366 in cluster 654
+POS_0808,cdhit95_redundant_pos,Redundant >=95% with POS_0748 in cluster 657
+POS_0032,cdhit95_redundant_pos,Redundant >=95% with POS_0020 in cluster 662
+NEG_0353,cdhit95_redundant_neg,Redundant >=95% with NEG_0345 in cluster 668
+NEG_1247,cdhit95_redundant_neg,Redundant >=95% with NEG_1246 in cluster 675
+POS_0850,cdhit95_redundant_pos,Redundant >=95% with POS_0472 in cluster 676
+NEG_0004,cdhit95_redundant_neg,Redundant >=95% with NEG_0039 in cluster 681
+NEG_0082,cdhit95_redundant_neg,Redundant >=95% with NEG_0039 in cluster 681
+NEG_1116,cdhit95_redundant_neg,Redundant >=95% with NEG_1115 in cluster 684
+NEG_0347,cdhit95_redundant_neg,Redundant >=95% with NEG_0343 in cluster 687
+POS_1066,cdhit95_redundant_pos,Redundant >=95% with POS_1065 in cluster 691
+NEG_0057,cdhit95_redundant_neg,Redundant >=95% with NEG_0301 in cluster 696
+NEG_0556,cdhit95_redundant_neg,Redundant >=95% with NEG_0301 in cluster 696
+NEG_1303,cdhit95_redundant_neg,Redundant >=95% with NEG_0301 in cluster 696
+NEG_1310,cdhit95_redundant_neg,Redundant >=95% with NEG_0301 in cluster 696
+NEG_1315,cdhit95_redundant_neg,Redundant >=95% with NEG_0301 in cluster 696
+POS_1192,cdhit95_redundant_pos,Redundant >=95% with POS_0517 in cluster 701
+POS_0016,cdhit95_redundant_pos,Redundant >=95% with POS_0015 in cluster 705
+NEG_1420,cdhit95_cross_label_conflict,Cluster 706 shares >=95% identity with positive POS_0440
+POS_0479,cdhit95_redundant_pos,Redundant >=95% with POS_0440 in cluster 706
+POS_0494,cdhit95_redundant_pos,Redundant >=95% with POS_0087 in cluster 717
+POS_1120,cdhit95_redundant_pos,Redundant >=95% with POS_0087 in cluster 717
+NEG_1173,cdhit95_redundant_neg,Redundant >=95% with NEG_1177 in cluster 725
+POS_0633,cdhit95_redundant_pos,Redundant >=95% with POS_0632 in cluster 744
+NEG_0852,cdhit95_redundant_neg,Redundant >=95% with NEG_0813 in cluster 746
+POS_0731,cdhit95_redundant_pos,Redundant >=95% with POS_0730 in cluster 752
+POS_0951,cdhit95_redundant_pos,Redundant >=95% with POS_0079 in cluster 761
+NEG_0266,cdhit95_redundant_neg,Redundant >=95% with NEG_0045 in cluster 763
+NEG_0078,cdhit95_redundant_neg,Redundant >=95% with NEG_0067 in cluster 764
+POS_0097,cdhit95_redundant_pos,Redundant >=95% with POS_0080 in cluster 767
+POS_0952,cdhit95_redundant_pos,Redundant >=95% with POS_0080 in cluster 767
+POS_0953,cdhit95_redundant_pos,Redundant >=95% with POS_0080 in cluster 767
+POS_0954,cdhit95_redundant_pos,Redundant >=95% with POS_0080 in cluster 767
+POS_0955,cdhit95_redundant_pos,Redundant >=95% with POS_0080 in cluster 767
+POS_0956,cdhit95_redundant_pos,Redundant >=95% with POS_0080 in cluster 767
+POS_0958,cdhit95_redundant_pos,Redundant >=95% with POS_0082 in cluster 768
+POS_0959,cdhit95_redundant_pos,Redundant >=95% with POS_0082 in cluster 768
+POS_0950,cdhit95_redundant_pos,Redundant >=95% with POS_0078 in cluster 770
+POS_0987,cdhit95_redundant_pos,Redundant >=95% with POS_0986 in cluster 777
+POS_0988,cdhit95_redundant_pos,Redundant >=95% with POS_0986 in cluster 777
+POS_0989,cdhit95_redundant_pos,Redundant >=95% with POS_0986 in cluster 777
+NEG_0491,cdhit95_redundant_neg,Redundant >=95% with NEG_0486 in cluster 779
+NEG_0679,cdhit95_redundant_neg,Redundant >=95% with NEG_0681 in cluster 784
+NEG_1329,cdhit95_redundant_neg,Redundant >=95% with NEG_1330 in cluster 787
+NEG_0513,cdhit95_redundant_neg,Redundant >=95% with NEG_0500 in cluster 790
+NEG_0992,cdhit95_redundant_neg,Redundant >=95% with NEG_0500 in cluster 790
+NEG_1468,cdhit95_redundant_neg,Redundant >=95% with NEG_1169 in cluster 797
+POS_0957,cdhit95_redundant_pos,Redundant >=95% with POS_0081 in cluster 805
+NEG_1324,cdhit95_redundant_neg,Redundant >=95% with NEG_1261 in cluster 809
+NEG_1340,cdhit95_redundant_neg,Redundant >=95% with NEG_1261 in cluster 809
+NEG_0088,cdhit95_redundant_neg,Redundant >=95% with NEG_0087 in cluster 814
+NEG_0876,cdhit95_redundant_neg,Redundant >=95% with NEG_0817 in cluster 816
+POS_0329,cdhit95_redundant_pos,Redundant >=95% with POS_0287 in cluster 818
+POS_0341,cdhit95_redundant_pos,Redundant >=95% with POS_0287 in cluster 818
+POS_0418,cdhit95_redundant_pos,Redundant >=95% with POS_0287 in cluster 818
+POS_0631,cdhit95_redundant_pos,Redundant >=95% with POS_0287 in cluster 818
+POS_0053,cdhit95_redundant_pos,Redundant >=95% with POS_0051 in cluster 825
+POS_0104,cdhit95_redundant_pos,Redundant >=95% with POS_0051 in cluster 825
+POS_0816,cdhit95_redundant_pos,Redundant >=95% with POS_0051 in cluster 825
+NEG_1109,cdhit95_redundant_neg,Redundant >=95% with NEG_1108 in cluster 832
+NEG_1110,cdhit95_redundant_neg,Redundant >=95% with NEG_1114 in cluster 834
+POS_0096,cdhit95_redundant_pos,Redundant >=95% with POS_0034 in cluster 839
+POS_0876,cdhit95_redundant_pos,Redundant >=95% with POS_0034 in cluster 839
+POS_0888,cdhit95_redundant_pos,Redundant >=95% with POS_0034 in cluster 839
+POS_0218,cdhit95_redundant_pos,Redundant >=95% with POS_0093 in cluster 843
+POS_0330,cdhit95_redundant_pos,Redundant >=95% with POS_0093 in cluster 843
+POS_0163,cdhit95_redundant_pos,Redundant >=95% with POS_0162 in cluster 859
+POS_0171,cdhit95_redundant_pos,Redundant >=95% with POS_0162 in cluster 859
+POS_0597,cdhit95_redundant_pos,Redundant >=95% with POS_0217 in cluster 860
+POS_0786,cdhit95_redundant_pos,Redundant >=95% with POS_0217 in cluster 860
+POS_0787,cdhit95_redundant_pos,Redundant >=95% with POS_0217 in cluster 860
+POS_0788,cdhit95_redundant_pos,Redundant >=95% with POS_0217 in cluster 860
+POS_0789,cdhit95_redundant_pos,Redundant >=95% with POS_0217 in cluster 860
+POS_0922,cdhit95_redundant_pos,Redundant >=95% with POS_0217 in cluster 860
+POS_1008,cdhit95_redundant_pos,Redundant >=95% with POS_0217 in cluster 860
+POS_0175,cdhit95_redundant_pos,Redundant >=95% with POS_0083 in cluster 867
+NEG_1112,cdhit95_redundant_neg,Redundant >=95% with NEG_1107 in cluster 872
+POS_0428,cdhit95_redundant_pos,Redundant >=95% with POS_0373 in cluster 879
+POS_0429,cdhit95_redundant_pos,Redundant >=95% with POS_0373 in cluster 879
+POS_0430,cdhit95_redundant_pos,Redundant >=95% with POS_0373 in cluster 879
+POS_0431,cdhit95_redundant_pos,Redundant >=95% with POS_0373 in cluster 879
+POS_0432,cdhit95_redundant_pos,Redundant >=95% with POS_0373 in cluster 879
+POS_0434,cdhit95_redundant_pos,Redundant >=95% with POS_0373 in cluster 879
+POS_0435,cdhit95_redundant_pos,Redundant >=95% with POS_0373 in cluster 879
+POS_0487,cdhit95_redundant_pos,Redundant >=95% with POS_0373 in cluster 879
+POS_0516,cdhit95_redundant_pos,Redundant >=95% with POS_0373 in cluster 879
+NEG_0051,cdhit95_redundant_neg,Redundant >=95% with NEG_0052 in cluster 884
+POS_0923,cdhit95_redundant_pos,Redundant >=95% with POS_0704 in cluster 890
+POS_0912,cdhit95_redundant_pos,Redundant >=95% with POS_0654 in cluster 903
+POS_1217,cdhit95_redundant_pos,Redundant >=95% with POS_1216 in cluster 919
+NEG_0300,cdhit95_redundant_neg,Redundant >=95% with NEG_0293 in cluster 935
+NEG_0310,cdhit95_redundant_neg,Redundant >=95% with NEG_0293 in cluster 935
+NEG_0341,cdhit95_redundant_neg,Redundant >=95% with NEG_0293 in cluster 935
+NEG_0451,cdhit95_redundant_neg,Redundant >=95% with NEG_0293 in cluster 935
+NEG_0456,cdhit95_redundant_neg,Redundant >=95% with NEG_0293 in cluster 935
+NEG_0459,cdhit95_redundant_neg,Redundant >=95% with NEG_0293 in cluster 935
+NEG_0554,cdhit95_redundant_neg,Redundant >=95% with NEG_0293 in cluster 935
+NEG_0576,cdhit95_redundant_neg,Redundant >=95% with NEG_0293 in cluster 935
+NEG_0660,cdhit95_redundant_neg,Redundant >=95% with NEG_0293 in cluster 935
+NEG_0738,cdhit95_redundant_neg,Redundant >=95% with NEG_0293 in cluster 935
+NEG_0773,cdhit95_redundant_neg,Redundant >=95% with NEG_0293 in cluster 935
+NEG_0837,cdhit95_redundant_neg,Redundant >=95% with NEG_0293 in cluster 935
+NEG_0923,cdhit95_redundant_neg,Redundant >=95% with NEG_0293 in cluster 935
+NEG_0939,cdhit95_redundant_neg,Redundant >=95% with NEG_0293 in cluster 935
+NEG_0970,cdhit95_redundant_neg,Redundant >=95% with NEG_0293 in cluster 935
+NEG_1093,cdhit95_redundant_neg,Redundant >=95% with NEG_0293 in cluster 935
+NEG_1106,cdhit95_redundant_neg,Redundant >=95% with NEG_0293 in cluster 935
+NEG_1257,cdhit95_redundant_neg,Redundant >=95% with NEG_0293 in cluster 935
+NEG_1320,cdhit95_redundant_neg,Redundant >=95% with NEG_0293 in cluster 935
+NEG_1500,cdhit95_redundant_neg,Redundant >=95% with NEG_0293 in cluster 935
+NEG_1502,cdhit95_redundant_neg,Redundant >=95% with NEG_0293 in cluster 935
+NEG_0379,cdhit95_redundant_neg,Redundant >=95% with NEG_0364 in cluster 936
+NEG_0510,cdhit95_redundant_neg,Redundant >=95% with NEG_0364 in cluster 936
+NEG_0604,cdhit95_redundant_neg,Redundant >=95% with NEG_0364 in cluster 936
+NEG_0657,cdhit95_redundant_neg,Redundant >=95% with NEG_0364 in cluster 936
+NEG_0756,cdhit95_redundant_neg,Redundant >=95% with NEG_0364 in cluster 936
+NEG_0981,cdhit95_redundant_neg,Redundant >=95% with NEG_0364 in cluster 936
+NEG_1020,cdhit95_redundant_neg,Redundant >=95% with NEG_0364 in cluster 936
+NEG_1050,cdhit95_redundant_neg,Redundant >=95% with NEG_0364 in cluster 936
+NEG_1220,cdhit95_redundant_neg,Redundant >=95% with NEG_0364 in cluster 936
+NEG_1415,cdhit95_redundant_neg,Redundant >=95% with NEG_0364 in cluster 936
+NEG_1538,cdhit95_redundant_neg,Redundant >=95% with NEG_0364 in cluster 936
+NEG_0663,cdhit95_redundant_neg,Redundant >=95% with NEG_0038 in cluster 946
+POS_0414,cdhit95_redundant_pos,Redundant >=95% with POS_0781 in cluster 949
+POS_1132,cdhit95_redundant_pos,Redundant >=95% with POS_0781 in cluster 949
+NEG_0111,cdhit95_redundant_neg,Redundant >=95% with NEG_0494 in cluster 965
+NEG_0974,cdhit95_redundant_neg,Redundant >=95% with NEG_0494 in cluster 965
+POS_0724,cdhit95_redundant_pos,Redundant >=95% with POS_0413 in cluster 971
+POS_1155,cdhit95_redundant_pos,Redundant >=95% with POS_0413 in cluster 971
+POS_0677,cdhit95_redundant_pos,Redundant >=95% with POS_0676 in cluster 976
+NEG_0799,cdhit95_redundant_neg,Redundant >=95% with NEG_0772 in cluster 1011
+NEG_0349,cdhit95_redundant_neg,Redundant >=95% with NEG_0344 in cluster 1015
+NEG_0241,cdhit95_redundant_neg,Redundant >=95% with NEG_0236 in cluster 1019
+NEG_0245,cdhit95_redundant_neg,Redundant >=95% with NEG_0236 in cluster 1019
+NEG_0246,cdhit95_redundant_neg,Redundant >=95% with NEG_0236 in cluster 1019
+NEG_0254,cdhit95_redundant_neg,Redundant >=95% with NEG_0236 in cluster 1019
+NEG_1855,cdhit95_redundant_neg,Redundant >=95% with NEG_0651 in cluster 1022
+NEG_1799,cdhit95_redundant_neg,Redundant >=95% with NEG_0477 in cluster 1026
+NEG_1827,cdhit95_redundant_neg,Redundant >=95% with NEG_1572 in cluster 1030
+NEG_2006,cdhit95_redundant_neg,Redundant >=95% with NEG_1572 in cluster 1030
+NEG_2037,cdhit95_redundant_neg,Redundant >=95% with NEG_1572 in cluster 1030
+NEG_1892,cdhit95_redundant_neg,Redundant >=95% with NEG_1740 in cluster 1032
+NEG_2253,cdhit95_redundant_neg,Redundant >=95% with NEG_1740 in cluster 1032
+NEG_2051,cdhit95_redundant_neg,Redundant >=95% with NEG_1835 in cluster 1052
+POS_0967,cdhit95_redundant_pos,Redundant >=95% with POS_0241 in cluster 1065
+NEG_1581,cdhit95_redundant_neg,Redundant >=95% with NEG_1557 in cluster 1081
+NEG_1842,cdhit95_redundant_neg,Redundant >=95% with NEG_1557 in cluster 1081
+POS_0114,cdhit95_redundant_pos,Redundant >=95% with POS_0063 in cluster 1086
+POS_0298,cdhit95_redundant_pos,Redundant >=95% with POS_0139 in cluster 1090
+POS_0331,cdhit95_redundant_pos,Redundant >=95% with POS_0139 in cluster 1090
+POS_0332,cdhit95_redundant_pos,Redundant >=95% with POS_0139 in cluster 1090
+POS_0333,cdhit95_redundant_pos,Redundant >=95% with POS_0139 in cluster 1090
+POS_0334,cdhit95_redundant_pos,Redundant >=95% with POS_0139 in cluster 1090
+POS_0342,cdhit95_redundant_pos,Redundant >=95% with POS_0139 in cluster 1090
+POS_0527,cdhit95_redundant_pos,Redundant >=95% with POS_0139 in cluster 1090
+POS_0528,cdhit95_redundant_pos,Redundant >=95% with POS_0139 in cluster 1090
+POS_0529,cdhit95_redundant_pos,Redundant >=95% with POS_0139 in cluster 1090
+POS_0530,cdhit95_redundant_pos,Redundant >=95% with POS_0139 in cluster 1090
+POS_0531,cdhit95_redundant_pos,Redundant >=95% with POS_0139 in cluster 1090
+POS_0532,cdhit95_redundant_pos,Redundant >=95% with POS_0139 in cluster 1090
+POS_0533,cdhit95_redundant_pos,Redundant >=95% with POS_0139 in cluster 1090
+POS_0534,cdhit95_redundant_pos,Redundant >=95% with POS_0139 in cluster 1090
+POS_0535,cdhit95_redundant_pos,Redundant >=95% with POS_0139 in cluster 1090
+POS_0536,cdhit95_redundant_pos,Redundant >=95% with POS_0139 in cluster 1090
+POS_0537,cdhit95_redundant_pos,Redundant >=95% with POS_0139 in cluster 1090
+POS_0538,cdhit95_redundant_pos,Redundant >=95% with POS_0139 in cluster 1090
+POS_0539,cdhit95_redundant_pos,Redundant >=95% with POS_0139 in cluster 1090
+POS_0540,cdhit95_redundant_pos,Redundant >=95% with POS_0139 in cluster 1090
+POS_0580,cdhit95_redundant_pos,Redundant >=95% with POS_0139 in cluster 1090
+POS_0994,cdhit95_redundant_pos,Redundant >=95% with POS_0139 in cluster 1090
+NEG_0784,cdhit95_redundant_neg,Redundant >=95% with NEG_0728 in cluster 1092
+NEG_2388,cdhit95_redundant_neg,Redundant >=95% with NEG_2387 in cluster 1096
+NEG_0276,cdhit95_redundant_neg,Redundant >=95% with NEG_0249 in cluster 1098
+NEG_2224,cdhit95_redundant_neg,Redundant >=95% with NEG_2209 in cluster 1101
+NEG_2229,cdhit95_redundant_neg,Redundant >=95% with NEG_2209 in cluster 1101
+POS_0117,cdhit95_redundant_pos,Redundant >=95% with POS_0054 in cluster 1112
+POS_1037,cdhit95_redundant_pos,Redundant >=95% with POS_0064 in cluster 1113
+POS_1005,cdhit95_redundant_pos,Redundant >=95% with POS_1004 in cluster 1118
+POS_0458,cdhit95_redundant_pos,Redundant >=95% with POS_0457 in cluster 1129
+POS_0417,cdhit95_redundant_pos,Redundant >=95% with POS_0381 in cluster 1139
+POS_0125,cdhit95_redundant_pos,Redundant >=95% with POS_0061 in cluster 1147
+POS_0279,cdhit95_redundant_pos,Redundant >=95% with POS_0343 in cluster 1152
+POS_0299,cdhit95_redundant_pos,Redundant >=95% with POS_0343 in cluster 1152
+POS_0574,cdhit95_redundant_pos,Redundant >=95% with POS_0343 in cluster 1152
+POS_0562,cdhit95_redundant_pos,Redundant >=95% with POS_0486 in cluster 1153
+NEG_0843,cdhit95_redundant_neg,Redundant >=95% with NEG_0833 in cluster 1159
+POS_0725,cdhit95_redundant_pos,Redundant >=95% with POS_0502 in cluster 1177
+NEG_2270,cdhit95_redundant_neg,Redundant >=95% with NEG_2263 in cluster 1180
+NEG_2277,cdhit95_redundant_neg,Redundant >=95% with NEG_2263 in cluster 1180
+POS_0345,cdhit95_redundant_pos,Redundant >=95% with POS_0344 in cluster 1181
+POS_0508,cdhit95_redundant_pos,Redundant >=95% with POS_0477 in cluster 1182
+NEG_0545,cdhit95_redundant_neg,Redundant >=95% with NEG_0613 in cluster 1191
+POS_0062,cdhit95_redundant_pos,Redundant >=95% with POS_0060 in cluster 1196
+POS_0115,cdhit95_redundant_pos,Redundant >=95% with POS_0060 in cluster 1196
+POS_0116,cdhit95_redundant_pos,Redundant >=95% with POS_0060 in cluster 1196
+POS_0119,cdhit95_redundant_pos,Redundant >=95% with POS_0060 in cluster 1196
+POS_0225,cdhit95_redundant_pos,Redundant >=95% with POS_0060 in cluster 1196
+POS_0147,cdhit95_redundant_pos,Redundant >=95% with POS_0207 in cluster 1199
+NEG_1864,cdhit95_redundant_neg,Redundant >=95% with NEG_1865 in cluster 1219
+NEG_1135,cdhit95_redundant_neg,Redundant >=95% with NEG_1880 in cluster 1223
+NEG_1976,cdhit95_redundant_neg,Redundant >=95% with NEG_1880 in cluster 1223
+NEG_2118,cdhit95_redundant_neg,Redundant >=95% with NEG_1880 in cluster 1223
+NEG_2264,cdhit95_redundant_neg,Redundant >=95% with NEG_0691 in cluster 1227
+NEG_0515,cdhit95_redundant_neg,Redundant >=95% with NEG_2241 in cluster 1230
+NEG_1870,cdhit95_redundant_neg,Redundant >=95% with NEG_2241 in cluster 1230
+NEG_2092,cdhit95_redundant_neg,Redundant >=95% with NEG_2241 in cluster 1230
+NEG_2165,cdhit95_redundant_neg,Redundant >=95% with NEG_2241 in cluster 1230
+NEG_2146,cdhit95_redundant_neg,Redundant >=95% with NEG_0865 in cluster 1237
+NEG_2112,cdhit95_redundant_neg,Redundant >=95% with NEG_2110 in cluster 1239
+POS_0728,cdhit95_redundant_pos,Redundant >=95% with POS_0779 in cluster 1259
+POS_0729,cdhit95_redundant_pos,Redundant >=95% with POS_0779 in cluster 1259
+POS_0569,cdhit95_redundant_pos,Redundant >=95% with POS_0471 in cluster 1262
+POS_0570,cdhit95_redundant_pos,Redundant >=95% with POS_0471 in cluster 1262
+POS_0739,cdhit95_redundant_pos,Redundant >=95% with POS_0740 in cluster 1263
+POS_0780,cdhit95_redundant_pos,Redundant >=95% with POS_0740 in cluster 1263
+NEG_1931,cdhit95_redundant_neg,Redundant >=95% with NEG_0763 in cluster 1264
+NEG_2225,cdhit95_redundant_neg,Redundant >=95% with NEG_2208 in cluster 1272
+POS_0210,cdhit95_redundant_pos,Redundant >=95% with POS_0143 in cluster 1290
+POS_0416,cdhit95_redundant_pos,Redundant >=95% with POS_0509 in cluster 1300
+POS_0599,cdhit95_redundant_pos,Redundant >=95% with POS_0509 in cluster 1300
+POS_0100,cdhit95_redundant_pos,Redundant >=95% with POS_0090 in cluster 1302
+POS_0101,cdhit95_redundant_pos,Redundant >=95% with POS_0090 in cluster 1302
+POS_0371,cdhit95_redundant_pos,Redundant >=95% with POS_0354 in cluster 1305
+POS_0276,cdhit95_redundant_pos,Redundant >=95% with POS_0355 in cluster 1306
+POS_0640,cdhit95_redundant_pos,Redundant >=95% with POS_0355 in cluster 1306
+POS_0445,cdhit95_redundant_pos,Redundant >=95% with POS_0496 in cluster 1312
+POS_0488,cdhit95_redundant_pos,Redundant >=95% with POS_0496 in cluster 1312
+POS_0497,cdhit95_redundant_pos,Redundant >=95% with POS_0496 in cluster 1312
+POS_0498,cdhit95_redundant_pos,Redundant >=95% with POS_0496 in cluster 1312
+NEG_0684,cdhit95_cross_label_conflict,Cluster 1348 shares >=95% identity with positive POS_0450
+NEG_1571,cdhit95_redundant_neg,Redundant >=95% with NEG_0179 in cluster 1362
+NEG_0399,cdhit95_redundant_neg,Redundant >=95% with NEG_2252 in cluster 1370
+NEG_1900,cdhit95_redundant_neg,Redundant >=95% with NEG_2252 in cluster 1370
+NEG_2096,cdhit95_redundant_neg,Redundant >=95% with NEG_2252 in cluster 1370
+POS_0351,cdhit95_redundant_pos,Redundant >=95% with POS_1148 in cluster 1372
+POS_0678,cdhit95_redundant_pos,Redundant >=95% with POS_1148 in cluster 1372
+POS_0679,cdhit95_redundant_pos,Redundant >=95% with POS_1148 in cluster 1372
+POS_0905,cdhit95_redundant_pos,Redundant >=95% with POS_1148 in cluster 1372
+POS_0906,cdhit95_redundant_pos,Redundant >=95% with POS_1148 in cluster 1372
+POS_1010,cdhit95_redundant_pos,Redundant >=95% with POS_1148 in cluster 1372
+NEG_2053,cdhit95_redundant_neg,Redundant >=95% with NEG_1821 in cluster 1377
+POS_0879,cdhit95_redundant_pos,Redundant >=95% with POS_0554 in cluster 1386
+POS_0880,cdhit95_redundant_pos,Redundant >=95% with POS_0554 in cluster 1386
+POS_0882,cdhit95_redundant_pos,Redundant >=95% with POS_0554 in cluster 1386
+POS_0878,cdhit95_redundant_pos,Redundant >=95% with POS_0555 in cluster 1399
+NEG_2039,cdhit95_redundant_neg,Redundant >=95% with NEG_1820 in cluster 1410
+NEG_0418,cdhit95_redundant_neg,Redundant >=95% with NEG_0412 in cluster 1417
+NEG_2035,cdhit95_redundant_neg,Redundant >=95% with NEG_1838 in cluster 1418
+NEG_2065,cdhit95_redundant_neg,Redundant >=95% with NEG_1838 in cluster 1418
+NEG_0777,cdhit95_redundant_neg,Redundant >=95% with NEG_0734 in cluster 1431
+POS_0409,cdhit95_redundant_pos,Redundant >=95% with POS_0138 in cluster 1436
+POS_0449,cdhit95_redundant_pos,Redundant >=95% with POS_0138 in cluster 1436
+NEG_1664,cdhit95_redundant_neg,Redundant >=95% with NEG_0264 in cluster 1447
+NEG_2015,cdhit95_redundant_neg,Redundant >=95% with NEG_2009 in cluster 1452
+NEG_2046,cdhit95_redundant_neg,Redundant >=95% with NEG_1832 in cluster 1459
+NEG_0502,cdhit95_redundant_neg,Redundant >=95% with NEG_2004 in cluster 1489
+NEG_0988,cdhit95_redundant_neg,Redundant >=95% with NEG_2004 in cluster 1489
+NEG_1566,cdhit95_redundant_neg,Redundant >=95% with NEG_2004 in cluster 1489
+NEG_1741,cdhit95_redundant_neg,Redundant >=95% with NEG_1012 in cluster 1493
+NEG_2228,cdhit95_redundant_neg,Redundant >=95% with NEG_2226 in cluster 1497
+POS_0441,cdhit95_redundant_pos,Redundant >=95% with POS_0438 in cluster 1499
+POS_0622,cdhit95_redundant_pos,Redundant >=95% with POS_0438 in cluster 1499
+POS_0623,cdhit95_redundant_pos,Redundant >=95% with POS_0438 in cluster 1499
+POS_0624,cdhit95_redundant_pos,Redundant >=95% with POS_0438 in cluster 1499
+POS_0625,cdhit95_redundant_pos,Redundant >=95% with POS_0438 in cluster 1499
+POS_0655,cdhit95_redundant_pos,Redundant >=95% with POS_0438 in cluster 1499
+POS_0802,cdhit95_redundant_pos,Redundant >=95% with POS_0706 in cluster 1500
+POS_1027,cdhit95_redundant_pos,Redundant >=95% with POS_0706 in cluster 1500
+NEG_2113,cdhit95_redundant_neg,Redundant >=95% with NEG_0943 in cluster 1504
+NEG_2376,cdhit95_redundant_neg,Redundant >=95% with NEG_1520 in cluster 1507
+NEG_0538,cdhit95_redundant_neg,Redundant >=95% with NEG_1565 in cluster 1517
+NEG_1839,cdhit95_redundant_neg,Redundant >=95% with NEG_1565 in cluster 1517
+NEG_0331,cdhit95_redundant_neg,Redundant >=95% with NEG_0321 in cluster 1521
+NEG_2202,cdhit95_redundant_neg,Redundant >=95% with NEG_2201 in cluster 1531
+NEG_0567,cdhit95_cross_label_conflict,Cluster 1539 shares >=95% identity with positive POS_0718
+POS_0886,cdhit95_redundant_pos,Redundant >=95% with POS_0718 in cluster 1539
+POS_0044,cdhit95_redundant_pos,Redundant >=95% with POS_0043 in cluster 1544
+POS_0131,cdhit95_redundant_pos,Redundant >=95% with POS_0043 in cluster 1544
+NEG_2137,cdhit95_redundant_neg,Redundant >=95% with NEG_0892 in cluster 1550
+NEG_1848,cdhit95_redundant_neg,Redundant >=95% with NEG_0980 in cluster 1551
+NEG_2007,cdhit95_redundant_neg,Redundant >=95% with NEG_0980 in cluster 1551
+NEG_0993,cdhit95_redundant_neg,Redundant >=95% with NEG_0794 in cluster 1556
+NEG_1577,cdhit95_redundant_neg,Redundant >=95% with NEG_0794 in cluster 1556
+NEG_1739,cdhit95_redundant_neg,Redundant >=95% with NEG_0794 in cluster 1556
+NEG_1759,cdhit95_redundant_neg,Redundant >=95% with NEG_0794 in cluster 1556
+NEG_1921,cdhit95_redundant_neg,Redundant >=95% with NEG_0794 in cluster 1556
+NEG_2047,cdhit95_redundant_neg,Redundant >=95% with NEG_0794 in cluster 1556
+NEG_2093,cdhit95_redundant_neg,Redundant >=95% with NEG_0794 in cluster 1556
+NEG_2280,cdhit95_redundant_neg,Redundant >=95% with NEG_0794 in cluster 1556
+POS_1017,cdhit95_redundant_pos,Redundant >=95% with POS_1016 in cluster 1570
+POS_1018,cdhit95_redundant_pos,Redundant >=95% with POS_1016 in cluster 1570
+POS_1019,cdhit95_redundant_pos,Redundant >=95% with POS_1016 in cluster 1570
+POS_1020,cdhit95_redundant_pos,Redundant >=95% with POS_1016 in cluster 1570
+POS_1021,cdhit95_redundant_pos,Redundant >=95% with POS_1016 in cluster 1570
+POS_1022,cdhit95_redundant_pos,Redundant >=95% with POS_1016 in cluster 1570
+POS_1023,cdhit95_redundant_pos,Redundant >=95% with POS_1016 in cluster 1570
+POS_1024,cdhit95_redundant_pos,Redundant >=95% with POS_1016 in cluster 1570
+POS_1025,cdhit95_redundant_pos,Redundant >=95% with POS_1016 in cluster 1570
+POS_1026,cdhit95_redundant_pos,Redundant >=95% with POS_1016 in cluster 1570
+POS_1164,cdhit95_redundant_pos,Redundant >=95% with POS_1016 in cluster 1570
+POS_0321,cdhit95_redundant_pos,Redundant >=95% with POS_0815 in cluster 1619
+NEG_0984,cdhit95_redundant_neg,Redundant >=95% with NEG_0504 in cluster 1639
+NEG_1851,cdhit95_redundant_neg,Redundant >=95% with NEG_0504 in cluster 1639
+NEG_2003,cdhit95_redundant_neg,Redundant >=95% with NEG_0504 in cluster 1639
+NEG_1969,cdhit95_redundant_neg,Redundant >=95% with NEG_1045 in cluster 1667
+NEG_1140,cdhit95_redundant_neg,Redundant >=95% with NEG_1724 in cluster 1669
+NEG_2286,cdhit95_redundant_neg,Redundant >=95% with NEG_1724 in cluster 1669
+POS_0091,cdhit95_redundant_pos,Redundant >=95% with POS_0208 in cluster 1671
+NEG_2134,cdhit95_redundant_neg,Redundant >=95% with NEG_1038 in cluster 1697
+NEG_2135,cdhit95_redundant_neg,Redundant >=95% with NEG_1038 in cluster 1697
+NEG_1826,cdhit95_redundant_neg,Redundant >=95% with NEG_2042 in cluster 1716
+NEG_1831,cdhit95_redundant_neg,Redundant >=95% with NEG_0124 in cluster 1719
+NEG_2036,cdhit95_redundant_neg,Redundant >=95% with NEG_0124 in cluster 1719
+NEG_1590,cdhit95_redundant_neg,Redundant >=95% with NEG_0721 in cluster 1739
+NEG_1717,cdhit95_redundant_neg,Redundant >=95% with NEG_0860 in cluster 1747
+NEG_2366,cdhit95_redundant_neg,Redundant >=95% with NEG_0860 in cluster 1747
+NEG_0251,cdhit95_redundant_neg,Redundant >=95% with NEG_0318 in cluster 1751
+NEG_1863,cdhit95_redundant_neg,Redundant >=95% with NEG_0991 in cluster 1755
+NEG_2220,cdhit95_redundant_neg,Redundant >=95% with NEG_2204 in cluster 1762
+POS_0845,cdhit95_redundant_pos,Redundant >=95% with POS_0559 in cluster 1765
+POS_0984,cdhit95_redundant_pos,Redundant >=95% with POS_0524 in cluster 1773
+POS_0195,cdhit95_redundant_pos,Redundant >=95% with POS_0259 in cluster 1778
+POS_0738,cdhit95_redundant_pos,Redundant >=95% with POS_0259 in cluster 1778
+NEG_2058,cdhit95_redundant_neg,Redundant >=95% with NEG_1825 in cluster 1781
+NEG_2062,cdhit95_redundant_neg,Redundant >=95% with NEG_1825 in cluster 1781
+NEG_2384,cdhit95_redundant_neg,Redundant >=95% with NEG_2382 in cluster 1789
+NEG_0712,cdhit95_redundant_neg,Redundant >=95% with NEG_0711 in cluster 1795
+POS_0591,cdhit95_redundant_pos,Redundant >=95% with POS_0560 in cluster 1799
+POS_0422,cdhit95_redundant_pos,Redundant >=95% with POS_0421 in cluster 1803
+NEG_1580,cdhit95_redundant_neg,Redundant >=95% with NEG_0686 in cluster 1807
+NEG_1828,cdhit95_redundant_neg,Redundant >=95% with NEG_0686 in cluster 1807
+NEG_1896,cdhit95_redundant_neg,Redundant >=95% with NEG_1829 in cluster 1809
+POS_0657,cdhit95_redundant_pos,Redundant >=95% with POS_0766 in cluster 1810
+POS_0991,cdhit95_redundant_pos,Redundant >=95% with POS_0990 in cluster 1811
+POS_0993,cdhit95_redundant_pos,Redundant >=95% with POS_0992 in cluster 1812
+NEG_2091,cdhit95_redundant_neg,Redundant >=95% with NEG_1990 in cluster 1816
+POS_1156,cdhit95_redundant_pos,Redundant >=95% with POS_0543 in cluster 1818
+NEG_0789,cdhit95_redundant_neg,Redundant >=95% with NEG_1738 in cluster 1835
+NEG_1869,cdhit95_redundant_neg,Redundant >=95% with NEG_1738 in cluster 1835
+POS_0127,cdhit95_redundant_pos,Redundant >=95% with POS_0768 in cluster 1843
+POS_0251,cdhit95_redundant_pos,Redundant >=95% with POS_0768 in cluster 1843
+NEG_0873,cdhit95_redundant_neg,Redundant >=95% with NEG_1033 in cluster 1856
+NEG_1295,cdhit95_redundant_neg,Redundant >=95% with NEG_1033 in cluster 1856
+NEG_2211,cdhit95_redundant_neg,Redundant >=95% with NEG_1033 in cluster 1856
+POS_0937,cdhit95_redundant_pos,Redundant >=95% with POS_0932 in cluster 1863
+POS_0938,cdhit95_redundant_pos,Redundant >=95% with POS_0932 in cluster 1863
+POS_0939,cdhit95_redundant_pos,Redundant >=95% with POS_0932 in cluster 1863
+POS_0803,cdhit95_redundant_pos,Redundant >=95% with POS_1125 in cluster 1871
+POS_0726,cdhit95_redundant_pos,Redundant >=95% with POS_1044 in cluster 1877
+POS_0734,cdhit95_redundant_pos,Redundant >=95% with POS_1044 in cluster 1877
+POS_0735,cdhit95_redundant_pos,Redundant >=95% with POS_1044 in cluster 1877
+POS_0736,cdhit95_redundant_pos,Redundant >=95% with POS_1044 in cluster 1877
+POS_0737,cdhit95_redundant_pos,Redundant >=95% with POS_1044 in cluster 1877
+POS_0200,cdhit95_redundant_pos,Redundant >=95% with POS_0273 in cluster 1882
+POS_0274,cdhit95_redundant_pos,Redundant >=95% with POS_0273 in cluster 1882
+POS_0454,cdhit95_redundant_pos,Redundant >=95% with POS_0407 in cluster 1883
+POS_0455,cdhit95_redundant_pos,Redundant >=95% with POS_0407 in cluster 1883
+POS_0456,cdhit95_redundant_pos,Redundant >=95% with POS_0407 in cluster 1883
+POS_0282,cdhit95_redundant_pos,Redundant >=95% with POS_0589 in cluster 1884
+POS_1099,cdhit95_redundant_pos,Redundant >=95% with POS_0005 in cluster 1892
+POS_0007,cdhit95_redundant_pos,Redundant >=95% with POS_0006 in cluster 1893
+POS_0151,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0153,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0154,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0231,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0233,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0237,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0260,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0261,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0262,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0263,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0264,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0265,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0266,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0300,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0314,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0315,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0316,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0317,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0358,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0359,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0360,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0361,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0362,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0363,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0364,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0366,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0378,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0390,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0391,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0453,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0460,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0461,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0627,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0819,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_1049,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_1050,cdhit95_redundant_pos,Redundant >=95% with POS_0036 in cluster 1895
+POS_0074,cdhit95_redundant_pos,Redundant >=95% with POS_0072 in cluster 1896
+POS_0075,cdhit95_redundant_pos,Redundant >=95% with POS_0072 in cluster 1896
+POS_0230,cdhit95_redundant_pos,Redundant >=95% with POS_0134 in cluster 1898
+POS_0150,cdhit95_redundant_pos,Redundant >=95% with POS_0149 in cluster 1899
+POS_0155,cdhit95_redundant_pos,Redundant >=95% with POS_0149 in cluster 1899
+POS_0214,cdhit95_redundant_pos,Redundant >=95% with POS_0149 in cluster 1899
+POS_0232,cdhit95_redundant_pos,Redundant >=95% with POS_0149 in cluster 1899
+POS_0234,cdhit95_redundant_pos,Redundant >=95% with POS_0149 in cluster 1899
+POS_0235,cdhit95_redundant_pos,Redundant >=95% with POS_0149 in cluster 1899
+POS_0377,cdhit95_redundant_pos,Redundant >=95% with POS_0149 in cluster 1899
+POS_0379,cdhit95_redundant_pos,Redundant >=95% with POS_0149 in cluster 1899
+POS_0380,cdhit95_redundant_pos,Redundant >=95% with POS_0152 in cluster 1900
+POS_0392,cdhit95_redundant_pos,Redundant >=95% with POS_0152 in cluster 1900
+POS_0213,cdhit95_redundant_pos,Redundant >=95% with POS_0156 in cluster 1901
+POS_0368,cdhit95_redundant_pos,Redundant >=95% with POS_0156 in cluster 1901
+POS_0376,cdhit95_redundant_pos,Redundant >=95% with POS_0156 in cluster 1901
+POS_0459,cdhit95_redundant_pos,Redundant >=95% with POS_0156 in cluster 1901
+POS_0173,cdhit95_redundant_pos,Redundant >=95% with POS_0174 in cluster 1903
+POS_0228,cdhit95_redundant_pos,Redundant >=95% with POS_0227 in cluster 1904
+POS_0229,cdhit95_redundant_pos,Redundant >=95% with POS_0227 in cluster 1904
+POS_1232,cdhit95_redundant_pos,Redundant >=95% with POS_0239 in cluster 1907
+POS_0128,cdhit95_redundant_pos,Redundant >=95% with POS_0253 in cluster 1908
+POS_0546,cdhit95_redundant_pos,Redundant >=95% with POS_0253 in cluster 1908
+POS_0721,cdhit95_redundant_pos,Redundant >=95% with POS_0256 in cluster 1909
+POS_0820,cdhit95_redundant_pos,Redundant >=95% with POS_0256 in cluster 1909
+POS_0877,cdhit95_redundant_pos,Redundant >=95% with POS_0256 in cluster 1909
+POS_0140,cdhit95_redundant_pos,Redundant >=95% with POS_0267 in cluster 1910
+POS_0141,cdhit95_redundant_pos,Redundant >=95% with POS_0267 in cluster 1910
+POS_0199,cdhit95_redundant_pos,Redundant >=95% with POS_0267 in cluster 1910
+POS_0268,cdhit95_redundant_pos,Redundant >=95% with POS_0267 in cluster 1910
+POS_0269,cdhit95_redundant_pos,Redundant >=95% with POS_0267 in cluster 1910
+POS_0270,cdhit95_redundant_pos,Redundant >=95% with POS_0267 in cluster 1910
+POS_0851,cdhit95_redundant_pos,Redundant >=95% with POS_0267 in cluster 1910
+POS_0852,cdhit95_redundant_pos,Redundant >=95% with POS_0267 in cluster 1910
+POS_0853,cdhit95_redundant_pos,Redundant >=95% with POS_0267 in cluster 1910
+POS_0854,cdhit95_redundant_pos,Redundant >=95% with POS_0267 in cluster 1910
+POS_0855,cdhit95_redundant_pos,Redundant >=95% with POS_0267 in cluster 1910
+POS_0949,cdhit95_redundant_pos,Redundant >=95% with POS_0267 in cluster 1910
+POS_0198,cdhit95_redundant_pos,Redundant >=95% with POS_0271 in cluster 1911
+POS_0272,cdhit95_redundant_pos,Redundant >=95% with POS_0271 in cluster 1911
+POS_1078,cdhit95_redundant_pos,Redundant >=95% with POS_0634 in cluster 1918
+POS_0636,cdhit95_redundant_pos,Redundant >=95% with POS_0635 in cluster 1919
+POS_1205,cdhit95_redundant_pos,Redundant >=95% with POS_0635 in cluster 1919
+POS_1113,cdhit95_redundant_pos,Redundant >=95% with POS_0857 in cluster 1921
+POS_0903,cdhit95_redundant_pos,Redundant >=95% with POS_0902 in cluster 1923
+POS_0904,cdhit95_redundant_pos,Redundant >=95% with POS_0902 in cluster 1923
+POS_1238,cdhit95_redundant_pos,Redundant >=95% with POS_1237 in cluster 1930
+NEG_1920,cdhit95_redundant_neg,Redundant >=95% with NEG_1856 in cluster 1932
+NEG_2054,cdhit95_redundant_neg,Redundant >=95% with NEG_1856 in cluster 1932
+NEG_2190,cdhit95_redundant_neg,Redundant >=95% with NEG_1856 in cluster 1932
+POS_0189,cdhit95_redundant_pos,Redundant >=95% with POS_0184 in cluster 1937
+POS_0382,cdhit95_redundant_pos,Redundant >=95% with POS_0184 in cluster 1937
+POS_0385,cdhit95_redundant_pos,Redundant >=95% with POS_0184 in cluster 1937
+POS_0386,cdhit95_redundant_pos,Redundant >=95% with POS_0184 in cluster 1937
+POS_0387,cdhit95_redundant_pos,Redundant >=95% with POS_0184 in cluster 1937
+POS_0388,cdhit95_redundant_pos,Redundant >=95% with POS_0184 in cluster 1937
+POS_0399,cdhit95_redundant_pos,Redundant >=95% with POS_0184 in cluster 1937
+POS_0491,cdhit95_redundant_pos,Redundant >=95% with POS_0184 in cluster 1937
+POS_0303,cdhit95_redundant_pos,Redundant >=95% with POS_0188 in cluster 1938
+POS_0383,cdhit95_redundant_pos,Redundant >=95% with POS_0188 in cluster 1938
+POS_0384,cdhit95_redundant_pos,Redundant >=95% with POS_0188 in cluster 1938
+POS_0389,cdhit95_redundant_pos,Redundant >=95% with POS_0188 in cluster 1938
+POS_0492,cdhit95_redundant_pos,Redundant >=95% with POS_0188 in cluster 1938
+POS_0526,cdhit95_redundant_pos,Redundant >=95% with POS_0188 in cluster 1938
+POS_0490,cdhit95_redundant_pos,Redundant >=95% with POS_0226 in cluster 1939
+POS_0566,cdhit95_redundant_pos,Redundant >=95% with POS_0226 in cluster 1939
+POS_0514,cdhit95_redundant_pos,Redundant >=95% with POS_0478 in cluster 1940
+POS_0900,cdhit95_redundant_pos,Redundant >=95% with POS_0899 in cluster 1944
+POS_0901,cdhit95_redundant_pos,Redundant >=95% with POS_0899 in cluster 1944
+POS_1145,cdhit95_redundant_pos,Redundant >=95% with POS_1143 in cluster 1948
+NEG_2044,cdhit95_redundant_neg,Redundant >=95% with NEG_1830 in cluster 1952
+NEG_2066,cdhit95_redundant_neg,Redundant >=95% with NEG_1830 in cluster 1952
+POS_0489,cdhit95_redundant_pos,Redundant >=95% with POS_0911 in cluster 1957
+NEG_2120,cdhit95_redundant_neg,Redundant >=95% with NEG_2082 in cluster 1967
+NEG_2247,cdhit95_redundant_neg,Redundant >=95% with NEG_2082 in cluster 1967
+NEG_2223,cdhit95_redundant_neg,Redundant >=95% with NEG_2218 in cluster 1969
+POS_0548,cdhit95_redundant_pos,Redundant >=95% with POS_0252 in cluster 1972
+POS_1070,cdhit95_redundant_pos,Redundant >=95% with POS_0660 in cluster 1975
+POS_0860,cdhit95_redundant_pos,Redundant >=95% with POS_0763 in cluster 1977
+NEG_1714,cdhit95_redundant_neg,Redundant >=95% with NEG_1687 in cluster 1984
+NEG_1006,cdhit95_redundant_neg,Redundant >=95% with NEG_0594 in cluster 1993
+NEG_1145,cdhit95_redundant_neg,Redundant >=95% with NEG_0594 in cluster 1993
+NEG_1338,cdhit95_redundant_neg,Redundant >=95% with NEG_0594 in cluster 1993
+NEG_1435,cdhit95_redundant_neg,Redundant >=95% with NEG_0594 in cluster 1993
+NEG_1522,cdhit95_redundant_neg,Redundant >=95% with NEG_0594 in cluster 1993
+NEG_1543,cdhit95_redundant_neg,Redundant >=95% with NEG_0594 in cluster 1993
+NEG_1720,cdhit95_redundant_neg,Redundant >=95% with NEG_0594 in cluster 1993
+NEG_1751,cdhit95_redundant_neg,Redundant >=95% with NEG_0594 in cluster 1993
+NEG_1768,cdhit95_redundant_neg,Redundant >=95% with NEG_0594 in cluster 1993
+NEG_1810,cdhit95_redundant_neg,Redundant >=95% with NEG_0594 in cluster 1993
+NEG_1871,cdhit95_redundant_neg,Redundant >=95% with NEG_0594 in cluster 1993
+NEG_1956,cdhit95_redundant_neg,Redundant >=95% with NEG_0594 in cluster 1993
+NEG_2108,cdhit95_redundant_neg,Redundant >=95% with NEG_0594 in cluster 1993
+NEG_2141,cdhit95_redundant_neg,Redundant >=95% with NEG_0594 in cluster 1993
+NEG_2250,cdhit95_redundant_neg,Redundant >=95% with NEG_0594 in cluster 1993
+POS_0292,cdhit95_redundant_pos,Redundant >=95% with POS_0278 in cluster 1999
+POS_0293,cdhit95_redundant_pos,Redundant >=95% with POS_0278 in cluster 1999
+POS_0294,cdhit95_redundant_pos,Redundant >=95% with POS_0278 in cluster 1999
+POS_0962,cdhit95_redundant_pos,Redundant >=95% with POS_0519 in cluster 2000
+POS_0963,cdhit95_redundant_pos,Redundant >=95% with POS_0519 in cluster 2000
+POS_0964,cdhit95_redundant_pos,Redundant >=95% with POS_0519 in cluster 2000
+POS_0966,cdhit95_redundant_pos,Redundant >=95% with POS_0519 in cluster 2000
+POS_0961,cdhit95_redundant_pos,Redundant >=95% with POS_0960 in cluster 2001
+POS_0965,cdhit95_redundant_pos,Redundant >=95% with POS_0960 in cluster 2001
+POS_0897,cdhit95_redundant_pos,Redundant >=95% with POS_0465 in cluster 2006
+NEG_0012,cdhit95_cross_label_conflict,Cluster 2008 shares >=95% identity with positive POS_0928
+POS_0793,cdhit95_redundant_pos,Redundant >=95% with POS_0628 in cluster 2011
+POS_0822,cdhit95_redundant_pos,Redundant >=95% with POS_0628 in cluster 2011
+POS_0823,cdhit95_redundant_pos,Redundant >=95% with POS_0628 in cluster 2011
+POS_0824,cdhit95_redundant_pos,Redundant >=95% with POS_0628 in cluster 2011
+POS_0825,cdhit95_redundant_pos,Redundant >=95% with POS_0628 in cluster 2011
+POS_0826,cdhit95_redundant_pos,Redundant >=95% with POS_0628 in cluster 2011
+POS_0827,cdhit95_redundant_pos,Redundant >=95% with POS_0628 in cluster 2011
+POS_0828,cdhit95_redundant_pos,Redundant >=95% with POS_0628 in cluster 2011
+POS_0829,cdhit95_redundant_pos,Redundant >=95% with POS_0628 in cluster 2011
+POS_0830,cdhit95_redundant_pos,Redundant >=95% with POS_0628 in cluster 2011
+POS_0831,cdhit95_redundant_pos,Redundant >=95% with POS_0628 in cluster 2011
+POS_0832,cdhit95_redundant_pos,Redundant >=95% with POS_0628 in cluster 2011
+POS_0833,cdhit95_redundant_pos,Redundant >=95% with POS_0628 in cluster 2011
+POS_0834,cdhit95_redundant_pos,Redundant >=95% with POS_0628 in cluster 2011
+POS_0835,cdhit95_redundant_pos,Redundant >=95% with POS_0628 in cluster 2011
+POS_0836,cdhit95_redundant_pos,Redundant >=95% with POS_0628 in cluster 2011
+POS_0837,cdhit95_redundant_pos,Redundant >=95% with POS_0628 in cluster 2011
+POS_0838,cdhit95_redundant_pos,Redundant >=95% with POS_0628 in cluster 2011
+POS_0839,cdhit95_redundant_pos,Redundant >=95% with POS_0628 in cluster 2011
+POS_0840,cdhit95_redundant_pos,Redundant >=95% with POS_0628 in cluster 2011
+POS_0841,cdhit95_redundant_pos,Redundant >=95% with POS_0628 in cluster 2011
+POS_0842,cdhit95_redundant_pos,Redundant >=95% with POS_0628 in cluster 2011
+NEG_1684,cdhit95_redundant_neg,Redundant >=95% with NEG_1674 in cluster 2018
+NEG_1706,cdhit95_redundant_neg,Redundant >=95% with NEG_1700 in cluster 2020
+POS_0687,cdhit95_redundant_pos,Redundant >=95% with POS_0723 in cluster 2041
+NEG_0054,cdhit95_cross_label_conflict,Cluster 2044 shares >=95% identity with positive POS_1210
+NEG_1127,cdhit95_cross_label_conflict,Cluster 2044 shares >=95% identity with positive POS_1210
+NEG_1440,cdhit95_cross_label_conflict,Cluster 2044 shares >=95% identity with positive POS_1210
+NEG_1589,cdhit95_cross_label_conflict,Cluster 2044 shares >=95% identity with positive POS_1210
+NEG_1917,cdhit95_cross_label_conflict,Cluster 2044 shares >=95% identity with positive POS_1210
+NEG_2172,cdhit95_cross_label_conflict,Cluster 2044 shares >=95% identity with positive POS_1210
+NEG_1837,cdhit95_redundant_neg,Redundant >=95% with NEG_2049 in cluster 2051
+NEG_2069,cdhit95_redundant_neg,Redundant >=95% with NEG_2049 in cluster 2051
+POS_0254,cdhit95_redundant_pos,Redundant >=95% with POS_0048 in cluster 2052
+POS_0305,cdhit95_redundant_pos,Redundant >=95% with POS_0304 in cluster 2069
+POS_0485,cdhit95_redundant_pos,Redundant >=95% with POS_0304 in cluster 2069
+POS_0600,cdhit95_redundant_pos,Redundant >=95% with POS_0304 in cluster 2069
+POS_0618,cdhit95_redundant_pos,Redundant >=95% with POS_0304 in cluster 2069
+POS_1157,cdhit95_redundant_pos,Redundant >=95% with POS_0304 in cluster 2069
+POS_0243,cdhit95_redundant_pos,Redundant >=95% with POS_0306 in cluster 2070
+POS_0794,cdhit95_redundant_pos,Redundant >=95% with POS_0306 in cluster 2070
+NEG_0050,cdhit95_redundant_neg,Redundant >=95% with NEG_0024 in cluster 2072
+NEG_2024,cdhit95_redundant_neg,Redundant >=95% with NEG_0965 in cluster 2073
+POS_0919,cdhit95_redundant_pos,Redundant >=95% with POS_0055 in cluster 2079
+POS_0927,cdhit95_redundant_pos,Redundant >=95% with POS_0068 in cluster 2080
+POS_0046,cdhit95_redundant_pos,Redundant >=95% with POS_0148 in cluster 2081
+POS_0179,cdhit95_redundant_pos,Redundant >=95% with POS_0177 in cluster 2082
+POS_0202,cdhit95_redundant_pos,Redundant >=95% with POS_0201 in cluster 2084
+POS_0203,cdhit95_redundant_pos,Redundant >=95% with POS_0201 in cluster 2084
+POS_0204,cdhit95_redundant_pos,Redundant >=95% with POS_0201 in cluster 2084
+POS_0205,cdhit95_redundant_pos,Redundant >=95% with POS_0201 in cluster 2084
+POS_0656,cdhit95_redundant_pos,Redundant >=95% with POS_0201 in cluster 2084
+POS_0339,cdhit95_redundant_pos,Redundant >=95% with POS_0248 in cluster 2086
+POS_0796,cdhit95_redundant_pos,Redundant >=95% with POS_0248 in cluster 2086
+POS_0890,cdhit95_redundant_pos,Redundant >=95% with POS_0401 in cluster 2088
+POS_0667,cdhit95_redundant_pos,Redundant >=95% with POS_0601 in cluster 2089
+POS_0505,cdhit95_redundant_pos,Redundant >=95% with POS_0712 in cluster 2090
+POS_0821,cdhit95_redundant_pos,Redundant >=95% with POS_0712 in cluster 2090
+NEG_0182,cdhit95_redundant_neg,Redundant >=95% with NEG_0159 in cluster 2092
+NEG_0855,cdhit95_redundant_neg,Redundant >=95% with NEG_0834 in cluster 2093
+NEG_1699,cdhit95_redundant_neg,Redundant >=95% with NEG_1103 in cluster 2094
+NEG_2168,cdhit95_redundant_neg,Redundant >=95% with NEG_1125 in cluster 2099
+POS_0889,cdhit95_redundant_pos,Redundant >=95% with POS_0067 in cluster 2102
+POS_1133,cdhit95_redundant_pos,Redundant >=95% with POS_0183 in cluster 2103
+NEG_2061,cdhit95_redundant_neg,Redundant >=95% with NEG_0528 in cluster 2106
+POS_0244,cdhit95_redundant_pos,Redundant >=95% with POS_0795 in cluster 2113
+POS_0247,cdhit95_redundant_pos,Redundant >=95% with POS_0795 in cluster 2113
+POS_0467,cdhit95_redundant_pos,Redundant >=95% with POS_0795 in cluster 2113
+POS_0797,cdhit95_redundant_pos,Redundant >=95% with POS_0795 in cluster 2113
+POS_0325,cdhit95_redundant_pos,Redundant >=95% with POS_0324 in cluster 2125
+POS_0326,cdhit95_redundant_pos,Redundant >=95% with POS_0324 in cluster 2125
+POS_0568,cdhit95_redundant_pos,Redundant >=95% with POS_0324 in cluster 2125
+NEG_2151,cdhit95_redundant_neg,Redundant >=95% with NEG_0891 in cluster 2128
+POS_0758,cdhit95_redundant_pos,Redundant >=95% with POS_0136 in cluster 2139
+POS_0246,cdhit95_redundant_pos,Redundant >=95% with POS_0242 in cluster 2140
+POS_0249,cdhit95_redundant_pos,Redundant >=95% with POS_0242 in cluster 2140
+POS_0784,cdhit95_redundant_pos,Redundant >=95% with POS_0705 in cluster 2142
+NEG_2038,cdhit95_redundant_neg,Redundant >=95% with NEG_0123 in cluster 2144
+NEG_2060,cdhit95_redundant_neg,Redundant >=95% with NEG_0123 in cluster 2144
+NEG_1178,cdhit95_redundant_neg,Redundant >=95% with NEG_0455 in cluster 2150
+NEG_1368,cdhit95_redundant_neg,Redundant >=95% with NEG_0455 in cluster 2150
+NEG_1549,cdhit95_redundant_neg,Redundant >=95% with NEG_0455 in cluster 2150
+NEG_2055,cdhit95_redundant_neg,Redundant >=95% with NEG_0530 in cluster 2151
+NEG_2068,cdhit95_redundant_neg,Redundant >=95% with NEG_0530 in cluster 2151
+NEG_2154,cdhit95_redundant_neg,Redundant >=95% with NEG_0889 in cluster 2152
+NEG_2056,cdhit95_redundant_neg,Redundant >=95% with NEG_1819 in cluster 2156
+POS_0099,cdhit95_redundant_pos,Redundant >=95% with POS_0049 in cluster 2171
+POS_0356,cdhit95_redundant_pos,Redundant >=95% with POS_0307 in cluster 2172
+POS_0357,cdhit95_redundant_pos,Redundant >=95% with POS_0307 in cluster 2172
+POS_0941,cdhit95_redundant_pos,Redundant >=95% with POS_0940 in cluster 2176
+NEG_1803,cdhit95_redundant_neg,Redundant >=95% with NEG_1793 in cluster 2180
+POS_0812,cdhit95_redundant_pos,Redundant >=95% with POS_0098 in cluster 2187
+POS_1064,cdhit95_redundant_pos,Redundant >=95% with POS_0098 in cluster 2187
+POS_0792,cdhit95_redundant_pos,Redundant >=95% with POS_0506 in cluster 2192
+POS_1067,cdhit95_redundant_pos,Redundant >=95% with POS_0917 in cluster 2200
+POS_1104,cdhit95_redundant_pos,Redundant >=95% with POS_0917 in cluster 2200
+POS_1058,cdhit95_redundant_pos,Redundant >=95% with POS_1057 in cluster 2202
+POS_1060,cdhit95_redundant_pos,Redundant >=95% with POS_1057 in cluster 2202
+POS_1062,cdhit95_redundant_pos,Redundant >=95% with POS_1057 in cluster 2202
+NEG_2311,cdhit95_redundant_neg,Redundant >=95% with NEG_2309 in cluster 2210
+POS_0482,cdhit95_redundant_pos,Redundant >=95% with POS_0483 in cluster 2212
+POS_1153,cdhit95_redundant_pos,Redundant >=95% with POS_0565 in cluster 2213
+POS_0603,cdhit95_redundant_pos,Redundant >=95% with POS_0602 in cluster 2214
+POS_0604,cdhit95_redundant_pos,Redundant >=95% with POS_0602 in cluster 2214
+POS_0605,cdhit95_redundant_pos,Redundant >=95% with POS_0602 in cluster 2214
+POS_0606,cdhit95_redundant_pos,Redundant >=95% with POS_0602 in cluster 2214
+POS_0607,cdhit95_redundant_pos,Redundant >=95% with POS_0602 in cluster 2214
+POS_0609,cdhit95_redundant_pos,Redundant >=95% with POS_0608 in cluster 2215
+POS_0756,cdhit95_redundant_pos,Redundant >=95% with POS_0137 in cluster 2224
+POS_0760,cdhit95_redundant_pos,Redundant >=95% with POS_0137 in cluster 2224
+POS_1122,cdhit95_redundant_pos,Redundant >=95% with POS_0137 in cluster 2224
+POS_0301,cdhit95_redundant_pos,Redundant >=95% with POS_0157 in cluster 2225
+POS_0302,cdhit95_redundant_pos,Redundant >=95% with POS_0157 in cluster 2225
+POS_0749,cdhit95_redundant_pos,Redundant >=95% with POS_0157 in cluster 2225
+POS_0750,cdhit95_redundant_pos,Redundant >=95% with POS_0157 in cluster 2225
+POS_0751,cdhit95_redundant_pos,Redundant >=95% with POS_0157 in cluster 2225
+POS_0752,cdhit95_redundant_pos,Redundant >=95% with POS_0157 in cluster 2225
+POS_0753,cdhit95_redundant_pos,Redundant >=95% with POS_0157 in cluster 2225
+POS_0754,cdhit95_redundant_pos,Redundant >=95% with POS_0157 in cluster 2225
+POS_0755,cdhit95_redundant_pos,Redundant >=95% with POS_0157 in cluster 2225
+POS_0451,cdhit95_redundant_pos,Redundant >=95% with POS_0318 in cluster 2227
+POS_0328,cdhit95_redundant_pos,Redundant >=95% with POS_0327 in cluster 2228
+POS_0811,cdhit95_redundant_pos,Redundant >=95% with POS_0327 in cluster 2228
+POS_0396,cdhit95_redundant_pos,Redundant >=95% with POS_0394 in cluster 2230
+POS_0571,cdhit95_redundant_pos,Redundant >=95% with POS_0394 in cluster 2230
+POS_0680,cdhit95_redundant_pos,Redundant >=95% with POS_0394 in cluster 2230
+POS_0681,cdhit95_redundant_pos,Redundant >=95% with POS_0394 in cluster 2230
+POS_0907,cdhit95_redundant_pos,Redundant >=95% with POS_0394 in cluster 2230
+POS_0549,cdhit95_redundant_pos,Redundant >=95% with POS_0395 in cluster 2231
+POS_0563,cdhit95_redundant_pos,Redundant >=95% with POS_0395 in cluster 2231
+POS_0593,cdhit95_redundant_pos,Redundant >=95% with POS_0395 in cluster 2231
+POS_0666,cdhit95_redundant_pos,Redundant >=95% with POS_0395 in cluster 2231
+POS_0564,cdhit95_redundant_pos,Redundant >=95% with POS_0397 in cluster 2232
+POS_0572,cdhit95_redundant_pos,Redundant >=95% with POS_0397 in cluster 2232
+POS_0682,cdhit95_redundant_pos,Redundant >=95% with POS_0397 in cluster 2232
+POS_0683,cdhit95_redundant_pos,Redundant >=95% with POS_0397 in cluster 2232
+POS_0847,cdhit95_redundant_pos,Redundant >=95% with POS_0397 in cluster 2232
+POS_0573,cdhit95_redundant_pos,Redundant >=95% with POS_0398 in cluster 2233
+POS_0848,cdhit95_redundant_pos,Redundant >=95% with POS_0398 in cluster 2233
+POS_0849,cdhit95_redundant_pos,Redundant >=95% with POS_0398 in cluster 2233
+POS_0909,cdhit95_redundant_pos,Redundant >=95% with POS_0398 in cluster 2233
+POS_1149,cdhit95_redundant_pos,Redundant >=95% with POS_0398 in cluster 2233
+POS_0424,cdhit95_redundant_pos,Redundant >=95% with POS_0423 in cluster 2236
+POS_0425,cdhit95_redundant_pos,Redundant >=95% with POS_0423 in cluster 2236
+POS_0452,cdhit95_redundant_pos,Redundant >=95% with POS_0436 in cluster 2237
+POS_0463,cdhit95_redundant_pos,Redundant >=95% with POS_0462 in cluster 2238
+POS_0475,cdhit95_redundant_pos,Redundant >=95% with POS_0474 in cluster 2240
+POS_0476,cdhit95_redundant_pos,Redundant >=95% with POS_0474 in cluster 2240
+POS_0722,cdhit95_redundant_pos,Redundant >=95% with POS_0495 in cluster 2241
+POS_0033,cdhit95_redundant_pos,Redundant >=95% with POS_0500 in cluster 2242
+POS_0719,cdhit95_redundant_pos,Redundant >=95% with POS_0501 in cluster 2243
+POS_0614,cdhit95_redundant_pos,Redundant >=95% with POS_0613 in cluster 2250
+POS_0673,cdhit95_redundant_pos,Redundant >=95% with POS_0670 in cluster 2251
+POS_0759,cdhit95_redundant_pos,Redundant >=95% with POS_0757 in cluster 2255
+POS_0761,cdhit95_redundant_pos,Redundant >=95% with POS_0757 in cluster 2255
+POS_0762,cdhit95_redundant_pos,Redundant >=95% with POS_0757 in cluster 2255
+POS_1040,cdhit95_redundant_pos,Redundant >=95% with POS_0887 in cluster 2259
+POS_1041,cdhit95_redundant_pos,Redundant >=95% with POS_0887 in cluster 2259
+POS_1042,cdhit95_redundant_pos,Redundant >=95% with POS_0893 in cluster 2260
+POS_1015,cdhit95_redundant_pos,Redundant >=95% with POS_0931 in cluster 2261
+NEG_1583,cdhit95_cross_label_conflict,Cluster 2286 shares >=95% identity with positive POS_0437
+NEG_2052,cdhit95_redundant_neg,Redundant >=95% with NEG_2013 in cluster 2297
+NEG_1899,cdhit95_redundant_neg,Redundant >=95% with NEG_1734 in cluster 2299
+NEG_2094,cdhit95_redundant_neg,Redundant >=95% with NEG_1734 in cluster 2299
+NEG_2177,cdhit95_redundant_neg,Redundant >=95% with NEG_1734 in cluster 2299
+NEG_2413,cdhit95_redundant_neg,Redundant >=95% with NEG_1734 in cluster 2299
+POS_0369,cdhit95_redundant_pos,Redundant >=95% with POS_0144 in cluster 2302
+NEG_2126,cdhit95_redundant_neg,Redundant >=95% with NEG_1889 in cluster 2306
+NEG_2175,cdhit95_redundant_neg,Redundant >=95% with NEG_1889 in cluster 2306
+NEG_2236,cdhit95_redundant_neg,Redundant >=95% with NEG_1889 in cluster 2306
+NEG_0985,cdhit95_redundant_neg,Redundant >=95% with NEG_0508 in cluster 2322
+NEG_1862,cdhit95_redundant_neg,Redundant >=95% with NEG_0508 in cluster 2322
+NEG_2005,cdhit95_redundant_neg,Redundant >=95% with NEG_0508 in cluster 2322
+NEG_1051,cdhit95_redundant_neg,Redundant >=95% with NEG_0597 in cluster 2323
+NEG_1735,cdhit95_redundant_neg,Redundant >=95% with NEG_0597 in cluster 2323
+NEG_2290,cdhit95_redundant_neg,Redundant >=95% with NEG_0597 in cluster 2323
+NEG_1773,cdhit95_redundant_neg,Redundant >=95% with NEG_1408 in cluster 2327
+NEG_0619,cdhit95_redundant_neg,Redundant >=95% with NEG_1796 in cluster 2343
+POS_0973,cdhit95_redundant_pos,Redundant >=95% with POS_0419 in cluster 2352
+POS_0974,cdhit95_redundant_pos,Redundant >=95% with POS_0419 in cluster 2352
+POS_0702,cdhit95_redundant_pos,Redundant >=95% with POS_0510 in cluster 2353
+POS_0340,cdhit95_redundant_pos,Redundant >=95% with POS_0662 in cluster 2354
+POS_0972,cdhit95_redundant_pos,Redundant >=95% with POS_0662 in cluster 2354
+POS_1039,cdhit95_redundant_pos,Redundant >=95% with POS_0662 in cluster 2354
+POS_0703,cdhit95_redundant_pos,Redundant >=95% with POS_0701 in cluster 2355
+POS_0875,cdhit95_redundant_pos,Redundant >=95% with POS_0874 in cluster 2357
+POS_0978,cdhit95_redundant_pos,Redundant >=95% with POS_0977 in cluster 2359
+POS_0997,cdhit95_redundant_pos,Redundant >=95% with POS_0420 in cluster 2380
+POS_0998,cdhit95_redundant_pos,Redundant >=95% with POS_0420 in cluster 2380
+POS_0626,cdhit95_redundant_pos,Redundant >=95% with POS_0480 in cluster 2382
+POS_0649,cdhit95_redundant_pos,Redundant >=95% with POS_0480 in cluster 2382
+POS_0651,cdhit95_redundant_pos,Redundant >=95% with POS_0650 in cluster 2383
+POS_0652,cdhit95_redundant_pos,Redundant >=95% with POS_0650 in cluster 2383
+POS_0653,cdhit95_redundant_pos,Redundant >=95% with POS_0650 in cluster 2383
+NEG_0529,cdhit95_redundant_neg,Redundant >=95% with NEG_1843 in cluster 2395
+NEG_0994,cdhit95_redundant_neg,Redundant >=95% with NEG_1843 in cluster 2395
+NEG_2048,cdhit95_redundant_neg,Redundant >=95% with NEG_1843 in cluster 2395
+NEG_0871,cdhit95_redundant_neg,Redundant >=95% with NEG_0670 in cluster 2402
+NEG_1795,cdhit95_redundant_neg,Redundant >=95% with NEG_0670 in cluster 2402
+NEG_1121,cdhit95_redundant_neg,Redundant >=95% with NEG_0512 in cluster 2421
+NEG_1578,cdhit95_redundant_neg,Redundant >=95% with NEG_0512 in cluster 2421
+NEG_2043,cdhit95_redundant_neg,Redundant >=95% with NEG_1836 in cluster 2422
+NEG_1010,cdhit95_redundant_neg,Redundant >=95% with NEG_0367 in cluster 2429
+NEG_1217,cdhit95_redundant_neg,Redundant >=95% with NEG_0367 in cluster 2429
+NEG_1752,cdhit95_redundant_neg,Redundant >=95% with NEG_0367 in cluster 2429
+NEG_0972,cdhit95_redundant_neg,Redundant >=95% with NEG_0505 in cluster 2430
+NEG_0996,cdhit95_redundant_neg,Redundant >=95% with NEG_0505 in cluster 2430
+NEG_1762,cdhit95_redundant_neg,Redundant >=95% with NEG_1056 in cluster 2433
+NEG_2287,cdhit95_redundant_neg,Redundant >=95% with NEG_1056 in cluster 2433
+NEG_1719,cdhit95_redundant_neg,Redundant >=95% with NEG_1416 in cluster 2434
+NEG_2161,cdhit95_redundant_neg,Redundant >=95% with NEG_1416 in cluster 2434
+NEG_2381,cdhit95_redundant_neg,Redundant >=95% with NEG_2375 in cluster 2444
+NEG_2325,cdhit95_redundant_neg,Redundant >=95% with NEG_2114 in cluster 2456
+NEG_2395,cdhit95_redundant_neg,Redundant >=95% with NEG_2246 in cluster 2458
+NEG_2040,cdhit95_redundant_neg,Redundant >=95% with NEG_2045 in cluster 2476
+NEG_2070,cdhit95_redundant_neg,Redundant >=95% with NEG_2045 in cluster 2476
+NEG_1597,cdhit95_redundant_neg,Redundant >=95% with NEG_0414 in cluster 2480
+NEG_1881,cdhit95_redundant_neg,Redundant >=95% with NEG_0414 in cluster 2480
+NEG_1977,cdhit95_redundant_neg,Redundant >=95% with NEG_0414 in cluster 2480
+NEG_2199,cdhit95_redundant_neg,Redundant >=95% with NEG_0414 in cluster 2480
+NEG_1834,cdhit95_redundant_neg,Redundant >=95% with NEG_0713 in cluster 2482
+NEG_2041,cdhit95_redundant_neg,Redundant >=95% with NEG_0713 in cluster 2482
+POS_1007,cdhit95_redundant_pos,Redundant >=95% with POS_1006 in cluster 2487
+NEG_1824,cdhit95_redundant_neg,Redundant >=95% with NEG_0716 in cluster 2513
+NEG_2050,cdhit95_redundant_neg,Redundant >=95% with NEG_0716 in cluster 2513
+NEG_1439,cdhit95_redundant_neg,Redundant >=95% with NEG_1438 in cluster 2514
+POS_1013,cdhit95_redundant_pos,Redundant >=95% with POS_1118 in cluster 2528
+POS_1129,cdhit95_redundant_pos,Redundant >=95% with POS_0579 in cluster 2537
+NEG_2077,cdhit95_redundant_neg,Redundant >=95% with NEG_1074 in cluster 2544
+POS_0807,cdhit95_redundant_pos,Redundant >=95% with POS_0783 in cluster 2546
+POS_1011,cdhit95_redundant_pos,Redundant >=95% with POS_0783 in cluster 2546
+POS_0289,cdhit95_redundant_pos,Redundant >=95% with POS_0288 in cluster 2549
+POS_0290,cdhit95_redundant_pos,Redundant >=95% with POS_0675 in cluster 2550
+POS_1158,cdhit95_redundant_pos,Redundant >=95% with POS_0675 in cluster 2550
+POS_0691,cdhit95_redundant_pos,Redundant >=95% with POS_0690 in cluster 2551
+NEG_1011,cdhit95_redundant_neg,Redundant >=95% with NEG_0685 in cluster 2555
+NEG_1044,cdhit95_redundant_neg,Redundant >=95% with NEG_0685 in cluster 2555
+NEG_1725,cdhit95_redundant_neg,Redundant >=95% with NEG_0685 in cluster 2555
+NEG_1771,cdhit95_redundant_neg,Redundant >=95% with NEG_0685 in cluster 2555
+NEG_1877,cdhit95_redundant_neg,Redundant >=95% with NEG_0685 in cluster 2555
+POS_0219,cdhit95_redundant_pos,Redundant >=95% with POS_0285 in cluster 2557
+POS_0220,cdhit95_redundant_pos,Redundant >=95% with POS_0285 in cluster 2557
+POS_0349,cdhit95_redundant_pos,Redundant >=95% with POS_0285 in cluster 2557
+POS_1211,cdhit95_redundant_pos,Redundant >=95% with POS_0697 in cluster 2559
+NEG_1794,cdhit95_redundant_neg,Redundant >=95% with NEG_0074 in cluster 2560
+NEG_0381,cdhit95_redundant_neg,Redundant >=95% with NEG_0363 in cluster 2563
+NEG_0495,cdhit95_redundant_neg,Redundant >=95% with NEG_0363 in cluster 2563
+NEG_1401,cdhit95_redundant_neg,Redundant >=95% with NEG_0363 in cluster 2563
+NEG_1957,cdhit95_redundant_neg,Redundant >=95% with NEG_0363 in cluster 2563
+NEG_2023,cdhit95_redundant_neg,Redundant >=95% with NEG_0363 in cluster 2563
+NEG_2257,cdhit95_redundant_neg,Redundant >=95% with NEG_0363 in cluster 2563
+NEG_2293,cdhit95_redundant_neg,Redundant >=95% with NEG_0363 in cluster 2563
+NEG_0583,cdhit95_redundant_neg,Redundant >=95% with NEG_0499 in cluster 2564
+NEG_0995,cdhit95_redundant_neg,Redundant >=95% with NEG_0499 in cluster 2564
+NEG_0776,cdhit95_redundant_neg,Redundant >=95% with NEG_0629 in cluster 2565
+NEG_1542,cdhit95_redundant_neg,Redundant >=95% with NEG_0629 in cluster 2565
+NEG_1729,cdhit95_redundant_neg,Redundant >=95% with NEG_0629 in cluster 2565
+NEG_2256,cdhit95_redundant_neg,Redundant >=95% with NEG_0629 in cluster 2565
+NEG_2271,cdhit95_redundant_neg,Redundant >=95% with NEG_0629 in cluster 2565
+POS_0167,cdhit95_redundant_pos,Redundant >=95% with POS_0166 in cluster 2579
+POS_0169,cdhit95_redundant_pos,Redundant >=95% with POS_0168 in cluster 2580
+POS_0170,cdhit95_redundant_pos,Redundant >=95% with POS_0168 in cluster 2580
+NEG_1919,cdhit95_redundant_neg,Redundant >=95% with NEG_1890 in cluster 2582
+NEG_2196,cdhit95_redundant_neg,Redundant >=95% with NEG_1890 in cluster 2582
+NEG_1690,cdhit95_redundant_neg,Redundant >=95% with NEG_1548 in cluster 2590
+NEG_1967,cdhit95_redundant_neg,Redundant >=95% with NEG_1548 in cluster 2590
+NEG_2214,cdhit95_redundant_neg,Redundant >=95% with NEG_1548 in cluster 2590
+NEG_1844,cdhit95_redundant_neg,Redundant >=95% with NEG_0682 in cluster 2592
+NEG_2010,cdhit95_redundant_neg,Redundant >=95% with NEG_0682 in cluster 2592
+POS_1172,cdhit95_redundant_pos,Redundant >=95% with POS_1169 in cluster 2634
+NEG_2188,cdhit95_redundant_neg,Redundant >=95% with NEG_1924 in cluster 2638
+NEG_0717,cdhit95_redundant_neg,Redundant >=95% with NEG_2033 in cluster 2639
+NEG_2059,cdhit95_redundant_neg,Redundant >=95% with NEG_2033 in cluster 2639
+NEG_0001,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0002,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0005,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0006,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0007,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0008,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0009,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0011,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0014,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0016,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0017,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0019,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0021,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0022,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0023,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0034,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0037,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0039,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0040,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0042,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0056,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0058,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0059,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0060,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0062,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0063,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0065,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0066,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0068,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0072,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0075,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0076,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0077,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0079,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0081,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0083,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0084,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0087,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0090,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0092,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0094,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0095,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0097,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0098,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0099,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0100,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0102,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0103,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0105,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0108,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0109,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0110,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0112,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0118,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0119,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0124,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0126,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0129,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0133,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0139,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0140,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0141,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0143,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0146,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0147,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0150,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0151,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0152,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0153,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0154,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0155,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0161,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0169,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0172,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0174,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0175,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0179,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0180,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0181,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0184,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0186,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0187,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0190,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0196,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0197,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0200,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0201,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0202,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0203,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0204,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0205,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0206,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0207,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0208,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0209,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0210,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0212,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0213,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0215,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0216,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0219,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0221,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0222,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0223,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0224,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0225,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0226,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0228,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0229,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0230,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0232,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0233,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0235,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0236,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0237,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0238,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0239,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0240,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0242,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0243,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0248,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0249,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0252,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0253,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0255,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0256,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0257,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0260,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0261,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0264,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0265,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0267,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0268,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0269,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0271,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0272,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0274,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0279,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0280,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0281,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0283,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0284,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0285,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0288,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0289,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0291,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0292,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0293,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0295,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0296,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0297,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0298,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0299,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0301,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0303,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0304,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0305,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0306,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0307,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0308,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0309,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0311,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0313,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0314,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0316,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0317,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0319,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0320,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0321,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0322,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0323,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0325,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0327,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0328,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0329,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0330,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0332,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0333,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0334,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0335,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0337,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0338,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0340,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0342,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0346,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0350,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0351,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0352,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0354,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0356,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0360,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0364,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0365,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0368,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0369,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0370,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0371,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0372,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0374,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0376,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0377,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0378,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0380,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0382,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0385,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0390,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0398,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0404,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0405,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0412,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0413,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0415,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0417,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0424,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0425,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0427,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0432,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0434,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0437,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0438,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0440,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0442,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0443,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0444,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0445,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0446,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0450,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0454,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0458,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0460,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0461,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0463,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0464,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0465,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0466,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0467,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0468,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0469,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0470,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0471,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0473,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0474,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0476,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0478,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0479,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0480,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0481,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0482,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0484,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0485,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0486,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0487,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0490,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0492,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0493,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0497,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0498,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0501,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0503,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0504,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0512,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0514,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0517,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0522,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0524,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0531,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0533,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0535,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0536,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0537,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0539,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0541,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0542,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0543,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0544,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0546,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0547,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0548,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0549,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0550,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0551,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0555,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0557,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0558,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0560,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0562,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0563,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0564,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0566,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0570,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0572,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0573,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0574,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0575,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0578,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0579,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0580,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0581,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0584,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0585,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0586,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0588,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0590,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0592,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0593,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0599,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0600,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0601,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0602,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0605,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0606,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0608,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0609,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0612,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0613,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0615,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0618,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0623,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0624,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0625,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0626,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0627,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0631,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0633,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0635,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0636,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0643,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0644,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0650,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0651,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0652,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0653,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0654,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0655,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0658,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0661,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0662,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0664,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0665,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0666,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0668,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0669,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0671,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0672,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0673,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0674,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0675,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0676,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0677,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0687,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0688,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0689,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0692,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0693,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0694,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0695,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0696,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0697,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0698,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0700,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0702,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0703,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0704,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0705,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0706,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0708,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0709,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0710,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0713,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0715,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0719,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0720,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0721,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0725,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0726,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0727,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0728,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0729,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0730,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0734,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0735,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0736,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0737,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0739,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0740,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0741,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0742,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0744,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0745,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0747,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0748,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0749,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0751,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0752,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0753,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0754,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0755,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0757,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0758,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0759,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0760,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0761,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0765,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0766,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0767,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0768,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0770,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0771,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0772,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0774,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0775,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0779,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0781,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0783,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0785,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0787,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0788,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0791,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0793,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0794,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0796,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0797,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0801,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0803,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0804,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0805,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0811,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0812,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0814,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0815,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0816,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0817,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0818,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0819,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0821,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0822,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0823,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0825,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0826,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0827,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0828,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0829,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0830,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0831,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0832,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0833,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0835,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0838,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0839,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0840,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0841,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0844,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0845,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0846,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0847,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0848,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0850,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0851,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0853,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0857,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0858,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0859,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0860,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0861,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0862,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0864,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0868,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0869,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0874,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0875,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0877,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0878,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0879,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0881,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0882,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0883,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0884,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0888,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0892,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0893,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0894,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0898,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0899,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0900,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0901,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0902,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0903,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0904,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0905,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0906,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0908,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0909,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0911,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0913,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0914,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0915,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0916,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0917,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0918,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0920,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0921,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0922,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0925,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0926,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0927,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0928,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0929,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0930,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0932,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0933,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0935,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0936,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0937,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0938,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0941,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0942,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0943,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0944,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0945,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0947,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0948,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0951,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0952,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0953,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0954,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0955,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0956,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0957,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0958,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0959,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0960,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0962,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0963,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0964,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0967,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0968,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0969,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0975,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0978,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0980,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0986,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_0998,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1001,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1002,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1003,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1005,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1007,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1009,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1012,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1015,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1017,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1018,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1021,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1023,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1024,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1026,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1027,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1029,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1030,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1031,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1034,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1035,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1036,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1037,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1038,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1039,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1041,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1042,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1043,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1045,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1052,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1053,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1054,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1055,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1056,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1060,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1062,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1064,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1067,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1068,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1069,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1071,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1072,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1073,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1075,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1076,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1077,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1079,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1080,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1081,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1082,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1083,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1084,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1085,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1086,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1089,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1090,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1091,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1092,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1094,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1098,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1099,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1101,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1104,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1105,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1107,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1108,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1111,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1113,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1114,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1115,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1117,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1118,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1119,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1120,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1122,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1123,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1124,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1126,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1131,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1132,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1134,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1136,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1141,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1142,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1143,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1148,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1149,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1150,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1152,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1156,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1157,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1160,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1162,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1163,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1164,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1165,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1167,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1169,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1170,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1171,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1172,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1174,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1175,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1176,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1177,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1179,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1180,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1181,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1183,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1184,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1186,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1187,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1188,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1189,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1190,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1191,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1193,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1194,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1197,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1199,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1200,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1201,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1202,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1203,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1205,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1207,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1208,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1209,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1211,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1212,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1214,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1215,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1218,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1219,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1222,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1226,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1227,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1229,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1230,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1231,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1233,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1234,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1235,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1238,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1240,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1241,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1244,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1245,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1246,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1248,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1249,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1250,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1253,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1255,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1256,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1262,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1263,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1264,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1267,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1268,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1269,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1270,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1271,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1272,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1274,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1275,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1276,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1281,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1282,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1283,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1284,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1285,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1286,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1290,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1292,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1293,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1294,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1296,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1298,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1299,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1300,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1301,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1302,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1308,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1312,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1316,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1317,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1321,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1322,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1325,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1326,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1327,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1328,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1330,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1332,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1333,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1334,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1335,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1337,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1339,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1342,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1343,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1344,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1346,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1347,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1349,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1350,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1351,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1352,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1353,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1354,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1355,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1356,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1357,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1358,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1359,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1360,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1361,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1362,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1363,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1365,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1366,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1369,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1372,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1373,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1374,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1375,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1376,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1377,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1378,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1379,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1380,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1382,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1383,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1384,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1385,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1386,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1387,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1388,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1389,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1392,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1397,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1399,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1400,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1402,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1403,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1404,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1405,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1406,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1407,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1409,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1410,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1411,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1414,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1416,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1417,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1418,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1419,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1421,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1422,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1423,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1424,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1425,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1426,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1427,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1428,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1429,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1432,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1433,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1438,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1441,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1444,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1446,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1447,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1450,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1451,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1452,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1453,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1457,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1459,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1460,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1461,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1462,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1463,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1464,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1465,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1466,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1467,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1469,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1470,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1471,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1472,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1473,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1474,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1475,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1476,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1477,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1478,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1479,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1480,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1481,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1482,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1483,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1485,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1486,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1487,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1488,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1489,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1490,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1491,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1493,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1497,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1498,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1501,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1504,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1506,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1507,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1508,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1509,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1510,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1511,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1512,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1514,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1516,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1517,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1519,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1520,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1521,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1523,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1524,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1525,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1526,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1532,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1533,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1534,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1535,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1537,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1540,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1541,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1544,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1545,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1547,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1555,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1564,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1565,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1582,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1584,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1586,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1594,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1599,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1602,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1604,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1606,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1611,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1617,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1618,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1619,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1620,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1623,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1624,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1625,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1627,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1629,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1630,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1631,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1632,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1633,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1638,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1639,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1642,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1644,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1645,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1647,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1648,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1649,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1650,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1651,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1655,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1656,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1657,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1658,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1663,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1665,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1667,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1668,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1669,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1672,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1675,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1677,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1678,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1679,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1681,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1682,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1683,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1686,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1689,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1695,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1698,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1704,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1705,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1707,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1709,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1710,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1711,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1712,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1715,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1721,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1722,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1723,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1724,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1730,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1731,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1732,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1733,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1736,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1737,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1740,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1742,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1743,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1744,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1745,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1746,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1747,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1748,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1750,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1753,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1754,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1757,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1760,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1761,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1763,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1765,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1766,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1767,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1770,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1772,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1774,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1777,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1785,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1786,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1787,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1788,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1789,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1790,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1792,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1798,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1800,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1804,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1805,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1806,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1808,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1811,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1815,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1816,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1817,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1820,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1821,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1832,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1833,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1836,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1838,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1841,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1845,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1846,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1847,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1858,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1860,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1861,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1866,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1868,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1872,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1873,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1874,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1876,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1884,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1885,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1886,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1891,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1893,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1901,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1902,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1903,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1906,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1907,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1908,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1909,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1910,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1911,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1914,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1916,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1918,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1924,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1930,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1934,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1935,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1936,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1937,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1940,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1943,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1944,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1946,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1948,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1949,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1950,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1951,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1954,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1955,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1959,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1960,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1961,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1963,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1964,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1966,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1968,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1970,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1972,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1973,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1974,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1980,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1981,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1983,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1986,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1987,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1988,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1989,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1991,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1992,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1993,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1994,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1995,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1996,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1997,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1998,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_1999,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2000,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2004,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2008,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2009,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2011,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2012,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2016,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2017,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2019,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2021,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2022,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2026,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2027,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2028,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2029,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2030,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2031,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2032,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2033,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2034,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2042,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2063,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2072,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2073,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2074,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2078,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2080,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2088,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2089,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2090,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2095,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2097,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2101,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2104,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2105,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2106,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2107,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2109,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2110,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2111,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2114,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2115,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2116,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2121,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2122,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2123,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2124,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2125,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2127,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2128,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2129,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2133,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2136,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2140,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2142,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2143,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2148,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2149,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2153,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2155,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2157,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2163,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2166,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2167,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2170,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2171,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2173,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2174,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2178,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2179,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2180,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2183,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2185,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2186,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2194,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2195,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2198,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2201,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2203,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2204,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2205,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2206,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2207,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2208,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2209,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2210,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2213,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2215,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2216,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2217,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2219,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2226,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2230,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2231,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2233,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2234,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2238,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2239,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2240,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2242,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2244,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2246,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2248,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2252,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2255,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2259,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2260,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2261,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2262,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2266,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2267,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2268,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2269,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2272,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2273,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2276,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2279,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2285,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2289,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2291,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2292,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2295,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2296,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2297,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2301,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2304,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2305,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2306,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2307,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2310,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2312,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2314,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2317,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2318,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2319,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2320,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2321,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2322,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2323,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2324,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2328,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2330,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2332,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2334,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2336,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2338,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2340,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2341,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2342,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2344,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2345,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2346,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2347,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2350,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2353,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2355,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2356,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2357,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2358,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2359,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2360,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2364,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2365,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2367,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2369,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2370,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2371,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2372,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2373,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2375,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2378,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2379,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2380,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2383,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2386,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2387,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2389,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2390,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2392,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2393,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2398,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2399,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2401,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2404,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2405,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2406,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2409,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2411,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2412,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2415,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2416,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2417,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached
+NEG_2420,length_matched_50_50_cap,Exact 50/50 balance (699/699) already reached

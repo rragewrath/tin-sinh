@@ -1,0 +1,119 @@
+﻿STT,Ten_goc,Ten_tieng_Viet,so_nhan_1,so_nhan_0,tong_cong
+1,almond,Hạnh nhân,6,8,14
+2,ananassa,Dâu tây,9,24,33
+3,ananas,Dứa / Thơm,3,4,7
+4,apple,Táo,22,54,76
+5,apricot,Mơ,4,3,7
+6,avocado,Bơ,1,2,3
+7,banana,Chuối,5,2,7
+8,barley,Lúa mạch,19,18,37
+9,bean / beans,Đậu,11,6,17
+10,brazilnut,Hạt điều Brazil,3,0,3
+11,buckwheat,Kiều mạch,12,8,20
+12,carota,Cà rốt,5,8,13
+13,cashew,Hạt điều,3,3,6
+14,celery,Cần tây,6,9,15
+15,cherry,Anh đào,5,10,15
+16,chestnut,Hạt dẻ,5,3,8
+17,corn,Ngô / Bắp,20,34,54
+18,grapes,Nho,3,5,8
+19,hazelnut,Hạt phỉ,16,9,25
+20,horseradish,Cải ngựa,1,3,4
+21,juncea,Cải bẹ xanh,3,3,6
+22,kiwi,Kiwi,17,23,40
+23,lentils,Đậu lăng,3,3,6
+24,lupin,Đậu Lupin,12,6,18
+25,lychee,Vải thiều,1,0,1
+26,melon,Dưa,5,12,17
+27,mulberry,Dâu tằm,2,2,4
+28,napus,Cải dầu,3,6,9
+29,olive,Ô liu,28,7,35
+30,orange,Cam,3,4,7
+31,papaya,Đu đủ,4,2,6
+32,parsley,Mùi tây,1,3,4
+33,pea,Đậu Hà Lan,5,6,11
+34,peach,Đào,7,13,20
+35,peanut,Đậu phộng / Lạc,30,26,56
+36,pear,Lê,6,5,11
+37,pecan,Hồ đào,3,1,4
+38,pepper,Tiêu / Ớt,2,19,21
+39,pistachio,Hạt dẻ cười,5,1,6
+40,plum,Mận,2,2,4
+41,potato,Khoai tây,6,50,56
+42,rapa,Cải củ / Cải thìa,6,5,11
+43,raspberry,Mâm xôi,2,2,4
+44,rice,Lúa / Gạo,29,73,102
+45,rye,Lúa mạch đen,2,3,5
+46,saffron,Nghệ tây,1,3,4
+47,sesame,Mè / Vừng,8,8,16
+48,sinap / finap,Mù tạt trắng,6,6,12
+49,soybean,Đậu nành,28,46,74
+50,sunflower,Hướng dương,4,3,7
+51,tomato,Cà chua,17,44,61
+52,walnut,Óc chó,8,4,12
+53,wheat,Lúa mì,86,107,193
+54,vicia_lenticula,Đậu Vicia lenticula,0,0,0
+55,vicia_orientalis,Đậu Vicia orientalis,0,1,1
+56,"khac (leafy vegetables, ricin, sea tree, tropic plant)",Thực vật khác trong dataset gốc,0,1,1
+57,other_plant,Thực vật bổ sung (phấn hoa / cây / khác),53,0,53
+58,ambrosia artemisiifolia,Thực vật bổ sung (phấn hoa / cây / khác),15,0,15
+59,betula pendula,Thực vật bổ sung (phấn hoa / cây / khác),13,0,13
+60,phleum pratense,Thực vật bổ sung (phấn hoa / cây / khác),9,0,9
+61,cynodon dactylon,Thực vật bổ sung (phấn hoa / cây / khác),7,0,7
+62,cryptomeria japonica,Thực vật bổ sung (phấn hoa / cây / khác),6,0,6
+63,dactylis glomerata,Thực vật bổ sung (phấn hoa / cây / khác),6,0,6
+64,salsola kali,Thực vật bổ sung (phấn hoa / cây / khác),6,0,6
+65,parietaria judaica,Thực vật bổ sung (phấn hoa / cây / khác),5,0,5
+66,lolium perenne,Thực vật bổ sung (phấn hoa / cây / khác),4,0,4
+67,paspalum notatum,Thực vật bổ sung (phấn hoa / cây / khác),4,0,4
+68,platanus x hispanica,Thực vật bổ sung (phấn hoa / cây / khác),4,0,4
+69,sorghum halepense,Thực vật bổ sung (phấn hoa / cây / khác),4,0,4
+70,chenopodium album,Thực vật bổ sung (phấn hoa / cây / khác),3,0,3
+71,coffea arabica,Thực vật bổ sung (phấn hoa / cây / khác),3,0,3
+72,hesperocyparis arizonica,Thực vật bổ sung (phấn hoa / cây / khác),3,0,3
+73,holcus lanatus,Thực vật bổ sung (phấn hoa / cây / khác),3,0,3
+74,punica granatum,Thực vật bổ sung (phấn hoa / cây / khác),3,0,3
+75,quercus alba,Thực vật bổ sung (phấn hoa / cây / khác),3,0,3
+76,alnus glutinosa,Thực vật bổ sung (phấn hoa / cây / khác),2,0,2
+77,ambrosia psilostachya,Thực vật bổ sung (phấn hoa / cây / khác),2,0,2
+78,artemisia annua,Thực vật bổ sung (phấn hoa / cây / khác),2,0,2
+79,artemisia sieversiana,Thực vật bổ sung (phấn hoa / cây / khác),2,0,2
+80,artemisia vulgaris,Thực vật bổ sung (phấn hoa / cây / khác),2,0,2
+81,carpinus betulus,Thực vật bổ sung (phấn hoa / cây / khác),2,0,2
+82,"carpinus betulus=hornbeams, pollen, peptide recombinant partial, 80 aa",Thực vật bổ sung (phấn hoa / cây / khác),2,0,2
+83,chamaecyparis obtusa,Thực vật bổ sung (phấn hoa / cây / khác),2,0,2
+84,nicotiana tabacum,Thực vật bổ sung (phấn hoa / cây / khác),2,0,2
+85,pinus pinea,Thực vật bổ sung (phấn hoa / cây / khác),2,0,2
+86,plantago lanceolata,Thực vật bổ sung (phấn hoa / cây / khác),2,0,2
+87,platanus orientalis,Thực vật bổ sung (phấn hoa / cây / khác),2,0,2
+88,vachellia farnesiana,Thực vật bổ sung (phấn hoa / cây / khác),2,0,2
+89,amaranthus retroflexus,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+90,artemisia absinthium,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+91,artemisia capillaris,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+92,bassia scoparia,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+93,brassica oleracea var. oleracea,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+94,cannabis sativa,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+95,cricetiscus sungorus,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+96,cupressus sempervirens,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+97,"escherichia coli, k-12, w3110, trna acc thr, 75 nt",Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+98,fagus sylvatica,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+99,fraxinus excelsior,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+100,"human, ief variant subtype a2.4, transformed lymphoblastoid cell line rml, mrna, 1098 nt",Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+101,humulus japonicus,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+102,humulus scandens,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+103,juniperus ashei,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+104,juniperus oxycedrus,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+105,kali turgidum,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+106,lathyrus oleraceus,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+107,lilium longiflorum,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+108,manihot esculenta,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+109,mercurialis annua,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+110,morus bombycis,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+111,neltuma juliflora,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+112,parthenium hysterophorus,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+113,phoenix dactylifera,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+114,pinus koraiensis,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+115,populus nigra,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+116,quercus ilex,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+117,solanum melongena,Thực vật bổ sung (phấn hoa / cây / khác),1,0,1
+,TỔNG CỘNG,,713,713,1426

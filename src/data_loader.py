@@ -1,68 +1,89 @@
-"""Dataset loading and leak-free Dev/Holdout splitting utilities."""
+"""Data loading and contract verification utilities."""
 
 from __future__ import annotations
 
+import json
+import re
 from pathlib import Path
+from typing import Any
 
 import pandas as pd
-from sklearn.model_selection import StratifiedGroupKFold
+
+from src.config import (
+    CLEAN_DATASET_CSV,
+    FEATURE_COLUMNS,
+    RAW_PAPER_XLSX,
+    SPLITS_JSON,
+)
+
+_PAPER_NAME_RE = re.compile(r"^(?:a|na)\d+")
 
 
-def _infer_label(protein_name: str) -> int:
-    """Infer binary allergenicity label from sample name prefix."""
-    normalized = protein_name.strip().lower()
-    if normalized.startswith("na"):
-        return 0
-    if normalized.startswith("a"):
-        return 1
-    raise ValueError(f"Unrecognized protein name prefix for label inference: {protein_name!r}")
+def infer_source(name: str) -> str:
+    """Return 'paper', 'allertop', 'plant_allergens_cleaned', or 'uniprot' from sample ID."""
+    token = str(name).strip()
+    if token.startswith("allertop_"):
+        return "allertop"
+    if token.startswith("pac_"):
+        return "plant_allergens_cleaned"
+    return "paper" if _PAPER_NAME_RE.match(token) else "uniprot"
 
 
-def load_raw_dataset(
-    xlsx_path: str | Path,
-) -> tuple[pd.DataFrame, pd.Series, pd.Series, pd.Series]:
-    """Load dataset.xlsx and return (X, y, names, group_ids)."""
-    path = Path(xlsx_path)
-    if not path.is_file():
-        raise FileNotFoundError(f"Dataset file not found: {path}")
+def load_raw_paper_dataset(path: str | Path = RAW_PAPER_XLSX) -> pd.DataFrame:
+    """Load the original 954-row Nedyalkova et al. (2023) Table S1 workbook."""
+    xlsx_path = Path(path)
+    if not xlsx_path.is_file():
+        raise FileNotFoundError(f"Paper dataset workbook not found: {xlsx_path}")
 
-    df = pd.read_excel(path, sheet_name="S1-TableS1", skiprows=2)
-    df.columns = [str(col).strip().strip("'") for col in df.columns]
+    df_raw = pd.read_excel(xlsx_path, sheet_name="S1-TableS1")
+    headers = [str(h).strip().strip("'") for h in df_raw.iloc[1].tolist()]
+    headers[0] = "row_num"
+    df = df_raw.iloc[2:].copy()
+    df.columns = headers
+    df = df[df["names"].notna()].reset_index(drop=True)
 
-    if "names" not in df.columns:
-        raise ValueError("Expected 'names' column in sheet 'S1-TableS1' after skipping 2 rows.")
+    missing = [c for c in FEATURE_COLUMNS if c not in df.columns]
+    if missing:
+        raise ValueError(f"Missing expected feature column(s) in workbook: {missing}")
 
-    names_idx = list(df.columns).index("names")
-    feature_cols = list(df.columns[names_idx + 1 :])
-    if len(feature_cols) != 79:
-        raise ValueError(f"Expected 79 feature columns after 'names', found {len(feature_cols)}.")
+    for col in FEATURE_COLUMNS:
+        df[col] = pd.to_numeric(df[col], errors="raise")
 
-    names = df["names"].astype(str).str.strip()
-    names.name = "name"
-
-    y = pd.Series([_infer_label(n) for n in names], index=df.index, name="label", dtype="int64")
-    X = df[feature_cols].astype("float64")
-
-    hashes = pd.util.hash_pandas_object(X.round(10), index=False)
-    codes, _ = pd.factorize(hashes, sort=False)
-    group_ids = pd.Series(codes, index=df.index, name="group_id", dtype="int64")
-
-    return X, y, names, group_ids
+    df["allergen_label"] = df["names"].apply(lambda x: 0 if str(x).strip().startswith("na") else 1)
+    ordered = ["names", "allergen_label", *FEATURE_COLUMNS]
+    return df[ordered].copy()
 
 
-def split_dev_holdout(
-    X: pd.DataFrame,
-    y: pd.Series,
-    names: pd.Series,
-    group_ids: pd.Series,
-    seed: int = 42,
-) -> tuple[pd.DataFrame, pd.DataFrame]:
-    """Split dataset into ~80% Dev and ~20% Holdout Test grouped by duplicate_group_id."""
-    sgkf = StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=seed)
-    dev_idx, holdout_idx = next(sgkf.split(X, y, groups=group_ids))
+def load_clean_dataset(path: str | Path = CLEAN_DATASET_CSV) -> pd.DataFrame:
+    """Load the cleaned 854-row dataset and verify its numeric & schema contract."""
+    csv_path = Path(path)
+    if not csv_path.is_file():
+        raise FileNotFoundError(f"Clean dataset CSV not found: {csv_path}")
 
-    full_df = pd.concat([names.reset_index(drop=True), y.reset_index(drop=True), group_ids.reset_index(drop=True), X.reset_index(drop=True)], axis=1)
-    dev_df = full_df.iloc[dev_idx].reset_index(drop=True)
-    holdout_df = full_df.iloc[holdout_idx].reset_index(drop=True)
-    return dev_df, holdout_df
+    df = pd.read_csv(csv_path)
+    required = ["names", "Ten_goc", "allergen_label", *FEATURE_COLUMNS]
+    missing = [c for c in required if c not in df.columns]
+    if missing:
+        raise ValueError(f"Clean dataset missing required column(s): {missing}")
 
+    for col in FEATURE_COLUMNS:
+        df[col] = pd.to_numeric(df[col], errors="raise")
+    df["allergen_label"] = df["allergen_label"].astype(int)
+
+    if df[list(FEATURE_COLUMNS)].isna().any().any():
+        raise ValueError("Clean dataset contains NaN values in feature columns")
+
+    if "source" not in df.columns:
+        df["source"] = df["names"].map(infer_source)
+    return df[["names", "Ten_goc", "source", "allergen_label", *FEATURE_COLUMNS]].copy()
+
+
+def load_splits(path: str | Path = SPLITS_JSON) -> dict[str, Any]:
+    """Load deterministic cross-validation and external evaluation splits."""
+    splits_path = Path(path)
+    if not splits_path.is_file():
+        raise FileNotFoundError(
+            f"Splits file not found: {splits_path}. Run `python scripts/01_prepare_data.py` first."
+        )
+    with splits_path.open("r", encoding="utf-8") as fh:
+        return json.load(fh)
