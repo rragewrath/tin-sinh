@@ -77,17 +77,24 @@ pip install -r requirements.txt
 
 ---
 
-## 4. Hướng dẫn tải bộ dữ liệu gốc & xây dựng tập chuẩn với CD-HIT
+## 4. Vị trí tệp dữ liệu trong repo & Hướng dẫn tái lập quy trình với CD-HIT
 
-Toàn bộ tệp đã xử lý (`data/processed/dataset_compare2026_fasta.csv`, các tệp `.fasta` và `.clstr`) đều đã đi kèm sẵn trong kho Git để chạy thực nghiệm ngay lập tức. Nếu muốn **tải mới từ đầu và tái lập toàn bộ quy trình tiền xử lý**:
+> **Lưu ý quan trọng về dữ liệu HESI COMPARE 2026:** Khi tải trực tiếp từ cổng chính thức [comparedatabase.org](https://comparedatabase.org/), người dùng cần điền biểu mẫu đăng ký xin quyền sử dụng dữ liệu và chờ HESI xét duyệt gửi tệp FASTA qua email. Để đảm bảo người chấm/người dùng có thể **chạy tái lập ngay lập tức mà không phải chờ email từ HESI**, bản gốc FASTA nhận từ HESI COMPARE 2026 đã được lưu sẵn ngay trong kho Git này:
+>
+> | Nguồn dữ liệu | Đường dẫn tệp trong repo | Mô tả |
+> | :--- | :--- | :--- |
+> | **HESI COMPARE 2026 (Gốc)** | [`data/raw/COMPARE-2026-FastA_Seq-01-27-2026.fasta`](data/raw/COMPARE-2026-FastA_Seq-01-27-2026.fasta) | Tệp FASTA gốc bản phát hành 27/01/2026 do HESI gửi qua email (2,881 trình tự đa giới, trước khi lọc thực vật) |
+> | **UniProtKB/Swiss-Prot Reviewed (Gốc)** | [`data/raw/swissprot_plant_negatives.fasta`](data/raw/swissprot_plant_negatives.fasta) | 2,420 protein thực vật không gây dị ứng truy vấn từ UniProt REST API (kèm metadata tại `data/raw/swissprot_plant_negatives_meta.csv`) |
+> | **Tập chuẩn đã xử lý (1,398 mẫu)** | [`data/processed/dataset_compare2026_fasta.csv`](data/processed/dataset_compare2026_fasta.csv) | Bộ chuẩn 699 (+)/699 (-) đầy đủ 79 đặc trưng, đi kèm `dataset_compare2026_for_cdhit40.fasta` và `dataset_compare2026_cdhit40.fasta.clstr` (496 cụm) |
 
-### Bước 1: Tải dữ liệu nguồn gốc
+Nếu muốn **tự xin/tải mới dữ liệu gốc từ đầu và tái lập toàn bộ quy trình tiền xử lý**:
+
+### Bước 1: Chuẩn bị dữ liệu nguồn gốc
 1. **Lớp dương -- Dị nguyên thực vật (HESI COMPARE 2026):**
-   - Truy cập cổng cơ sở dữ liệu chính thức của HESI COMPARE: **https://comparedatabase.org/**
-   - Vào mục **Download COMPARE Database** $\rightarrow$ chọn phiên bản FASTA mới nhất (`COMPARE-2026-FastA_Seq-01-27-2026.fasta`, phát hành 27/01/2026).
-   - Lưu tệp vào đường dẫn: `data/raw/COMPARE-2026-FastA_Seq-01-27-2026.fasta`.
+   - **Dùng luôn tệp có sẵn trong repo:** `data/raw/COMPARE-2026-FastA_Seq-01-27-2026.fasta` (không cần tải lại).
+   - **Hoặc tự xin bản mới từ HESI:** Truy cập **https://comparedatabase.org/** $\rightarrow$ vào mục **Download COMPARE Database** $\rightarrow$ điền biểu mẫu gửi yêu cầu xin sử dụng dữ liệu tới HESI; sau khi HESI gửi liên kết/tệp FASTA (`COMPARE-2026-FastA_Seq-01-27-2026.fasta`, phát hành 27/01/2026) qua email, lưu tệp vào đúng đường dẫn `data/raw/COMPARE-2026-FastA_Seq-01-27-2026.fasta`.
 2. **Lớp âm -- Protein thực vật không gây dị ứng (UniProtKB/Swiss-Prot Reviewed):**
-   - Chạy script truy vấn trực tiếp **UniProt REST API** (`https://rest.uniprot.org/uniprotkb/search`) với bộ lọc `reviewed:true`, giới `Viridiplantae`, cùng bộ chi thực vật khớp với COMPARE 2026 và biểu thức chính quy loại bỏ các họ dị nguyên ẩn:
+   - Có thể dùng luôn tệp sẵn tại `data/raw/swissprot_plant_negatives.fasta`, hoặc chạy lại script truy vấn trực tiếp **UniProt REST API** (`https://rest.uniprot.org/uniprotkb/search`) với bộ lọc `reviewed:true`, giới `Viridiplantae`, cùng bộ chi thực vật khớp với COMPARE 2026 và biểu thức chính quy loại bỏ các họ dị nguyên ẩn:
    ```powershell
    python scripts/00_fetch_swissprot_plant_negatives.py
    ```
