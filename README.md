@@ -142,7 +142,10 @@ cd-hit -i data/processed/dataset_compare2026_for_cdhit40.fasta \
 ```
 - `-c 0.40`: Ngưỡng đồng đẳng nghiêm ngặt 40% (gom cả các dị nguyên liên loài cùng siêu họ như *Bet v 1* và *Mal d 1* vào chung cụm).
 - `-n 2`: **Bắt buộc** chọn *word length* bằng 2 theo quy chuẩn thuật toán CD-HIT khi $0.40 \le c < 0.50$.
-- Đầu ra: `data/processed/dataset_compare2026_cdhit40.fasta.clstr` chứa **496 cụm độc lập** (136 thuần dương, 333 thuần âm, 27 cụm pha trộn âm--dương), được đọc tự động bởi `src/homology.py` để tạo 5 fold `StratifiedGroupKFold` không trùng cụm.
+- Đầu ra: `data/processed/dataset_compare2026_cdhit40.fasta.clstr` chứa **496 cụm độc lập** (136 thuần dương, 333 thuần âm, 27 cụm pha trộn âm--dương). Sau khi có tệp `.clstr` 40%, chạy lại lệnh sau để gắn cột `cdhit40_cluster` và tạo `homology40_5fold` trong `splits_compare2026.json`:
+```powershell
+python scripts/01b_finalize_from_cdhit95.py --clstr95 data/processed/step1_cdhit95.fasta.clstr --clstr40 data/processed/dataset_compare2026_cdhit40.fasta.clstr
+```
 
 ---
 

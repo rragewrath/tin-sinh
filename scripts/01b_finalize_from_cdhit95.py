@@ -29,6 +29,7 @@ if str(ROOT) not in sys.path:
 
 from src.config import FEATURE_COLUMNS, RANDOM_SEED
 from src.feature_extractor import extract_features
+from src.homology import parse_cdhit_clstr
 
 PROC = ROOT / "data" / "processed"
 CAND_FASTA = PROC / "step1_candidates_for_cdhit95.fasta"
@@ -81,6 +82,12 @@ def main() -> None:
         type=Path,
         default=PROC / "step1_cdhit95.fasta.clstr",
         help="Path to CD-HIT 95% .clstr file for step1_candidates_for_cdhit95.fasta",
+    )
+    parser.add_argument(
+        "--clstr40",
+        type=Path,
+        default=PROC / "dataset_compare2026_cdhit40.fasta.clstr",
+        help="Optional CD-HIT 40% .clstr file to attach cdhit40_cluster and homology40_5fold splits",
     )
     args = parser.parse_args()
     if not args.clstr95.is_file():
@@ -189,6 +196,26 @@ def main() -> None:
     out_df = pd.DataFrame(records)
     assert out_df[list(FEATURE_COLUMNS)].isna().sum().sum() == 0, "NaNs found in features!"
 
+    # Optionally attach CD-HIT 40% cluster IDs if .clstr40 exists
+    hom_folds = None
+    n_cdhit40_clusters = None
+    n_cdhit40_mixed = None
+    if args.clstr40 and args.clstr40.is_file():
+        cluster_ids, _ = parse_cdhit_clstr(args.clstr40, out_df["sample_id"].tolist())
+        out_df["cdhit40_cluster"] = cluster_ids
+        n_cdhit40_clusters = int(out_df["cdhit40_cluster"].nunique())
+        lbl_per_cl = out_df.groupby("cdhit40_cluster")["allergen_label"].nunique()
+        n_cdhit40_mixed = int((lbl_per_cl > 1).sum())
+        hom_sgkf = StratifiedGroupKFold(n_splits=5)
+        hom_folds = [
+            {"train": tr.tolist(), "test": te.tolist()}
+            for tr, te in hom_sgkf.split(
+                np.zeros(len(out_df)),
+                out_df["allergen_label"].to_numpy(),
+                out_df["cdhit40_cluster"].to_numpy(),
+            )
+        ]
+
     out_csv = PROC / "dataset_compare2026_fasta.csv"
     out_df.to_csv(out_csv, index=False)
 
@@ -230,6 +257,10 @@ def main() -> None:
         "repeated_stratified_5x5": rep_folds,
         "species_group_5fold": sp_folds,
     }
+    if hom_folds is not None:
+        splits["n_cdhit40_clusters"] = n_cdhit40_clusters
+        splits["n_cdhit40_mixed_clusters"] = n_cdhit40_mixed
+        splits["homology40_5fold"] = hom_folds
     (PROC / "splits_compare2026.json").write_text(json.dumps(splits, indent=2), encoding="utf-8")
 
     print(f"\nFINALIZED 100% FASTA BALANCED DATASET:")
